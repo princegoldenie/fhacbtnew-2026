@@ -3,11 +3,14 @@ function jsonOutput(data) {
     .setMimeType(ContentService.MimeType.JSON);
 }
 function getResultsSheet_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
-  if (!ss) throw new Error("Bind this script to the results spreadsheet.");
-  let sheet = ss.getSheetByName("Results");
+  const props = PropertiesService.getScriptProperties();
+  const spreadsheetId = props.getProperty("SPREADSHEET_ID");
+  const ss = spreadsheetId ? SpreadsheetApp.openById(spreadsheetId) : SpreadsheetApp.getActiveSpreadsheet();
+  if (!ss) throw new Error("Set the SPREADSHEET_ID script property to the results spreadsheet ID.");
+  const sheetName = props.getProperty("RESULTS_SHEET_NAME") || "Results";
+  let sheet = ss.getSheetByName(sheetName);
   if (!sheet) {
-    sheet = ss.insertSheet("Results");
+    sheet = ss.getSheets()[0] || ss.insertSheet(sheetName);
     sheet.appendRow(["Timestamp", "Name", "Class", "Subject", "Score", "Total", "Percentage", "Status"]);
   }
   if (sheet.getLastRow() === 0) sheet.appendRow(["Timestamp", "Name", "Class", "Subject", "Score", "Total", "Percentage", "Status"]);
