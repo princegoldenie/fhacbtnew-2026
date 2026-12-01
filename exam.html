@@ -1,184 +1,46 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-
-<title>
-FHA CBT 2026 Examination
-</title>
-
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FHA CBT 2026 Examination</title>
 <link rel="stylesheet" href="style.css">
-
 </head>
-
-
-<body>
-
-
-<div class="floating-box box1"></div>
-<div class="floating-box box2"></div>
-<div class="floating-box box3"></div>
-
-
-
-<div class="main-card">
-
-
-
-<h1>
-FIRST HARVARD ACADEMY
-</h1>
-
-
-<h2>
-THIRD TERM CBT EXAMINATION 2026
-</h2>
-
-
-
-<div class="student-info">
-
-
-<p>
-Student:
-<span id="studentName"></span>
-</p>
-
-
-<p>
-Class:
-<span id="studentClass"></span>
-</p>
-
-
-<p>
-Subject:
-<span id="studentSubject"></span>
-</p>
-
-
-</div>
-
-
-
-
-<div class="timer-box">
-
-TIME LEFT:
-
-<span id="timer">
-40:00
-</span>
-
-
-</div>
-
-
-
-
-
-<!-- ==========================
-     EXAM LAYOUT
-=========================== -->
-
-
-<div class="exam-layout">
-
-
-
-<!-- ==========================
-     QUESTION AREA
-=========================== -->
-
-
-<div class="question-area">
-
-
-<div id="questionBox">
-
-</div>
-
-
-
-<div class="exam-buttons">
-
-
-<button 
-id="previousBtn" 
-onclick="previousQuestion()">
-
-PREVIOUS
-
-</button>
-
-
-
-<button 
-id="nextBtn" 
-onclick="nextQuestion()">
-
-NEXT QUESTION
-
-</button>
-
-
-</div>
-
-
-
-</div>
-
-
-
-
-
-
-<!-- ==========================
-     QUESTION NUMBER PANEL
-=========================== -->
-
-
-<div class="question-navigation">
-
-
-<h4>
-QUESTION NAVIGATION
-</h4>
-
-
-
-<div id="numbers">
-
-</div>
-
-
-
-</div>
-
-
-
-
-</div>
-
-
-
-
-
-</div>
-
-
-
-
-
+<body class="exam-page">
+<div class="floating-box box1"></div><div class="floating-box box2"></div><div class="floating-box box3"></div>
+<main class="main-card exam-card">
+    <header class="page-heading">
+        <h1>FIRST HARVARD ACADEMY</h1>
+        <h2>THIRD TERM CBT EXAMINATION 2026</h2>
+    </header>
+    <section class="student-info">
+        <p><strong>Student:</strong> <span id="studentName"></span></p>
+        <p><strong>Class:</strong> <span id="studentClass"></span></p>
+        <p><strong>Subject:</strong> <span id="studentSubject"></span></p>
+    </section>
+    <div class="timer-box">TIME LEFT: <span id="timer">45:00</span></div>
+    <div class="exam-layout">
+        <section class="question-area">
+            <div id="questionBox"></div>
+            <div class="exam-buttons">
+                <button id="previousBtn" type="button" onclick="previousQuestion()">PREVIOUS</button>
+                <button id="nextBtn" type="button" onclick="nextQuestion()">NEXT QUESTION</button>
+            </div>
+        </section>
+        <aside class="question-navigation">
+            <h3>QUESTION NAVIGATION</h3>
+            <p class="navigation-hint">Select a number to move to that question.</p>
+            <div id="numbers"></div>
+            <div class="navigation-legend">
+                <span><i class="legend-current"></i> Current</span>
+                <span><i class="legend-answered"></i> Answered</span>
+                <span><i class="legend-unanswered"></i> Unanswered</span>
+            </div>
+        </aside>
+    </div>
+    <p class="exam-note">Objective questions are marked automatically. Theory and case-study questions, where provided, are completed and marked on paper.</p>
+</main>
 <script src="question_bank.js"></script>
-
 <script src="script.js"></script>
-
-
-
 </body>
-
-
 </html>
