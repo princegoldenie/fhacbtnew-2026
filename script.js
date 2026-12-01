@@ -937,6 +937,12 @@ function loadTheory() {
         }).join("");
     }
 
+    const totalNote = document.querySelector(".theory-total-note");
+    if (totalNote) {
+        totalNote.textContent = "TOTAL: " + (theoryQuestions.length * 5) +
+            " MARKS (" + theoryQuestions.length + " QUESTIONS × 5 MARKS)";
+    }
+
     const name = document.getElementById("theoryStudentName");
     const className = document.getElementById("theoryStudentClass");
     const subjectName = document.getElementById("theoryStudentSubject");
