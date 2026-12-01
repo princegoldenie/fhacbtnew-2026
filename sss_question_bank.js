@@ -10060,27 +10060,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "\"Our Father who art in heaven\" is the beginning of the ______.",
-                "a": "Lord's Prayer",
-                "b": "Ten Commandments",
-                "c": "Beatitudes",
-                "d": "Psalms",
-                "correct": "a"
+                "a": "Ten Commandments",
+                "b": "Beatitudes",
+                "c": "Psalms",
+                "d": "Lord's Prayer",
+                "correct": "d"
             },
             {
                 "question": "Jesus taught that prayer should be ______.",
-                "a": "sincere",
-                "b": "showy",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "sincere",
+                "d": "showy",
+                "correct": "c"
             },
             {
                 "question": "Faith is ______.",
-                "a": "belief and trust in God",
-                "b": "doubt",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "belief and trust in God",
+                "c": "doubt",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "Jesus taught that faith can ______.",
@@ -10092,27 +10092,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The death of Jesus Christ was by ______.",
-                "a": "crucifixion",
-                "b": "stoning",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "stoning",
+                "b": "none",
+                "c": "both",
+                "d": "crucifixion",
+                "correct": "d"
             },
             {
                 "question": "Jesus was crucified at ______.",
-                "a": "Calvary",
-                "b": "Bethlehem",
-                "c": "Nazareth",
-                "d": "Jericho",
-                "correct": "a"
+                "a": "Nazareth",
+                "b": "Jericho",
+                "c": "Calvary",
+                "d": "Bethlehem",
+                "correct": "c"
             },
             {
                 "question": "Jesus died for the ______ of mankind.",
-                "a": "sins",
-                "b": "wealth",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "sins",
+                "c": "wealth",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "The resurrection of Jesus occurred on the ______ day.",
@@ -10124,27 +10124,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The resurrection is celebrated at ______.",
-                "a": "Easter",
-                "b": "Christmas",
-                "c": "Lent",
-                "d": "Advent",
-                "correct": "a"
+                "a": "Christmas",
+                "b": "Lent",
+                "c": "Advent",
+                "d": "Easter",
+                "correct": "d"
             },
             {
                 "question": "The resurrection shows Jesus' victory over ______.",
-                "a": "death",
-                "b": "wealth",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "death",
+                "d": "wealth",
+                "correct": "c"
             },
             {
                 "question": "The Great Commission commands believers to ______.",
-                "a": "make disciples of all nations",
-                "b": "stay home",
-                "c": "fight",
-                "d": "steal",
-                "correct": "a"
+                "a": "steal",
+                "b": "make disciples of all nations",
+                "c": "stay home",
+                "d": "fight",
+                "correct": "b"
             },
             {
                 "question": "The Great Commission is found in ______.",
@@ -10156,27 +10156,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The Holy Spirit descended on the disciples at ______.",
-                "a": "Pentecost",
-                "b": "Easter",
-                "c": "Christmas",
-                "d": "Lent",
-                "correct": "a"
+                "a": "Easter",
+                "b": "Christmas",
+                "c": "Lent",
+                "d": "Pentecost",
+                "correct": "d"
             },
             {
                 "question": "Pentecost is celebrated ______ days after Easter.",
-                "a": "50",
-                "b": "40",
-                "c": "30",
-                "d": "10",
-                "correct": "a"
+                "a": "30",
+                "b": "10",
+                "c": "50",
+                "d": "40",
+                "correct": "c"
             },
             {
                 "question": "The Holy Spirit gives ______.",
-                "a": "power and gifts",
-                "b": "only power",
-                "c": "only gifts",
-                "d": "nothing",
-                "correct": "a"
+                "a": "nothing",
+                "b": "power and gifts",
+                "c": "only power",
+                "d": "only gifts",
+                "correct": "b"
             },
             {
                 "question": "Paul's missionary journeys spread ______.",
@@ -10188,27 +10188,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Paul was converted on the road to ______.",
-                "a": "Damascus",
-                "b": "Jerusalem",
-                "c": "Rome",
-                "d": "Athens",
-                "correct": "a"
+                "a": "Jerusalem",
+                "b": "Rome",
+                "c": "Athens",
+                "d": "Damascus",
+                "correct": "d"
             },
             {
                 "question": "Paul became known as ______.",
-                "a": "Paul",
-                "b": "Peter",
-                "c": "John",
-                "d": "Stephen",
-                "correct": "a"
+                "a": "John",
+                "b": "Stephen",
+                "c": "Paul",
+                "d": "Peter",
+                "correct": "c"
             },
             {
                 "question": "Christian living in society involves ______.",
-                "a": "love and service",
-                "b": "fighting",
-                "c": "stealing",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "love and service",
+                "c": "fighting",
+                "d": "stealing",
+                "correct": "b"
             },
             {
                 "question": "Christians are called to be ______.",
@@ -10220,27 +10220,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Persecution of early Christians was ______.",
-                "a": "severe",
-                "b": "mild",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "mild",
+                "b": "none",
+                "c": "both",
+                "d": "severe",
+                "correct": "d"
             },
             {
                 "question": "The first Christian martyr was ______.",
-                "a": "Stephen",
-                "b": "Peter",
-                "c": "Paul",
-                "d": "John",
-                "correct": "a"
+                "a": "Paul",
+                "b": "John",
+                "c": "Stephen",
+                "d": "Peter",
+                "correct": "c"
             },
             {
                 "question": "Persecution helped to ______ the church.",
-                "a": "spread",
-                "b": "destroy",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "spread",
+                "c": "destroy",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "type": "theory",
@@ -10272,27 +10272,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Jesus taught His followers to forgive others as they want to be ______.",
-                "a": "rewarded",
-                "b": "feared",
-                "c": "forgiven",
-                "d": "praised",
-                "correct": "c"
-            },
-            {
-                "question": "The parable of the persistent widow teaches believers to ______.",
-                "a": "judge their neighbours",
-                "b": "pray continually",
-                "c": "seek wealth",
-                "d": "avoid helping others",
+                "a": "feared",
+                "b": "forgiven",
+                "c": "praised",
+                "d": "rewarded",
                 "correct": "b"
             },
             {
+                "question": "The parable of the persistent widow teaches believers to ______.",
+                "a": "seek wealth",
+                "b": "avoid helping others",
+                "c": "judge their neighbours",
+                "d": "pray continually",
+                "correct": "d"
+            },
+            {
                 "question": "The tax collector in Jesus' parable approached God with ______.",
-                "a": "humility",
-                "b": "pride",
-                "c": "anger",
-                "d": "boasting",
-                "correct": "a"
+                "a": "boasting",
+                "b": "humility",
+                "c": "pride",
+                "d": "anger",
+                "correct": "b"
             },
             {
                 "question": "Hebrews 11:1 describes faith as confidence in what we hope for and assurance about what we do not ______.",
@@ -10304,27 +10304,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Jesus used the mustard seed to illustrate the power of ______.",
-                "a": "politics",
-                "b": "education",
-                "c": "faith",
-                "d": "money",
-                "correct": "c"
-            },
-            {
-                "question": "Abraham demonstrated obedience by leaving his homeland when ______ called him.",
-                "a": "Caesar",
-                "b": "God",
-                "c": "Pharaoh",
-                "d": "Herod",
+                "a": "education",
+                "b": "faith",
+                "c": "money",
+                "d": "politics",
                 "correct": "b"
             },
             {
+                "question": "Abraham demonstrated obedience by leaving his homeland when ______ called him.",
+                "a": "Pharaoh",
+                "b": "Herod",
+                "c": "Caesar",
+                "d": "God",
+                "correct": "d"
+            },
+            {
                 "question": "Jesus prayed before His arrest in the Garden of ______.",
-                "a": "Gethsemane",
-                "b": "Eden",
-                "c": "Carmel",
-                "d": "Bethlehem",
-                "correct": "a"
+                "a": "Bethlehem",
+                "b": "Gethsemane",
+                "c": "Eden",
+                "d": "Carmel",
+                "correct": "b"
             },
             {
                 "question": "Judas identified Jesus to the arresting crowd with a ______.",
@@ -10336,27 +10336,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The Roman governor who authorised Jesus' crucifixion was ______.",
-                "a": "Felix",
-                "b": "Festus",
-                "c": "Pontius Pilate",
-                "d": "Herod the Great",
-                "correct": "c"
-            },
-            {
-                "question": "The name Golgotha means the place of the ______.",
-                "a": "garden",
-                "b": "skull",
-                "c": "cross",
-                "d": "temple",
+                "a": "Festus",
+                "b": "Pontius Pilate",
+                "c": "Herod the Great",
+                "d": "Felix",
                 "correct": "b"
             },
             {
+                "question": "The name Golgotha means the place of the ______.",
+                "a": "cross",
+                "b": "temple",
+                "c": "garden",
+                "d": "skull",
+                "correct": "d"
+            },
+            {
                 "question": "Joseph of Arimathea provided a tomb for the ______ of Jesus.",
-                "a": "burial",
-                "b": "baptism",
-                "c": "birth",
-                "d": "teaching",
-                "correct": "a"
+                "a": "teaching",
+                "b": "burial",
+                "c": "baptism",
+                "d": "birth",
+                "correct": "b"
             },
             {
                 "question": "The women who visited Jesus' tomb found the stone ______.",
@@ -10368,27 +10368,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Christians celebrate the resurrection of Jesus on ______.",
-                "a": "Christmas Day",
-                "b": "Pentecost Monday",
-                "c": "Easter Sunday",
-                "d": "Good Friday",
-                "correct": "c"
-            },
-            {
-                "question": "Two disciples met the risen Jesus on the road to ______.",
-                "a": "Bethany",
-                "b": "Emmaus",
-                "c": "Damascus",
-                "d": "Jericho",
+                "a": "Pentecost Monday",
+                "b": "Easter Sunday",
+                "c": "Good Friday",
+                "d": "Christmas Day",
                 "correct": "b"
             },
             {
+                "question": "Two disciples met the risen Jesus on the road to ______.",
+                "a": "Damascus",
+                "b": "Jericho",
+                "c": "Bethany",
+                "d": "Emmaus",
+                "correct": "d"
+            },
+            {
                 "question": "The Great Commission is recorded at the end of the Gospel of ______.",
-                "a": "Matthew",
-                "b": "Mark only",
-                "c": "Luke only",
-                "d": "John only",
-                "correct": "a"
+                "a": "John only",
+                "b": "Matthew",
+                "c": "Mark only",
+                "d": "Luke only",
+                "correct": "b"
             },
             {
                 "question": "Jesus instructed His disciples to make disciples of ______.",
@@ -10400,27 +10400,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Christian baptism is performed in the name of the Father, Son and ______.",
-                "a": "David",
-                "b": "Elijah",
-                "c": "Holy Spirit",
-                "d": "Moses",
-                "correct": "c"
-            },
-            {
-                "question": "The disciples received the Holy Spirit on the day of ______.",
-                "a": "Sabbath",
-                "b": "Pentecost",
-                "c": "Passover",
-                "d": "Atonement",
+                "a": "Elijah",
+                "b": "Holy Spirit",
+                "c": "Moses",
+                "d": "David",
                 "correct": "b"
             },
             {
+                "question": "The disciples received the Holy Spirit on the day of ______.",
+                "a": "Passover",
+                "b": "Atonement",
+                "c": "Sabbath",
+                "d": "Pentecost",
+                "correct": "d"
+            },
+            {
                 "question": "At Pentecost, the disciples spoke in languages they had not previously ______.",
-                "a": "learned",
-                "b": "heard of",
-                "c": "written",
-                "d": "translated",
-                "correct": "a"
+                "a": "translated",
+                "b": "learned",
+                "c": "heard of",
+                "d": "written",
+                "correct": "b"
             },
             {
                 "question": "Peter urged the crowd at Pentecost to repent and be ______.",
@@ -10432,21 +10432,21 @@ const sssQuestionBank = {
             },
             {
                 "question": "Paul was travelling to ______ when he encountered Jesus in a vision.",
-                "a": "Jerusalem",
-                "b": "Antioch",
-                "c": "Damascus",
-                "d": "Rome",
-                "correct": "c"
+                "a": "Antioch",
+                "b": "Damascus",
+                "c": "Rome",
+                "d": "Jerusalem",
+                "correct": "b"
             }
         ],
         "Nigerian History": [
             {
                 "question": "The Nigerian independence movement fought for ______.",
-                "a": "independence",
-                "b": "colonial rule",
-                "c": "slavery",
-                "d": "war",
-                "correct": "a"
+                "a": "war",
+                "b": "independence",
+                "c": "colonial rule",
+                "d": "slavery",
+                "correct": "b"
             },
             {
                 "question": "Nigeria gained independence in ______.",
@@ -10458,27 +10458,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The first Prime Minister of Nigeria was ______.",
-                "a": "Tafawa Balewa",
-                "b": "Nnamdi Azikiwe",
-                "c": "Obafemi Awolowo",
-                "d": "Ahmadu Bello",
-                "correct": "a"
+                "a": "Nnamdi Azikiwe",
+                "b": "Obafemi Awolowo",
+                "c": "Ahmadu Bello",
+                "d": "Tafawa Balewa",
+                "correct": "d"
             },
             {
                 "question": "The First Republic was from ______.",
-                "a": "1960–1966",
-                "b": "1970–1979",
-                "c": "1980–1990",
-                "d": "1999–2007",
-                "correct": "a"
+                "a": "1980–1990",
+                "b": "1999–2007",
+                "c": "1960–1966",
+                "d": "1970–1979",
+                "correct": "c"
             },
             {
                 "question": "Military rule in Nigeria began in ______.",
-                "a": "1966",
-                "b": "1960",
-                "c": "1963",
-                "d": "1979",
-                "correct": "a"
+                "a": "1979",
+                "b": "1966",
+                "c": "1960",
+                "d": "1963",
+                "correct": "b"
             },
             {
                 "question": "The first military coup in Nigeria was in ______.",
@@ -10490,27 +10490,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The Nigerian Civil War occurred in ______.",
-                "a": "1967–1970",
-                "b": "1960–1963",
-                "c": "1970–1979",
-                "d": "1990–1999",
-                "correct": "a"
+                "a": "1960–1963",
+                "b": "1970–1979",
+                "c": "1990–1999",
+                "d": "1967–1970",
+                "correct": "d"
             },
             {
                 "question": "The Nigerian Civil War was also called the ______ War.",
-                "a": "Biafra",
-                "b": "World",
-                "c": "Cold",
-                "d": "Gulf",
-                "correct": "a"
+                "a": "Cold",
+                "b": "Gulf",
+                "c": "Biafra",
+                "d": "World",
+                "correct": "c"
             },
             {
                 "question": "The civil war ended in ______.",
-                "a": "1970",
-                "b": "1967",
-                "c": "1960",
-                "d": "1979",
-                "correct": "a"
+                "a": "1979",
+                "b": "1970",
+                "c": "1967",
+                "d": "1960",
+                "correct": "b"
             },
             {
                 "question": "Post-civil war reconstruction involved ______.",
@@ -10522,27 +10522,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Reconstruction was helped by ______.",
-                "a": "the \"3Rs\" policy",
-                "b": "war",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "war",
+                "b": "none",
+                "c": "both",
+                "d": "the \"3Rs\" policy",
+                "correct": "d"
             },
             {
                 "question": "The \"3Rs\" stand for ______.",
-                "a": "Reconstruction, Rehabilitation and Reconciliation",
-                "b": "only Reconstruction",
-                "c": "only Rehabilitation",
-                "d": "only Reconciliation",
-                "correct": "a"
+                "a": "only Rehabilitation",
+                "b": "only Reconciliation",
+                "c": "Reconstruction, Rehabilitation and Reconciliation",
+                "d": "only Reconstruction",
+                "correct": "c"
             },
             {
                 "question": "Nigeria returned to civilian rule in ______.",
-                "a": "1979",
-                "b": "1960",
-                "c": "1966",
-                "d": "1983",
-                "correct": "a"
+                "a": "1983",
+                "b": "1979",
+                "c": "1960",
+                "d": "1966",
+                "correct": "b"
             },
             {
                 "question": "The Second Republic was from ______.",
@@ -10554,27 +10554,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Nigeria returned to democracy in ______.",
-                "a": "1999",
-                "b": "1989",
-                "c": "1993",
-                "d": "2003",
-                "correct": "a"
+                "a": "1989",
+                "b": "1993",
+                "c": "2003",
+                "d": "1999",
+                "correct": "d"
             },
             {
                 "question": "The Fourth Republic began in ______.",
-                "a": "1999",
-                "b": "1989",
-                "c": "1993",
-                "d": "2003",
-                "correct": "a"
+                "a": "1993",
+                "b": "2003",
+                "c": "1999",
+                "d": "1989",
+                "correct": "c"
             },
             {
                 "question": "Nigeria is a member of ______.",
-                "a": "AU, UN and ECOWAS",
-                "b": "NATO",
-                "c": "EU",
-                "d": "ASEAN",
-                "correct": "a"
+                "a": "ASEAN",
+                "b": "AU, UN and ECOWAS",
+                "c": "NATO",
+                "d": "EU",
+                "correct": "b"
             },
             {
                 "question": "ECOWAS stands for ______.",
@@ -10586,19 +10586,19 @@ const sssQuestionBank = {
             },
             {
                 "question": "The AU stands for ______.",
-                "a": "African Union",
-                "b": "American Union",
-                "c": "Asian Union",
-                "d": "Atlantic Union",
-                "correct": "a"
+                "a": "American Union",
+                "b": "Asian Union",
+                "c": "Atlantic Union",
+                "d": "African Union",
+                "correct": "d"
             },
             {
                 "question": "The UN stands for ______.",
-                "a": "United Nations",
-                "b": "United Nigeria",
-                "c": "Universal Nations",
-                "d": "Union of Nations",
-                "correct": "a"
+                "a": "Universal Nations",
+                "b": "Union of Nations",
+                "c": "United Nations",
+                "d": "United Nigeria",
+                "correct": "c"
             },
             {
                 "type": "theory",
@@ -10622,11 +10622,11 @@ const sssQuestionBank = {
             },
             {
                 "question": "Herbert Macaulay is remembered as a pioneer of Nigerian ______.",
-                "a": "military rule",
-                "b": "oil production",
-                "c": "civil service",
-                "d": "nationalism",
-                "correct": "d"
+                "a": "nationalism",
+                "b": "military rule",
+                "c": "oil production",
+                "d": "civil service",
+                "correct": "a"
             },
             {
                 "question": "The nationalist newspaper associated with Nnamdi Azikiwe was the ______.",
@@ -10638,27 +10638,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The NCNC was closely associated with ______.",
-                "a": "Yakubu Gowon",
-                "b": "Nnamdi Azikiwe",
-                "c": "Ahmadu Bello",
-                "d": "Obafemi Awolowo",
-                "correct": "b"
-            },
-            {
-                "question": "The Action Group was founded by ______.",
-                "a": "Obafemi Awolowo",
-                "b": "Nnamdi Azikiwe",
-                "c": "Aminu Kano",
-                "d": "Tafawa Balewa",
+                "a": "Nnamdi Azikiwe",
+                "b": "Ahmadu Bello",
+                "c": "Obafemi Awolowo",
+                "d": "Yakubu Gowon",
                 "correct": "a"
             },
             {
+                "question": "The Action Group was founded by ______.",
+                "a": "Aminu Kano",
+                "b": "Tafawa Balewa",
+                "c": "Obafemi Awolowo",
+                "d": "Nnamdi Azikiwe",
+                "correct": "c"
+            },
+            {
                 "question": "The Northern People's Congress was led by ______.",
-                "a": "Herbert Macaulay",
-                "b": "M.K.O. Abiola",
-                "c": "Aguiyi-Ironsi",
-                "d": "Ahmadu Bello",
-                "correct": "d"
+                "a": "Ahmadu Bello",
+                "b": "Herbert Macaulay",
+                "c": "M.K.O. Abiola",
+                "d": "Aguiyi-Ironsi",
+                "correct": "a"
             },
             {
                 "question": "The Richards Constitution was introduced in ______.",
@@ -10670,27 +10670,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The Macpherson Constitution came into operation in ______.",
-                "a": "1963",
-                "b": "1951",
-                "c": "1946",
-                "d": "1954",
-                "correct": "b"
-            },
-            {
-                "question": "The Lyttleton Constitution was introduced in ______.",
-                "a": "1954",
+                "a": "1951",
                 "b": "1946",
-                "c": "1951",
-                "d": "1979",
+                "c": "1954",
+                "d": "1963",
                 "correct": "a"
             },
             {
+                "question": "The Lyttleton Constitution was introduced in ______.",
+                "a": "1951",
+                "b": "1979",
+                "c": "1954",
+                "d": "1946",
+                "correct": "c"
+            },
+            {
                 "question": "Nigeria became a republic in ______.",
-                "a": "1960",
-                "b": "1954",
-                "c": "1966",
-                "d": "1963",
-                "correct": "d"
+                "a": "1963",
+                "b": "1960",
+                "c": "1954",
+                "d": "1966",
+                "correct": "a"
             },
             {
                 "question": "The first Governor-General of independent Nigeria was ______.",
@@ -10702,27 +10702,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The January 1966 coup was carried out by ______.",
-                "a": "foreign journalists",
-                "b": "military officers",
-                "c": "traditional rulers",
-                "d": "student unions",
-                "correct": "b"
-            },
-            {
-                "question": "After the July 1966 counter-coup, ______ became Head of State.",
-                "a": "Yakubu Gowon",
-                "b": "Murtala Mohammed",
-                "c": "Olusegun Obasanjo",
-                "d": "Shehu Shagari",
+                "a": "military officers",
+                "b": "traditional rulers",
+                "c": "student unions",
+                "d": "foreign journalists",
                 "correct": "a"
             },
             {
+                "question": "After the July 1966 counter-coup, ______ became Head of State.",
+                "a": "Olusegun Obasanjo",
+                "b": "Shehu Shagari",
+                "c": "Yakubu Gowon",
+                "d": "Murtala Mohammed",
+                "correct": "c"
+            },
+            {
                 "question": "A major political cause of the Nigerian Civil War was disagreement over ______.",
-                "a": "the national football league",
-                "b": "the national anthem",
-                "c": "the location of the capital only",
-                "d": "the unity and structure of the federation",
-                "correct": "d"
+                "a": "the unity and structure of the federation",
+                "b": "the national football league",
+                "c": "the national anthem",
+                "d": "the location of the capital only",
+                "correct": "a"
             },
             {
                 "question": "The secessionist state during the civil war was known as ______.",
@@ -10734,27 +10734,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The leader of Biafra was ______.",
-                "a": "Murtala Mohammed",
-                "b": "Chukwuemeka Odumegwu Ojukwu",
-                "c": "Yakubu Gowon",
-                "d": "Aguiyi-Ironsi",
-                "correct": "b"
-            },
-            {
-                "question": "The Nigerian Civil War began on 6 July ______.",
-                "a": "1967",
-                "b": "1960",
-                "c": "1963",
-                "d": "1970",
+                "a": "Chukwuemeka Odumegwu Ojukwu",
+                "b": "Yakubu Gowon",
+                "c": "Aguiyi-Ironsi",
+                "d": "Murtala Mohammed",
                 "correct": "a"
             },
             {
+                "question": "The Nigerian Civil War began on 6 July ______.",
+                "a": "1963",
+                "b": "1970",
+                "c": "1967",
+                "d": "1960",
+                "correct": "c"
+            },
+            {
                 "question": "The civil war ended in January ______.",
-                "a": "1967",
-                "b": "1975",
-                "c": "1983",
-                "d": "1970",
-                "correct": "d"
+                "a": "1970",
+                "b": "1967",
+                "c": "1975",
+                "d": "1983",
+                "correct": "a"
             },
             {
                 "question": "One major humanitarian consequence of the civil war was ______.",
@@ -10766,27 +10766,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The federal post-war policy of reconciliation aimed to promote ______.",
-                "a": "colonial administration",
-                "b": "national healing and reintegration",
-                "c": "permanent division",
-                "d": "military expansion",
-                "correct": "b"
-            },
-            {
-                "question": "The 3Rs policy was introduced under General ______.",
-                "a": "Yakubu Gowon",
-                "b": "Nnamdi Azikiwe",
-                "c": "Shehu Shagari",
-                "d": "Ibrahim Babangida",
+                "a": "national healing and reintegration",
+                "b": "permanent division",
+                "c": "military expansion",
+                "d": "colonial administration",
                 "correct": "a"
             },
             {
+                "question": "The 3Rs policy was introduced under General ______.",
+                "a": "Shehu Shagari",
+                "b": "Ibrahim Babangida",
+                "c": "Yakubu Gowon",
+                "d": "Nnamdi Azikiwe",
+                "correct": "c"
+            },
+            {
                 "question": "Nigeria was a founding member of the Organisation of African Unity in ______.",
-                "a": "1975",
-                "b": "1985",
-                "c": "2002",
-                "d": "1963",
-                "correct": "d"
+                "a": "1963",
+                "b": "1975",
+                "c": "1985",
+                "d": "2002",
+                "correct": "a"
             },
             {
                 "question": "The African Union officially replaced the OAU in ______.",
@@ -10798,27 +10798,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "ECOWAS was established in ______.",
-                "a": "1999",
-                "b": "1975",
-                "c": "1960",
-                "d": "1985",
-                "correct": "b"
-            },
-            {
-                "question": "One major objective of ECOWAS is to promote ______.",
-                "a": "economic integration in West Africa",
-                "b": "colonial administration",
-                "c": "military rule",
-                "d": "division of West Africa",
+                "a": "1975",
+                "b": "1960",
+                "c": "1985",
+                "d": "1999",
                 "correct": "a"
             },
             {
+                "question": "One major objective of ECOWAS is to promote ______.",
+                "a": "military rule",
+                "b": "division of West Africa",
+                "c": "economic integration in West Africa",
+                "d": "colonial administration",
+                "correct": "c"
+            },
+            {
                 "question": "Nigeria's membership of the United Nations promotes international ______.",
-                "a": "isolation",
-                "b": "colonisation",
-                "c": "censorship",
-                "d": "cooperation",
-                "correct": "d"
+                "a": "cooperation",
+                "b": "isolation",
+                "c": "colonisation",
+                "d": "censorship",
+                "correct": "a"
             },
             {
                 "question": "International organisations can help Nigeria through technical assistance and ______.",
@@ -10832,11 +10832,11 @@ const sssQuestionBank = {
         "Commerce": [
             {
                 "question": "A sole proprietorship is owned by ______ person(s).",
-                "a": "one",
-                "b": "two",
-                "c": "three",
-                "d": "four",
-                "correct": "a"
+                "a": "four",
+                "b": "one",
+                "c": "two",
+                "d": "three",
+                "correct": "b"
             },
             {
                 "question": "A sole proprietorship has ______ liability.",
@@ -10848,27 +10848,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A partnership is owned by ______ persons.",
-                "a": "two or more",
-                "b": "one",
-                "c": "zero",
-                "d": "none",
-                "correct": "a"
+                "a": "one",
+                "b": "zero",
+                "c": "none",
+                "d": "two or more",
+                "correct": "d"
             },
             {
                 "question": "Types of partnership include ______.",
-                "a": "general and limited",
-                "b": "only general",
-                "c": "only limited",
-                "d": "none",
-                "correct": "a"
+                "a": "only limited",
+                "b": "none",
+                "c": "general and limited",
+                "d": "only general",
+                "correct": "c"
             },
             {
                 "question": "A joint-stock company is owned by ______.",
-                "a": "shareholders",
-                "b": "one person",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "shareholders",
+                "c": "one person",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "Types of companies include ______.",
@@ -10880,27 +10880,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A public enterprise is owned by ______.",
-                "a": "the government",
-                "b": "individuals",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "individuals",
+                "b": "none",
+                "c": "both",
+                "d": "the government",
+                "correct": "d"
             },
             {
                 "question": "Sources of business finance include ______.",
-                "a": "loans and shares",
-                "b": "only loans",
-                "c": "only shares",
-                "d": "none",
-                "correct": "a"
+                "a": "only shares",
+                "b": "none",
+                "c": "loans and shares",
+                "d": "only loans",
+                "correct": "c"
             },
             {
                 "question": "Insurance provides ______.",
-                "a": "protection against risk",
-                "b": "food",
-                "c": "clothes",
-                "d": "cars",
-                "correct": "a"
+                "a": "cars",
+                "b": "protection against risk",
+                "c": "food",
+                "d": "clothes",
+                "correct": "b"
             },
             {
                 "question": "Principles of insurance include ______.",
@@ -10912,27 +10912,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The money market deals in ______.",
-                "a": "short-term funds",
-                "b": "long-term funds",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "long-term funds",
+                "b": "none",
+                "c": "both",
+                "d": "short-term funds",
+                "correct": "d"
             },
             {
                 "question": "The capital market deals in ______.",
-                "a": "long-term funds",
-                "b": "short-term funds",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "long-term funds",
+                "d": "short-term funds",
+                "correct": "c"
             },
             {
                 "question": "The stock exchange is a market for ______.",
-                "a": "shares and stocks",
-                "b": "food",
-                "c": "clothes",
-                "d": "cars",
-                "correct": "a"
+                "a": "cars",
+                "b": "shares and stocks",
+                "c": "food",
+                "d": "clothes",
+                "correct": "b"
             },
             {
                 "question": "Globalization is the ______ of economies.",
@@ -10944,11 +10944,11 @@ const sssQuestionBank = {
             },
             {
                 "question": "Globalization affects commerce by ______.",
-                "a": "increasing trade",
-                "b": "reducing trade",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "reducing trade",
+                "b": "none",
+                "c": "both",
+                "d": "increasing trade",
+                "correct": "d"
             },
             {
                 "type": "theory",
@@ -10972,19 +10972,19 @@ const sssQuestionBank = {
             },
             {
                 "question": "A business owned and controlled by one individual is a ______.",
-                "a": "partnership",
-                "b": "public corporation",
-                "c": "co-operative",
-                "d": "sole proprietorship",
-                "correct": "d"
+                "a": "co-operative",
+                "b": "sole proprietorship",
+                "c": "partnership",
+                "d": "public corporation",
+                "correct": "b"
             },
             {
                 "question": "The person who owns a sole proprietorship is called the ______.",
-                "a": "debenture holder",
-                "b": "trustee",
-                "c": "proprietor",
-                "d": "shareholder",
-                "correct": "c"
+                "a": "shareholder",
+                "b": "debenture holder",
+                "c": "trustee",
+                "d": "proprietor",
+                "correct": "d"
             },
             {
                 "question": "The owner of a sole proprietorship receives the business ______.",
@@ -10996,27 +10996,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A major source of capital for a sole trader is ______.",
-                "a": "personal savings",
-                "b": "public share issue",
-                "c": "debenture issue",
-                "d": "government treasury bills",
-                "correct": "a"
-            },
-            {
-                "question": "One advantage of a sole trader is that business information can be kept ______.",
-                "a": "published to all competitors",
-                "b": "controlled by shareholders",
-                "c": "submitted to foreign banks",
-                "d": "private",
+                "a": "public share issue",
+                "b": "debenture issue",
+                "c": "government treasury bills",
+                "d": "personal savings",
                 "correct": "d"
             },
             {
+                "question": "One advantage of a sole trader is that business information can be kept ______.",
+                "a": "submitted to foreign banks",
+                "b": "private",
+                "c": "published to all competitors",
+                "d": "controlled by shareholders",
+                "correct": "b"
+            },
+            {
                 "question": "A partnership agreement is also known as a partnership ______.",
-                "a": "bill of exchange",
-                "b": "policy",
-                "c": "deed",
-                "d": "share certificate",
-                "correct": "c"
+                "a": "share certificate",
+                "b": "bill of exchange",
+                "c": "policy",
+                "d": "deed",
+                "correct": "d"
             },
             {
                 "question": "A partner who takes part in daily management is an ______ partner.",
@@ -11028,27 +11028,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A partner whose name is lent to a firm but who takes no active role is a ______ partner.",
-                "a": "nominal",
-                "b": "active",
-                "c": "secretary",
-                "d": "auditor",
-                "correct": "a"
-            },
-            {
-                "question": "A limited partner's liability is restricted to the amount of ______.",
-                "a": "all personal property",
-                "b": "the firm's annual sales",
-                "c": "the partners' salaries",
-                "d": "capital contributed",
+                "a": "active",
+                "b": "secretary",
+                "c": "auditor",
+                "d": "nominal",
                 "correct": "d"
             },
             {
+                "question": "A limited partner's liability is restricted to the amount of ______.",
+                "a": "the partners' salaries",
+                "b": "capital contributed",
+                "c": "all personal property",
+                "d": "the firm's annual sales",
+                "correct": "b"
+            },
+            {
                 "question": "The owners of a joint-stock company are called ______.",
-                "a": "customers",
-                "b": "creditors",
-                "c": "shareholders",
-                "d": "debtors",
-                "correct": "c"
+                "a": "debtors",
+                "b": "customers",
+                "c": "creditors",
+                "d": "shareholders",
+                "correct": "d"
             },
             {
                 "question": "A certificate showing ownership of shares is called a share ______.",
@@ -11060,27 +11060,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A company that can invite the public to buy its shares is a ______ company.",
-                "a": "public limited",
-                "b": "sole trading",
-                "c": "private family",
-                "d": "partnership",
-                "correct": "a"
-            },
-            {
-                "question": "A company whose shares are not offered to the general public is usually ______.",
-                "a": "public corporation",
-                "b": "co-operative society",
-                "c": "government ministry",
-                "d": "private limited",
+                "a": "sole trading",
+                "b": "private family",
+                "c": "partnership",
+                "d": "public limited",
                 "correct": "d"
             },
             {
+                "question": "A company whose shares are not offered to the general public is usually ______.",
+                "a": "government ministry",
+                "b": "private limited",
+                "c": "public corporation",
+                "d": "co-operative society",
+                "correct": "b"
+            },
+            {
                 "question": "A public enterprise is owned or controlled by the ______.",
-                "a": "foreign customers",
-                "b": "trade union alone",
-                "c": "government",
-                "d": "one private trader",
-                "correct": "c"
+                "a": "one private trader",
+                "b": "foreign customers",
+                "c": "trade union alone",
+                "d": "government",
+                "correct": "d"
             },
             {
                 "question": "A public enterprise may be established to provide essential ______.",
@@ -11092,27 +11092,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A common problem of public enterprises is political ______.",
-                "a": "interference",
-                "b": "competition from households",
-                "c": "shareholder voting",
-                "d": "private ownership",
-                "correct": "a"
-            },
-            {
-                "question": "Working capital is the money used for the day-to-day running of a ______.",
-                "a": "country's constitution",
-                "b": "family ceremony",
-                "c": "court case",
-                "d": "business",
+                "a": "competition from households",
+                "b": "shareholder voting",
+                "c": "private ownership",
+                "d": "interference",
                 "correct": "d"
             },
             {
+                "question": "Working capital is the money used for the day-to-day running of a ______.",
+                "a": "court case",
+                "b": "business",
+                "c": "country's constitution",
+                "d": "family ceremony",
+                "correct": "b"
+            },
+            {
                 "question": "A bank loan is an example of ______ finance.",
-                "a": "personal savings only",
-                "b": "retained profit",
-                "c": "external",
-                "d": "internal",
-                "correct": "c"
+                "a": "internal",
+                "b": "personal savings only",
+                "c": "retained profit",
+                "d": "external",
+                "correct": "d"
             },
             {
                 "question": "Retained earnings are profits kept in the business for ______.",
@@ -11124,27 +11124,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A hire-purchase agreement allows a buyer to pay for goods by ______.",
-                "a": "instalments",
-                "b": "one free transfer",
-                "c": "barter only",
-                "d": "annual dividends",
-                "correct": "a"
-            },
-            {
-                "question": "Trade credit is commonly granted by a supplier to a ______.",
-                "a": "competitor",
-                "b": "tax authority",
-                "c": "share registrar",
-                "d": "buyer",
+                "a": "one free transfer",
+                "b": "barter only",
+                "c": "annual dividends",
+                "d": "instalments",
                 "correct": "d"
             },
             {
+                "question": "Trade credit is commonly granted by a supplier to a ______.",
+                "a": "share registrar",
+                "b": "buyer",
+                "c": "competitor",
+                "d": "tax authority",
+                "correct": "b"
+            },
+            {
                 "question": "The insurance principle requiring honesty from both parties is ______.",
-                "a": "subrogation",
-                "b": "proximate cause",
-                "c": "utmost good faith",
-                "d": "contribution",
-                "correct": "c"
+                "a": "contribution",
+                "b": "subrogation",
+                "c": "proximate cause",
+                "d": "utmost good faith",
+                "correct": "d"
             },
             {
                 "question": "The principle of insurable interest requires the insured to face a possible ______.",
@@ -11156,27 +11156,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The principle of indemnity prevents an insured person from making a ______.",
-                "a": "profit from a loss",
-                "b": "valid claim",
-                "c": "premium payment",
-                "d": "written contract",
-                "correct": "a"
-            },
-            {
-                "question": "The principle of subrogation gives the insurer the right to recover from a responsible ______.",
-                "a": "policyholder's neighbour automatically",
-                "b": "tax office",
-                "c": "shareholder",
-                "d": "third party",
+                "a": "valid claim",
+                "b": "premium payment",
+                "c": "written contract",
+                "d": "profit from a loss",
                 "correct": "d"
             },
             {
+                "question": "The principle of subrogation gives the insurer the right to recover from a responsible ______.",
+                "a": "shareholder",
+                "b": "third party",
+                "c": "policyholder's neighbour automatically",
+                "d": "tax office",
+                "correct": "b"
+            },
+            {
                 "question": "A treasury bill is normally a short-term instrument of the ______.",
-                "a": "commodity market",
-                "b": "labour market",
-                "c": "money market",
-                "d": "capital market",
-                "correct": "c"
+                "a": "capital market",
+                "b": "commodity market",
+                "c": "labour market",
+                "d": "money market",
+                "correct": "d"
             },
             {
                 "question": "Commercial paper is used by companies to raise ______ funds.",
@@ -11188,27 +11188,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Shares and long-term bonds are traded mainly in the ______.",
-                "a": "capital market",
-                "b": "money market",
-                "c": "retail market",
-                "d": "foreign exchange bureau",
-                "correct": "a"
-            },
-            {
-                "question": "The first sale of newly issued shares takes place in the ______ market.",
-                "a": "secondary",
-                "b": "black",
-                "c": "commodity",
-                "d": "primary",
+                "a": "money market",
+                "b": "retail market",
+                "c": "foreign exchange bureau",
+                "d": "capital market",
                 "correct": "d"
             },
             {
-                "question": "Investors trade previously issued securities in the ______ market.",
-                "a": "labour",
-                "b": "consumer",
+                "question": "The first sale of newly issued shares takes place in the ______ market.",
+                "a": "commodity",
+                "b": "primary",
                 "c": "secondary",
-                "d": "primary",
-                "correct": "c"
+                "d": "black",
+                "correct": "b"
+            },
+            {
+                "question": "Investors trade previously issued securities in the ______ market.",
+                "a": "primary",
+                "b": "labour",
+                "c": "consumer",
+                "d": "secondary",
+                "correct": "d"
             },
             {
                 "question": "Globalization has made it easier for businesses to reach ______ markets.",
@@ -11222,19 +11222,19 @@ const sssQuestionBank = {
         "Marketing": [
             {
                 "question": "Marketing is the ______ of goods and services to consumers.",
-                "a": "distribution and promotion",
-                "b": "production only",
-                "c": "consumption only",
-                "d": "none",
-                "correct": "a"
+                "a": "consumption only",
+                "b": "none",
+                "c": "distribution and promotion",
+                "d": "production only",
+                "correct": "c"
             },
             {
                 "question": "The nature of marketing includes ______.",
-                "a": "product, price, place and promotion",
-                "b": "only product",
-                "c": "only price",
-                "d": "only place",
-                "correct": "a"
+                "a": "only place",
+                "b": "product, price, place and promotion",
+                "c": "only product",
+                "d": "only price",
+                "correct": "b"
             },
             {
                 "question": "Product refers to ______.",
@@ -11246,27 +11246,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Price is the ______ of a product.",
-                "a": "amount charged",
-                "b": "colour",
-                "c": "size",
-                "d": "shape",
-                "correct": "a"
+                "a": "colour",
+                "b": "size",
+                "c": "shape",
+                "d": "amount charged",
+                "correct": "d"
             },
             {
                 "question": "Place refers to ______.",
-                "a": "where the product is sold",
-                "b": "the colour",
-                "c": "the size",
-                "d": "the shape",
-                "correct": "a"
+                "a": "the size",
+                "b": "the shape",
+                "c": "where the product is sold",
+                "d": "the colour",
+                "correct": "c"
             },
             {
                 "question": "Promotion refers to ______.",
-                "a": "activities to increase sales",
-                "b": "reducing price only",
-                "c": "none",
-                "d": "only advertising",
-                "correct": "a"
+                "a": "only advertising",
+                "b": "activities to increase sales",
+                "c": "reducing price only",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "Consumer behaviour is the study of ______.",
@@ -11278,27 +11278,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Market research helps to ______.",
-                "a": "understand consumers",
-                "b": "fight",
-                "c": "steal",
-                "d": "litter",
-                "correct": "a"
+                "a": "fight",
+                "b": "steal",
+                "c": "litter",
+                "d": "understand consumers",
+                "correct": "d"
             },
             {
                 "question": "Branding is the ______ of a product.",
-                "a": "name or symbol",
-                "b": "colour only",
-                "c": "size only",
-                "d": "none",
-                "correct": "a"
+                "a": "size only",
+                "b": "none",
+                "c": "name or symbol",
+                "d": "colour only",
+                "correct": "c"
             },
             {
                 "question": "Packaging protects ______.",
-                "a": "products",
-                "b": "only consumers",
-                "c": "only sellers",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "products",
+                "c": "only consumers",
+                "d": "only sellers",
+                "correct": "b"
             },
             {
                 "question": "Digital marketing uses ______.",
@@ -11310,11 +11310,11 @@ const sssQuestionBank = {
             },
             {
                 "question": "Emerging trends in marketing include ______.",
-                "a": "digital marketing",
-                "b": "only traditional marketing",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "only traditional marketing",
+                "b": "none",
+                "c": "both",
+                "d": "digital marketing",
+                "correct": "d"
             },
             {
                 "type": "theory",
@@ -11338,19 +11338,19 @@ const sssQuestionBank = {
             },
             {
                 "question": "The marketing concept begins with identifying customer ______.",
-                "a": "tax liabilities",
-                "b": "political opinions",
-                "c": "family names",
-                "d": "needs and wants",
-                "correct": "d"
+                "a": "family names",
+                "b": "needs and wants",
+                "c": "tax liabilities",
+                "d": "political opinions",
+                "correct": "b"
             },
             {
                 "question": "Marketing is broader than selling because it includes research, pricing and ______.",
-                "a": "auditing only",
-                "b": "manufacturing only",
-                "c": "promotion",
-                "d": "punishment",
-                "correct": "c"
+                "a": "punishment",
+                "b": "auditing only",
+                "c": "manufacturing only",
+                "d": "promotion",
+                "correct": "d"
             },
             {
                 "question": "A market consists of actual and potential ______.",
@@ -11362,27 +11362,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A product can be tangible or ______.",
-                "a": "intangible",
-                "b": "invisible only",
-                "c": "illegal",
-                "d": "unusable",
-                "correct": "a"
-            },
-            {
-                "question": "The stage of a product life cycle with rapidly rising sales is the ______ stage.",
-                "a": "decline",
-                "b": "withdrawal",
-                "c": "saturation only",
-                "d": "growth",
+                "a": "invisible only",
+                "b": "illegal",
+                "c": "unusable",
+                "d": "intangible",
                 "correct": "d"
             },
             {
+                "question": "The stage of a product life cycle with rapidly rising sales is the ______ stage.",
+                "a": "saturation only",
+                "b": "growth",
+                "c": "decline",
+                "d": "withdrawal",
+                "correct": "b"
+            },
+            {
                 "question": "At the maturity stage of a product life cycle, sales growth usually ______.",
-                "a": "starts at zero",
-                "b": "doubles every day",
-                "c": "slows down",
-                "d": "becomes impossible",
-                "correct": "c"
+                "a": "becomes impossible",
+                "b": "starts at zero",
+                "c": "doubles every day",
+                "d": "slows down",
+                "correct": "d"
             },
             {
                 "question": "A business may use penetration pricing to attract customers quickly with a ______ initial price.",
@@ -11394,27 +11394,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Price skimming is most suitable when a new product has strong demand and ______.",
-                "a": "few direct competitors",
-                "b": "no buyers",
-                "c": "no unique features",
-                "d": "a legal ban",
-                "correct": "a"
-            },
-            {
-                "question": "Place in the marketing mix concerns product ______.",
-                "a": "manufacturing cost only",
-                "b": "brand colour only",
-                "c": "staff salaries",
-                "d": "distribution",
+                "a": "no buyers",
+                "b": "no unique features",
+                "c": "a legal ban",
+                "d": "few direct competitors",
                 "correct": "d"
             },
             {
+                "question": "Place in the marketing mix concerns product ______.",
+                "a": "staff salaries",
+                "b": "distribution",
+                "c": "manufacturing cost only",
+                "d": "brand colour only",
+                "correct": "b"
+            },
+            {
                 "question": "A direct channel of distribution has no ______.",
-                "a": "consumer",
-                "b": "product",
-                "c": "intermediary",
-                "d": "producer",
-                "correct": "c"
+                "a": "producer",
+                "b": "consumer",
+                "c": "product",
+                "d": "intermediary",
+                "correct": "d"
             },
             {
                 "question": "A wholesaler usually sells goods in large quantities to ______.",
@@ -11426,27 +11426,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A retailer provides convenience by selling goods in ______ quantities.",
-                "a": "small",
-                "b": "industrial",
-                "c": "unlimited",
-                "d": "export-only",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising differs from personal selling because it is generally ______.",
-                "a": "always face-to-face",
-                "b": "never paid for",
-                "c": "only done by retailers",
-                "d": "non-personal",
+                "a": "industrial",
+                "b": "unlimited",
+                "c": "export-only",
+                "d": "small",
                 "correct": "d"
             },
             {
+                "question": "Advertising differs from personal selling because it is generally ______.",
+                "a": "only done by retailers",
+                "b": "non-personal",
+                "c": "always face-to-face",
+                "d": "never paid for",
+                "correct": "b"
+            },
+            {
                 "question": "A sales promotion technique that offers a temporary price reduction is a ______.",
-                "a": "market survey",
-                "b": "brand audit",
-                "c": "discount",
-                "d": "trademark",
-                "correct": "c"
+                "a": "trademark",
+                "b": "market survey",
+                "c": "brand audit",
+                "d": "discount",
+                "correct": "d"
             },
             {
                 "question": "A free sample is used to encourage consumers to ______ a product.",
@@ -11458,27 +11458,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Public relations seeks to maintain good relationships with an organisation's ______.",
-                "a": "publics",
-                "b": "competitors' suppliers only",
-                "c": "machines",
-                "d": "raw materials",
-                "correct": "a"
-            },
-            {
-                "question": "Market segmentation helps a firm design offers for specific customer ______.",
-                "a": "machines",
-                "b": "governments only",
-                "c": "warehouses",
-                "d": "groups",
+                "a": "competitors' suppliers only",
+                "b": "machines",
+                "c": "raw materials",
+                "d": "publics",
                 "correct": "d"
             },
             {
+                "question": "Market segmentation helps a firm design offers for specific customer ______.",
+                "a": "warehouses",
+                "b": "groups",
+                "c": "machines",
+                "d": "governments only",
+                "correct": "b"
+            },
+            {
                 "question": "Geographic segmentation divides consumers according to their ______.",
-                "a": "brand loyalty",
-                "b": "education only",
-                "c": "location",
-                "d": "personality",
-                "correct": "c"
+                "a": "personality",
+                "b": "brand loyalty",
+                "c": "education only",
+                "d": "location",
+                "correct": "d"
             },
             {
                 "question": "Behavioural segmentation may consider usage rate and brand ______.",
@@ -11490,27 +11490,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A target market is selected after evaluating market ______.",
-                "a": "segments",
-                "b": "factory machines",
-                "c": "tax offices",
-                "d": "transport routes",
-                "correct": "a"
-            },
-            {
-                "question": "A brand symbol or design that identifies a product is part of its ______.",
-                "a": "price ceiling",
-                "b": "distribution cost",
-                "c": "sales tax",
-                "d": "brand identity",
+                "a": "factory machines",
+                "b": "tax offices",
+                "c": "transport routes",
+                "d": "segments",
                 "correct": "d"
             },
             {
+                "question": "A brand symbol or design that identifies a product is part of its ______.",
+                "a": "sales tax",
+                "b": "brand identity",
+                "c": "price ceiling",
+                "d": "distribution cost",
+                "correct": "b"
+            },
+            {
                 "question": "A trademark helps prevent unauthorised use of a brand's ______.",
-                "a": "delivery van",
-                "b": "employee timetable",
-                "c": "identity",
-                "d": "warehouse",
-                "correct": "c"
+                "a": "warehouse",
+                "b": "delivery van",
+                "c": "employee timetable",
+                "d": "identity",
+                "correct": "d"
             },
             {
                 "question": "Protective packaging helps prevent damage during handling and ______.",
@@ -11522,27 +11522,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A label that lists ingredients helps consumers make informed ______.",
-                "a": "choices",
-                "b": "loans",
-                "c": "exports",
-                "d": "tax returns",
-                "correct": "a"
-            },
-            {
-                "question": "Digital marketing uses digital channels to reach and engage ______.",
-                "a": "only factory owners",
-                "b": "weather stations",
-                "c": "court officials",
-                "d": "customers",
+                "a": "loans",
+                "b": "exports",
+                "c": "tax returns",
+                "d": "choices",
                 "correct": "d"
             },
             {
+                "question": "Digital marketing uses digital channels to reach and engage ______.",
+                "a": "court officials",
+                "b": "customers",
+                "c": "only factory owners",
+                "d": "weather stations",
+                "correct": "b"
+            },
+            {
                 "question": "Search engine optimisation improves a website's visibility in ______ results.",
-                "a": "radio frequencies",
-                "b": "postal deliveries",
-                "c": "organic search",
-                "d": "printed newspapers",
-                "correct": "c"
+                "a": "printed newspapers",
+                "b": "radio frequencies",
+                "c": "postal deliveries",
+                "d": "organic search",
+                "correct": "d"
             },
             {
                 "question": "Pay-per-click advertising charges the advertiser when a user ______.",
@@ -11554,27 +11554,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "An influencer promotes a product to followers through online ______.",
-                "a": "content",
-                "b": "warehouse stock",
-                "c": "court documents",
-                "d": "bank cheques",
-                "correct": "a"
-            },
-            {
-                "question": "Email marketing is effective when messages are sent to a relevant ______.",
-                "a": "random telephone directory",
-                "b": "competitors' accounts",
-                "c": "government register",
-                "d": "mailing list",
+                "a": "warehouse stock",
+                "b": "court documents",
+                "c": "bank cheques",
+                "d": "content",
                 "correct": "d"
             },
             {
+                "question": "Email marketing is effective when messages are sent to a relevant ______.",
+                "a": "government register",
+                "b": "mailing list",
+                "c": "random telephone directory",
+                "d": "competitors' accounts",
+                "correct": "b"
+            },
+            {
                 "question": "Social media engagement may include likes, comments and ______.",
-                "a": "customs duties",
-                "b": "receipts",
-                "c": "shares",
-                "d": "invoices",
-                "correct": "c"
+                "a": "invoices",
+                "b": "customs duties",
+                "c": "receipts",
+                "d": "shares",
+                "correct": "d"
             },
             {
                 "question": "Content marketing aims to attract an audience by providing useful ______.",
@@ -11586,45 +11586,45 @@ const sssQuestionBank = {
             },
             {
                 "question": "Green marketing highlights the environmental benefits of a product or ______.",
-                "a": "business practice",
-                "b": "political party",
-                "c": "bank loan",
-                "d": "court order",
-                "correct": "a"
-            },
-            {
-                "question": "Customer relationship management uses information to improve customer ______.",
-                "a": "tax rates",
-                "b": "weather forecasts",
-                "c": "factory noise",
-                "d": "relationships",
+                "a": "political party",
+                "b": "bank loan",
+                "c": "court order",
+                "d": "business practice",
                 "correct": "d"
             },
             {
+                "question": "Customer relationship management uses information to improve customer ______.",
+                "a": "factory noise",
+                "b": "relationships",
+                "c": "tax rates",
+                "d": "weather forecasts",
+                "correct": "b"
+            },
+            {
                 "question": "Marketing research helps a business understand customer preferences and market ______.",
-                "a": "family trees",
-                "b": "soil types",
-                "c": "conditions",
-                "d": "court procedures",
-                "correct": "c"
+                "a": "court procedures",
+                "b": "family trees",
+                "c": "soil types",
+                "d": "conditions",
+                "correct": "d"
             }
         ],
         "Geography": [
             {
                 "question": "World population distribution is ______.",
-                "a": "even",
-                "b": "uneven",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
+                "a": "none",
+                "b": "both",
+                "c": "even",
+                "d": "uneven",
+                "correct": "d"
             },
             {
                 "question": "Factors affecting population distribution include ______.",
-                "a": "only climate",
-                "b": "climate and relief",
-                "c": "only relief",
-                "d": "none",
-                "correct": "b"
+                "a": "none",
+                "b": "only climate",
+                "c": "climate and relief",
+                "d": "only relief",
+                "correct": "c"
             },
             {
                 "question": "Population theories include ______.",
@@ -11636,27 +11636,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The Malthusian theory states that population grows ______.",
-                "a": "arithmetically",
-                "b": "geometrically",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
+                "a": "geometrically",
+                "b": "none",
+                "c": "both",
+                "d": "arithmetically",
+                "correct": "a"
             },
             {
                 "question": "Settlement geography studies ______.",
-                "a": "only rural settlements",
-                "b": "types of settlements",
-                "c": "only urban settlements",
-                "d": "none",
-                "correct": "b"
+                "a": "only urban settlements",
+                "b": "none",
+                "c": "only rural settlements",
+                "d": "types of settlements",
+                "correct": "d"
             },
             {
                 "question": "Types of settlements include ______.",
-                "a": "only rural",
-                "b": "rural and urban",
-                "c": "only urban",
-                "d": "none",
-                "correct": "b"
+                "a": "none",
+                "b": "only rural",
+                "c": "rural and urban",
+                "d": "only urban",
+                "correct": "c"
             },
             {
                 "question": "Urbanization is the ______ of urban areas.",
@@ -11668,27 +11668,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Causes of urbanization include ______.",
-                "a": "only migration",
-                "b": "rural-urban migration",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
+                "a": "rural-urban migration",
+                "b": "none",
+                "c": "both",
+                "d": "only migration",
+                "correct": "a"
             },
             {
                 "question": "Effects of urbanization include ______.",
-                "a": "only overcrowding",
-                "b": "overcrowding and pollution",
-                "c": "only pollution",
-                "d": "none",
-                "correct": "b"
+                "a": "only pollution",
+                "b": "none",
+                "c": "only overcrowding",
+                "d": "overcrowding and pollution",
+                "correct": "d"
             },
             {
                 "question": "Transport and communication are ______.",
-                "a": "not important",
-                "b": "important for development",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
+                "a": "both",
+                "b": "not important",
+                "c": "important for development",
+                "d": "none",
+                "correct": "c"
             },
             {
                 "question": "Modes of transport include ______.",
@@ -11700,27 +11700,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Manufacturing industries are ______ industries.",
-                "a": "primary",
-                "b": "secondary",
-                "c": "tertiary",
-                "d": "none",
-                "correct": "b"
+                "a": "secondary",
+                "b": "tertiary",
+                "c": "none",
+                "d": "primary",
+                "correct": "a"
             },
             {
                 "question": "Types of industries include ______.",
-                "a": "only primary",
-                "b": "primary, secondary and tertiary",
-                "c": "only secondary",
-                "d": "only tertiary",
-                "correct": "b"
+                "a": "only secondary",
+                "b": "only tertiary",
+                "c": "only primary",
+                "d": "primary, secondary and tertiary",
+                "correct": "d"
             },
             {
                 "question": "Agriculture is important for ______.",
-                "a": "only food",
-                "b": "food and employment",
-                "c": "only employment",
-                "d": "none",
-                "correct": "b"
+                "a": "none",
+                "b": "only food",
+                "c": "food and employment",
+                "d": "only employment",
+                "correct": "c"
             },
             {
                 "question": "Types of agriculture include ______.",
@@ -11732,27 +11732,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Trade is the ______ of goods and services.",
-                "a": "production",
-                "b": "exchange",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
+                "a": "exchange",
+                "b": "none",
+                "c": "both",
+                "d": "production",
+                "correct": "a"
             },
             {
                 "question": "Types of trade include ______.",
-                "a": "only domestic",
-                "b": "domestic and international",
-                "c": "only international",
-                "d": "none",
-                "correct": "b"
+                "a": "only international",
+                "b": "none",
+                "c": "only domestic",
+                "d": "domestic and international",
+                "correct": "d"
             },
             {
                 "question": "Environmental management involves ______.",
-                "a": "destroying the environment",
-                "b": "protecting the environment",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
+                "a": "both",
+                "b": "destroying the environment",
+                "c": "protecting the environment",
+                "d": "none",
+                "correct": "c"
             },
             {
                 "question": "Environmental problems include ______.",
@@ -11784,27 +11784,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Population density is the number of people per unit of ______.",
-                "a": "rainfall",
-                "b": "birth",
-                "c": "time",
-                "d": "area",
-                "correct": "d"
-            },
-            {
-                "question": "A sparsely populated region has relatively ______ people per unit area.",
-                "a": "equal",
-                "b": "no",
-                "c": "few",
-                "d": "many",
+                "a": "birth",
+                "b": "time",
+                "c": "area",
+                "d": "rainfall",
                 "correct": "c"
             },
             {
+                "question": "A sparsely populated region has relatively ______ people per unit area.",
+                "a": "few",
+                "b": "many",
+                "c": "equal",
+                "d": "no",
+                "correct": "a"
+            },
+            {
                 "question": "Malthus argued that population grows geometrically while food supply grows ______.",
-                "a": "not at all",
-                "b": "arithmetically",
-                "c": "geometrically",
-                "d": "randomly",
-                "correct": "b"
+                "a": "randomly",
+                "b": "not at all",
+                "c": "arithmetically",
+                "d": "geometrically",
+                "correct": "c"
             },
             {
                 "question": "A preventive check in Malthusian theory is intended to reduce the ______ rate.",
@@ -11816,27 +11816,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Late marriage is an example of a ______ check in Malthusian theory.",
-                "a": "positive",
-                "b": "natural disaster",
-                "c": "medical",
-                "d": "preventive",
-                "correct": "d"
-            },
-            {
-                "question": "Famine is an example of a ______ check in Malthusian theory.",
-                "a": "voluntary",
-                "b": "economic incentive",
-                "c": "positive",
-                "d": "preventive",
+                "a": "natural disaster",
+                "b": "medical",
+                "c": "preventive",
+                "d": "positive",
                 "correct": "c"
             },
             {
+                "question": "Famine is an example of a ______ check in Malthusian theory.",
+                "a": "positive",
+                "b": "preventive",
+                "c": "voluntary",
+                "d": "economic incentive",
+                "correct": "a"
+            },
+            {
                 "question": "Modern agricultural technology challenges Malthus' prediction by increasing food ______.",
-                "a": "waste",
-                "b": "production",
-                "c": "scarcity",
-                "d": "imports only",
-                "correct": "b"
+                "a": "imports only",
+                "b": "waste",
+                "c": "production",
+                "d": "scarcity",
+                "correct": "c"
             },
             {
                 "question": "A high birth rate can contribute to rapid population ______.",
@@ -11848,27 +11848,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "People may move from rural to urban areas in search of better ______.",
-                "a": "isolation",
-                "b": "farm land",
-                "c": "fewer services",
-                "d": "employment",
-                "correct": "d"
-            },
-            {
-                "question": "The movement of people into a city is called urban ______.",
-                "a": "weathering",
-                "b": "irrigation",
-                "c": "migration",
-                "d": "erosion",
+                "a": "farm land",
+                "b": "fewer services",
+                "c": "employment",
+                "d": "isolation",
                 "correct": "c"
             },
             {
+                "question": "The movement of people into a city is called urban ______.",
+                "a": "migration",
+                "b": "erosion",
+                "c": "weathering",
+                "d": "irrigation",
+                "correct": "a"
+            },
+            {
                 "question": "Unplanned urban growth can lead to overcrowded ______.",
-                "a": "mountains",
-                "b": "housing",
-                "c": "farms",
-                "d": "forests",
-                "correct": "b"
+                "a": "forests",
+                "b": "mountains",
+                "c": "housing",
+                "d": "farms",
+                "correct": "c"
             },
             {
                 "question": "A major environmental problem associated with rapid urbanization is poor waste ______.",
@@ -11880,27 +11880,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Urban planning helps provide roads, drainage and other ______.",
-                "a": "minerals",
-                "b": "rainfall",
-                "c": "natural vegetation",
-                "d": "infrastructure",
-                "correct": "d"
-            },
-            {
-                "question": "A settlement that develops along a road or river is often ______.",
-                "a": "circular",
-                "b": "dispersed only",
-                "c": "linear",
-                "d": "nucleated",
+                "a": "rainfall",
+                "b": "natural vegetation",
+                "c": "infrastructure",
+                "d": "minerals",
                 "correct": "c"
             },
             {
+                "question": "A settlement that develops along a road or river is often ______.",
+                "a": "linear",
+                "b": "nucleated",
+                "c": "circular",
+                "d": "dispersed only",
+                "correct": "a"
+            },
+            {
                 "question": "A nucleated settlement has buildings grouped ______.",
-                "a": "along a coastline only",
-                "b": "closely together",
-                "c": "in a straight line only",
-                "d": "far apart",
-                "correct": "b"
+                "a": "far apart",
+                "b": "along a coastline only",
+                "c": "closely together",
+                "d": "in a straight line only",
+                "correct": "c"
             },
             {
                 "question": "A dispersed settlement consists of houses that are ______.",
@@ -11912,27 +11912,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The merging of expanding towns to form one continuous built-up area is called ______.",
-                "a": "deforestation",
-                "b": "desertification",
-                "c": "ruralisation",
-                "d": "conurbation",
-                "correct": "d"
-            },
-            {
-                "question": "Transport enables the movement of people and ______.",
-                "a": "seasons",
-                "b": "soil horizons",
-                "c": "goods",
-                "d": "clouds",
+                "a": "desertification",
+                "b": "ruralisation",
+                "c": "conurbation",
+                "d": "deforestation",
                 "correct": "c"
             },
             {
+                "question": "Transport enables the movement of people and ______.",
+                "a": "goods",
+                "b": "clouds",
+                "c": "seasons",
+                "d": "soil horizons",
+                "correct": "a"
+            },
+            {
                 "question": "Water transport is particularly useful for carrying bulky goods over ______ distances.",
-                "a": "vertical",
-                "b": "long",
-                "c": "very short",
-                "d": "indoor",
-                "correct": "b"
+                "a": "indoor",
+                "b": "vertical",
+                "c": "long",
+                "d": "very short",
+                "correct": "c"
             },
             {
                 "question": "Air transport is usually the fastest mode for long-distance ______.",
@@ -11944,27 +11944,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Rail transport is efficient for carrying heavy goods in large ______.",
-                "a": "containers only by air",
-                "b": "single packages",
-                "c": "private cars",
-                "d": "quantities",
-                "correct": "d"
-            },
-            {
-                "question": "Communication involves the exchange of ______.",
-                "a": "rainwater",
-                "b": "crops",
-                "c": "information",
-                "d": "minerals",
+                "a": "single packages",
+                "b": "private cars",
+                "c": "quantities",
+                "d": "containers only by air",
                 "correct": "c"
             },
             {
+                "question": "Communication involves the exchange of ______.",
+                "a": "information",
+                "b": "minerals",
+                "c": "rainwater",
+                "d": "crops",
+                "correct": "a"
+            },
+            {
                 "question": "A mobile telephone is an example of a ______ communication device.",
-                "a": "non-electronic",
-                "b": "wireless",
-                "c": "mechanical",
-                "d": "printed",
-                "correct": "b"
+                "a": "printed",
+                "b": "non-electronic",
+                "c": "wireless",
+                "d": "mechanical",
+                "correct": "c"
             },
             {
                 "question": "Radio and television are forms of ______ communication.",
@@ -11976,53 +11976,53 @@ const sssQuestionBank = {
             },
             {
                 "question": "Manufacturing industries change raw materials into ______ goods.",
-                "a": "unprocessed",
-                "b": "natural",
-                "c": "waste",
-                "d": "finished",
-                "correct": "d"
-            },
-            {
-                "question": "An industry that processes cocoa into chocolate is an example of ______.",
-                "a": "quarrying",
-                "b": "fishing",
-                "c": "manufacturing",
-                "d": "extractive",
+                "a": "natural",
+                "b": "waste",
+                "c": "finished",
+                "d": "unprocessed",
                 "correct": "c"
             },
             {
+                "question": "An industry that processes cocoa into chocolate is an example of ______.",
+                "a": "manufacturing",
+                "b": "extractive",
+                "c": "quarrying",
+                "d": "fishing",
+                "correct": "a"
+            },
+            {
                 "question": "Industries often locate near raw materials to reduce ______ costs.",
-                "a": "medical",
-                "b": "transport",
-                "c": "advertising",
-                "d": "school",
-                "correct": "b"
+                "a": "school",
+                "b": "medical",
+                "c": "transport",
+                "d": "advertising",
+                "correct": "c"
             }
         ],
         "Biology": [
             {
                 "question": "Evolution is the ______ of species over time.",
-                "a": "change",
-                "b": "creation",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "creation",
+                "b": "none",
+                "c": "both",
+                "d": "change",
+                "correct": "d"
             },
             {
                 "question": "The theory of evolution by natural selection was proposed by ______.",
-                "a": "Charles Darwin",
-                "b": "Isaac Newton",
-                "c": "Albert Einstein",
-                "d": "Louis Pasteur",
-                "correct": "a"
+                "a": "Albert Einstein",
+                "b": "Louis Pasteur",
+                "c": "Charles Darwin",
+                "d": "Isaac Newton",
+                "correct": "c"
             },
             {
                 "question": "Evidence of evolution includes ______.",
-                "a": "fossils and comparative anatomy",
-                "b": "only fossils",
-                "c": "only comparative anatomy",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "fossils and comparative anatomy",
+                "c": "only fossils",
+                "d": "only comparative anatomy",
+                "correct": "b"
             },
             {
                 "question": "Fossils are ______.",
@@ -12034,27 +12034,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "An ecosystem is a community of organisms interacting with their ______.",
-                "a": "environment",
-                "b": "food only",
-                "c": "water only",
-                "d": "air only",
-                "correct": "a"
+                "a": "food only",
+                "b": "water only",
+                "c": "air only",
+                "d": "environment",
+                "correct": "d"
             },
             {
                 "question": "Components of an ecosystem include ______.",
-                "a": "biotic and abiotic factors",
-                "b": "only biotic",
-                "c": "only abiotic",
-                "d": "none",
-                "correct": "a"
+                "a": "only abiotic",
+                "b": "none",
+                "c": "biotic and abiotic factors",
+                "d": "only biotic",
+                "correct": "c"
             },
             {
                 "question": "Biotic factors include ______.",
-                "a": "living organisms",
-                "b": "water",
-                "c": "air",
-                "d": "light",
-                "correct": "a"
+                "a": "light",
+                "b": "living organisms",
+                "c": "water",
+                "d": "air",
+                "correct": "b"
             },
             {
                 "question": "Abiotic factors include ______.",
@@ -12066,27 +12066,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Energy flow in an ecosystem starts from the ______.",
-                "a": "sun",
-                "b": "moon",
-                "c": "stars",
-                "d": "none",
-                "correct": "a"
+                "a": "moon",
+                "b": "stars",
+                "c": "none",
+                "d": "sun",
+                "correct": "d"
             },
             {
                 "question": "Producers are ______.",
-                "a": "green plants",
-                "b": "animals",
-                "c": "fungi",
-                "d": "none",
-                "correct": "a"
+                "a": "fungi",
+                "b": "none",
+                "c": "green plants",
+                "d": "animals",
+                "correct": "c"
             },
             {
                 "question": "Consumers are ______.",
-                "a": "animals",
-                "b": "green plants",
-                "c": "fungi",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "animals",
+                "c": "green plants",
+                "d": "fungi",
+                "correct": "b"
             },
             {
                 "question": "Decomposers are ______.",
@@ -12098,27 +12098,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A food chain shows ______.",
-                "a": "energy flow",
-                "b": "water flow",
-                "c": "air flow",
-                "d": "none",
-                "correct": "a"
+                "a": "water flow",
+                "b": "air flow",
+                "c": "none",
+                "d": "energy flow",
+                "correct": "d"
             },
             {
                 "question": "Pollution is the ______ of the environment.",
-                "a": "contamination",
-                "b": "cleaning",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "contamination",
+                "d": "cleaning",
+                "correct": "c"
             },
             {
                 "question": "Air pollution is caused by ______.",
-                "a": "smoke and gases",
-                "b": "water",
-                "c": "soil",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "smoke and gases",
+                "c": "water",
+                "d": "soil",
+                "correct": "b"
             },
             {
                 "question": "Water pollution is caused by ______.",
@@ -12130,27 +12130,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Pollution control methods include ______.",
-                "a": "recycling and treatment",
-                "b": "only recycling",
-                "c": "only treatment",
-                "d": "none",
-                "correct": "a"
+                "a": "only recycling",
+                "b": "only treatment",
+                "c": "none",
+                "d": "recycling and treatment",
+                "correct": "d"
             },
             {
                 "question": "Conservation of natural resources means ______.",
-                "a": "protecting resources",
-                "b": "destroying resources",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "protecting resources",
+                "d": "destroying resources",
+                "correct": "c"
             },
             {
                 "question": "Natural resources include ______.",
-                "a": "forests and water",
-                "b": "only forests",
-                "c": "only water",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "forests and water",
+                "c": "only forests",
+                "d": "only water",
+                "correct": "b"
             },
             {
                 "question": "Conservation methods include ______.",
@@ -12162,27 +12162,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Adaptation is the ______ of organisms to their environment.",
-                "a": "adjustment",
-                "b": "none",
-                "c": "both",
-                "d": "only change",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "only change",
+                "d": "adjustment",
+                "correct": "d"
             },
             {
                 "question": "Adaptations of organisms include ______.",
-                "a": "structural and behavioural",
-                "b": "only structural",
-                "c": "only behavioural",
-                "d": "none",
-                "correct": "a"
+                "a": "only behavioural",
+                "b": "none",
+                "c": "structural and behavioural",
+                "d": "only structural",
+                "correct": "c"
             },
             {
                 "question": "A camel's hump is an adaptation to ______.",
-                "a": "desert life",
-                "b": "water life",
-                "c": "forest life",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "desert life",
+                "c": "water life",
+                "d": "forest life",
+                "correct": "b"
             },
             {
                 "question": "Biotechnology is the use of ______ in technology.",
@@ -12194,27 +12194,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Applications of biotechnology include ______.",
-                "a": "medicine and agriculture",
-                "b": "only medicine",
-                "c": "only agriculture",
-                "d": "none",
-                "correct": "a"
+                "a": "only medicine",
+                "b": "only agriculture",
+                "c": "none",
+                "d": "medicine and agriculture",
+                "correct": "d"
             },
             {
                 "question": "Genetics is the study of ______.",
-                "a": "heredity",
-                "b": "evolution",
-                "c": "ecology",
-                "d": "none",
-                "correct": "a"
+                "a": "ecology",
+                "b": "none",
+                "c": "heredity",
+                "d": "evolution",
+                "correct": "c"
             },
             {
                 "question": "Genes are found in ______.",
-                "a": "chromosomes",
-                "b": "water",
-                "c": "air",
-                "d": "light",
-                "correct": "a"
+                "a": "light",
+                "b": "chromosomes",
+                "c": "water",
+                "d": "air",
+                "correct": "b"
             },
             {
                 "question": "A dominant gene ______.",
@@ -12226,27 +12226,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A recessive gene ______.",
-                "a": "is hidden",
-                "b": "expresses",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "expresses",
+                "b": "none",
+                "c": "both",
+                "d": "is hidden",
+                "correct": "d"
             },
             {
                 "question": "The genotype is the ______ makeup.",
-                "a": "genetic",
-                "b": "physical",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "genetic",
+                "d": "physical",
+                "correct": "c"
             },
             {
                 "question": "The phenotype is the ______ appearance.",
-                "a": "physical",
-                "b": "genetic",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "physical",
+                "c": "genetic",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "A food web is ______.",
@@ -12258,27 +12258,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A habitat is the ______ of an organism.",
-                "a": "home",
-                "b": "food",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "food",
+                "b": "none",
+                "c": "both",
+                "d": "home",
+                "correct": "d"
             },
             {
                 "question": "A population is a group of organisms of ______ species.",
-                "a": "the same",
-                "b": "different",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "the same",
+                "d": "different",
+                "correct": "c"
             },
             {
                 "question": "A community is a group of ______ populations.",
-                "a": "different",
-                "b": "same",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "different",
+                "c": "same",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "A biome is a large ______ region.",
@@ -12290,27 +12290,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Ecological succession is the ______ change in a community.",
-                "a": "gradual",
-                "b": "sudden",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "sudden",
+                "b": "none",
+                "c": "both",
+                "d": "gradual",
+                "correct": "d"
             },
             {
                 "question": "A pioneer species is the ______ to colonise an area.",
-                "a": "first",
-                "b": "last",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "first",
+                "d": "last",
+                "correct": "c"
             },
             {
                 "question": "A climax community is a ______ community.",
-                "a": "stable",
-                "b": "unstable",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "stable",
+                "c": "unstable",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "Carbon cycle involves the ______ of carbon.",
@@ -12322,27 +12322,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Nitrogen cycle involves the ______ of nitrogen.",
-                "a": "circulation",
-                "b": "creation",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "creation",
+                "b": "none",
+                "c": "both",
+                "d": "circulation",
+                "correct": "d"
             },
             {
                 "question": "Decomposers return nutrients to the ______.",
-                "a": "soil",
-                "b": "air",
-                "c": "water",
-                "d": "none",
-                "correct": "a"
+                "a": "water",
+                "b": "none",
+                "c": "soil",
+                "d": "air",
+                "correct": "c"
             },
             {
                 "question": "Overpopulation can lead to ______.",
-                "a": "resource depletion",
-                "b": "abundance",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "resource depletion",
+                "c": "abundance",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "Deforestation leads to ______.",
@@ -12354,19 +12354,19 @@ const sssQuestionBank = {
             },
             {
                 "question": "Wildlife conservation protects ______.",
-                "a": "endangered species",
-                "b": "only plants",
-                "c": "only animals",
-                "d": "none",
-                "correct": "a"
+                "a": "only plants",
+                "b": "only animals",
+                "c": "none",
+                "d": "endangered species",
+                "correct": "d"
             },
             {
                 "question": "Sustainable development meets present needs without ______ future generations.",
-                "a": "compromising",
-                "b": "helping",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "compromising",
+                "d": "helping",
+                "correct": "c"
             },
             {
                 "type": "theory",
@@ -12400,27 +12400,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Alkanes are ______ hydrocarbons.",
-                "a": "saturated",
-                "b": "unsaturated",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "unsaturated",
+                "b": "none",
+                "c": "both",
+                "d": "saturated",
+                "correct": "d"
             },
             {
                 "question": "The general formula of alkanes is ______.",
-                "a": "C_nH_{2n+2}",
-                "b": "C_nH_{2n}",
-                "c": "C_nH_{2n-2}",
-                "d": "none",
-                "correct": "a"
+                "a": "C_nH_{2n-2}",
+                "b": "none",
+                "c": "C_nH_{2n+2}",
+                "d": "C_nH_{2n}",
+                "correct": "c"
             },
             {
                 "question": "Methane is an example of ______.",
-                "a": "alkane",
-                "b": "alkene",
-                "c": "alkyne",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "alkane",
+                "c": "alkene",
+                "d": "alkyne",
+                "correct": "b"
             },
             {
                 "question": "Alkenes are ______ hydrocarbons.",
@@ -12432,27 +12432,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The general formula of alkenes is ______.",
-                "a": "C_nH_{2n}",
-                "b": "C_nH_{2n+2}",
-                "c": "C_nH_{2n-2}",
-                "d": "none",
-                "correct": "a"
+                "a": "C_nH_{2n+2}",
+                "b": "C_nH_{2n-2}",
+                "c": "none",
+                "d": "C_nH_{2n}",
+                "correct": "d"
             },
             {
                 "question": "Ethene is an example of ______.",
-                "a": "alkene",
-                "b": "alkane",
-                "c": "alkyne",
-                "d": "none",
-                "correct": "a"
+                "a": "alkyne",
+                "b": "none",
+                "c": "alkene",
+                "d": "alkane",
+                "correct": "c"
             },
             {
                 "question": "Alkynes are ______ hydrocarbons.",
-                "a": "unsaturated",
-                "b": "saturated",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "unsaturated",
+                "c": "saturated",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "The general formula of alkynes is ______.",
@@ -12464,27 +12464,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Ethyne is an example of ______.",
-                "a": "alkyne",
-                "b": "alkane",
-                "c": "alkene",
-                "d": "none",
-                "correct": "a"
+                "a": "alkane",
+                "b": "alkene",
+                "c": "none",
+                "d": "alkyne",
+                "correct": "d"
             },
             {
                 "question": "Benzene is an ______ hydrocarbon.",
-                "a": "aromatic",
-                "b": "aliphatic",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "aromatic",
+                "d": "aliphatic",
+                "correct": "c"
             },
             {
                 "question": "The molecular formula of benzene is ______.",
-                "a": "C_6H_6",
-                "b": "C_6H_{12}",
-                "c": "C_2H_6",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "C_6H_6",
+                "c": "C_6H_{12}",
+                "d": "C_2H_6",
+                "correct": "b"
             },
             {
                 "question": "Alcohols contain the ______ group.",
@@ -12496,27 +12496,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Ethanol is an example of ______.",
-                "a": "alcohol",
-                "b": "acid",
-                "c": "ester",
-                "d": "none",
-                "correct": "a"
+                "a": "acid",
+                "b": "ester",
+                "c": "none",
+                "d": "alcohol",
+                "correct": "d"
             },
             {
                 "question": "Ethers contain the ______ linkage.",
-                "a": "C–O–C",
-                "b": "C–C",
-                "c": "C=O",
-                "d": "none",
-                "correct": "a"
+                "a": "C=O",
+                "b": "none",
+                "c": "C–O–C",
+                "d": "C–C",
+                "correct": "c"
             },
             {
                 "question": "Carboxylic acids contain the ______ group.",
-                "a": "–COOH",
-                "b": "–OH",
-                "c": "–CHO",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "–COOH",
+                "c": "–OH",
+                "d": "–CHO",
+                "correct": "b"
             },
             {
                 "question": "Ethanoic acid is an example of ______.",
@@ -12528,27 +12528,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Esters are formed from ______.",
-                "a": "alcohol and acid",
-                "b": "alkane and alkene",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "alkane and alkene",
+                "b": "none",
+                "c": "both",
+                "d": "alcohol and acid",
+                "correct": "d"
             },
             {
                 "question": "Polymers are ______ molecules.",
-                "a": "large",
-                "b": "small",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "large",
+                "d": "small",
+                "correct": "c"
             },
             {
                 "question": "Natural polymers include ______.",
-                "a": "starch and protein",
-                "b": "only starch",
-                "c": "only protein",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "starch and protein",
+                "c": "only starch",
+                "d": "only protein",
+                "correct": "b"
             },
             {
                 "question": "Synthetic polymers include ______.",
@@ -12560,27 +12560,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Petrochemicals are chemicals from ______.",
-                "a": "petroleum",
-                "b": "coal",
-                "c": "water",
-                "d": "air",
-                "correct": "a"
+                "a": "coal",
+                "b": "water",
+                "c": "air",
+                "d": "petroleum",
+                "correct": "d"
             },
             {
                 "question": "Industrial chemistry involves ______.",
-                "a": "large-scale chemical production",
-                "b": "only laboratory work",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "large-scale chemical production",
+                "d": "only laboratory work",
+                "correct": "c"
             },
             {
                 "question": "Qualitative analysis identifies ______.",
-                "a": "substances present",
-                "b": "amounts only",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "substances present",
+                "c": "amounts only",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "Tests for functional groups include ______.",
@@ -12592,27 +12592,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Alkanes undergo ______ reactions.",
-                "a": "substitution",
-                "b": "addition",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "addition",
+                "b": "none",
+                "c": "both",
+                "d": "substitution",
+                "correct": "d"
             },
             {
                 "question": "Alkenes undergo ______ reactions.",
-                "a": "addition",
-                "b": "substitution",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "addition",
+                "d": "substitution",
+                "correct": "c"
             },
             {
                 "question": "Alkynes undergo ______ reactions.",
-                "a": "addition",
-                "b": "substitution",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "addition",
+                "c": "substitution",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "The IUPAC name of CH_4 is ______.",
@@ -12624,27 +12624,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The IUPAC name of C_2H_6 is ______.",
-                "a": "ethane",
-                "b": "methane",
-                "c": "propane",
-                "d": "none",
-                "correct": "a"
+                "a": "methane",
+                "b": "propane",
+                "c": "none",
+                "d": "ethane",
+                "correct": "d"
             },
             {
                 "question": "The IUPAC name of C_3H_8 is ______.",
-                "a": "propane",
-                "b": "methane",
-                "c": "ethane",
-                "d": "none",
-                "correct": "a"
+                "a": "ethane",
+                "b": "none",
+                "c": "propane",
+                "d": "methane",
+                "correct": "c"
             },
             {
                 "question": "The IUPAC name of C_2H_4 is ______.",
-                "a": "ethene",
-                "b": "ethane",
-                "c": "ethyne",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "ethene",
+                "c": "ethane",
+                "d": "ethyne",
+                "correct": "b"
             },
             {
                 "question": "The IUPAC name of C_2H_2 is ______.",
@@ -12656,27 +12656,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Isomers are compounds with the same ______ but different structures.",
-                "a": "molecular formula",
-                "b": "physical state",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "physical state",
+                "b": "none",
+                "c": "both",
+                "d": "molecular formula",
+                "correct": "d"
             },
             {
                 "question": "Benzene undergoes ______ reactions.",
-                "a": "substitution",
-                "b": "addition only",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "substitution",
+                "d": "addition only",
+                "correct": "c"
             },
             {
                 "question": "The functional group of an aldehyde is ______.",
-                "a": "–CHO",
-                "b": "–OH",
-                "c": "–COOH",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "–CHO",
+                "c": "–OH",
+                "d": "–COOH",
+                "correct": "b"
             },
             {
                 "question": "The functional group of a ketone is ______.",
@@ -12688,27 +12688,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The functional group of an amine is ______.",
-                "a": "–NH_2",
-                "b": "–OH",
-                "c": "–COOH",
-                "d": "none",
-                "correct": "a"
+                "a": "–OH",
+                "b": "–COOH",
+                "c": "none",
+                "d": "–NH_2",
+                "correct": "d"
             },
             {
                 "question": "The functional group of an ester is ______.",
-                "a": "–COO–",
-                "b": "–OH",
-                "c": "–COOH",
-                "d": "none",
-                "correct": "a"
+                "a": "–COOH",
+                "b": "none",
+                "c": "–COO–",
+                "d": "–OH",
+                "correct": "c"
             },
             {
                 "question": "Soap is made by ______.",
-                "a": "saponification",
-                "b": "fermentation",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "saponification",
+                "c": "fermentation",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "Crude oil is separated by ______.",
@@ -12720,27 +12720,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Cracking breaks large hydrocarbons into ______ ones.",
-                "a": "smaller",
-                "b": "larger",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "larger",
+                "b": "none",
+                "c": "both",
+                "d": "smaller",
+                "correct": "d"
             },
             {
                 "question": "The general formula of alkanols is ______.",
-                "a": "C_nH_{2n+1}OH",
-                "b": "C_nH_{2n}OH",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "C_nH_{2n+1}OH",
+                "d": "C_nH_{2n}OH",
+                "correct": "c"
             },
             {
                 "question": "Ethanol is produced by ______ of sugars.",
-                "a": "fermentation",
-                "b": "distillation",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "fermentation",
+                "c": "distillation",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "The test for unsaturation is ______.",
@@ -12752,11 +12752,11 @@ const sssQuestionBank = {
             },
             {
                 "question": "The test for carboxylic acid is ______.",
-                "a": "sodium carbonate (effervescence)",
-                "b": "litmus only",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "litmus only",
+                "b": "none",
+                "c": "both",
+                "d": "sodium carbonate (effervescence)",
+                "correct": "d"
             },
             {
                 "type": "theory",
@@ -12782,11 +12782,11 @@ const sssQuestionBank = {
         "Physics": [
             {
                 "question": "Simple harmonic motion is a ______ motion.",
-                "a": "periodic",
-                "b": "random",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "periodic",
+                "c": "random",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "In SHM, acceleration is directed towards the ______.",
@@ -12798,27 +12798,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The period of a simple pendulum depends on ______.",
-                "a": "length and gravity",
-                "b": "mass only",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "mass only",
+                "b": "none",
+                "c": "both",
+                "d": "length and gravity",
+                "correct": "d"
             },
             {
                 "question": "Waves transfer ______.",
-                "a": "energy",
-                "b": "matter",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "energy",
+                "d": "matter",
+                "correct": "c"
             },
             {
                 "question": "Wave properties include ______.",
-                "a": "reflection, refraction and diffraction",
-                "b": "only reflection",
-                "c": "only refraction",
-                "d": "only diffraction",
-                "correct": "a"
+                "a": "only diffraction",
+                "b": "reflection, refraction and diffraction",
+                "c": "only reflection",
+                "d": "only refraction",
+                "correct": "b"
             },
             {
                 "question": "The wavelength is the distance between ______ points.",
@@ -12830,27 +12830,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Frequency is measured in ______.",
-                "a": "hertz",
-                "b": "metres",
-                "c": "seconds",
-                "d": "none",
-                "correct": "a"
+                "a": "metres",
+                "b": "seconds",
+                "c": "none",
+                "d": "hertz",
+                "correct": "d"
             },
             {
                 "question": "Sound waves are ______ waves.",
-                "a": "longitudinal",
-                "b": "transverse",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "longitudinal",
+                "d": "transverse",
+                "correct": "c"
             },
             {
                 "question": "Sound travels fastest in ______.",
-                "a": "solids",
-                "b": "liquids",
-                "c": "gases",
-                "d": "vacuum",
-                "correct": "a"
+                "a": "vacuum",
+                "b": "solids",
+                "c": "liquids",
+                "d": "gases",
+                "correct": "b"
             },
             {
                 "question": "Light waves are ______ waves.",
@@ -12862,27 +12862,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Diffraction is the ______ of waves around obstacles.",
-                "a": "bending",
-                "b": "reflection",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "reflection",
+                "b": "none",
+                "c": "both",
+                "d": "bending",
+                "correct": "d"
             },
             {
                 "question": "Interference is the ______ of waves.",
-                "a": "superposition",
-                "b": "reflection",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "superposition",
+                "d": "reflection",
+                "correct": "c"
             },
             {
                 "question": "Electromagnetic waves include ______.",
-                "a": "radio, light and X-rays",
-                "b": "only radio",
-                "c": "only light",
-                "d": "only X-rays",
-                "correct": "a"
+                "a": "only X-rays",
+                "b": "radio, light and X-rays",
+                "c": "only radio",
+                "d": "only light",
+                "correct": "b"
             },
             {
                 "question": "Electromagnetic waves travel at ______.",
@@ -12894,27 +12894,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Radioactivity is the ______ of unstable nuclei.",
-                "a": "decay",
-                "b": "formation",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "formation",
+                "b": "none",
+                "c": "both",
+                "d": "decay",
+                "correct": "d"
             },
             {
                 "question": "Types of radiation include ______.",
-                "a": "alpha, beta and gamma",
-                "b": "only alpha",
-                "c": "only beta",
-                "d": "only gamma",
-                "correct": "a"
+                "a": "only beta",
+                "b": "only gamma",
+                "c": "alpha, beta and gamma",
+                "d": "only alpha",
+                "correct": "c"
             },
             {
                 "question": "Alpha particles are ______.",
-                "a": "helium nuclei",
-                "b": "electrons",
-                "c": "photons",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "helium nuclei",
+                "c": "electrons",
+                "d": "photons",
+                "correct": "b"
             },
             {
                 "question": "Beta particles are ______.",
@@ -12926,27 +12926,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Gamma rays are ______.",
-                "a": "electromagnetic waves",
-                "b": "electrons",
-                "c": "helium nuclei",
-                "d": "none",
-                "correct": "a"
+                "a": "electrons",
+                "b": "helium nuclei",
+                "c": "none",
+                "d": "electromagnetic waves",
+                "correct": "d"
             },
             {
                 "question": "The photoelectric effect is the emission of ______ from a metal surface.",
-                "a": "electrons",
-                "b": "protons",
-                "c": "neutrons",
-                "d": "none",
-                "correct": "a"
+                "a": "neutrons",
+                "b": "none",
+                "c": "electrons",
+                "d": "protons",
+                "correct": "c"
             },
             {
                 "question": "The photoelectric effect supports the ______ theory of light.",
-                "a": "particle",
-                "b": "wave",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "particle",
+                "c": "wave",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "Relativity is associated with ______.",
@@ -12958,27 +12958,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The speed of light is ______ for all observers.",
-                "a": "constant",
-                "b": "variable",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "variable",
+                "b": "none",
+                "c": "both",
+                "d": "constant",
+                "correct": "d"
             },
             {
                 "question": "A diode allows current to flow in ______ direction.",
-                "a": "one",
+                "a": "none",
                 "b": "both",
-                "c": "none",
+                "c": "one",
                 "d": "both",
-                "correct": "a"
+                "correct": "c"
             },
             {
                 "question": "A transistor is used for ______.",
-                "a": "amplification",
-                "b": "rectification",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "amplification",
+                "c": "rectification",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "A diode is used for ______.",
@@ -12990,27 +12990,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The unit of frequency is ______.",
-                "a": "hertz",
-                "b": "metre",
-                "c": "second",
-                "d": "none",
-                "correct": "a"
+                "a": "metre",
+                "b": "second",
+                "c": "none",
+                "d": "hertz",
+                "correct": "d"
             },
             {
                 "question": "The unit of wavelength is ______.",
-                "a": "metre",
-                "b": "hertz",
-                "c": "second",
-                "d": "none",
-                "correct": "a"
+                "a": "second",
+                "b": "none",
+                "c": "metre",
+                "d": "hertz",
+                "correct": "c"
             },
             {
                 "question": "The period is the ______ for one complete oscillation.",
-                "a": "time",
-                "b": "distance",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "time",
+                "c": "distance",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "Amplitude is the ______ displacement from equilibrium.",
@@ -13022,27 +13022,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The speed of a wave is v = ______.",
-                "a": "fλ",
-                "b": "f/λ",
-                "c": "λ/f",
-                "d": "none",
-                "correct": "a"
+                "a": "f/λ",
+                "b": "λ/f",
+                "c": "none",
+                "d": "fλ",
+                "correct": "d"
             },
             {
                 "question": "The frequency of a wave is f = ______.",
-                "a": "1/T",
-                "b": "T",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "1/T",
+                "d": "T",
+                "correct": "c"
             },
             {
                 "question": "Sound cannot travel in a ______.",
-                "a": "vacuum",
-                "b": "solid",
-                "c": "liquid",
-                "d": "gas",
-                "correct": "a"
+                "a": "gas",
+                "b": "vacuum",
+                "c": "solid",
+                "d": "liquid",
+                "correct": "b"
             },
             {
                 "question": "Echo is due to ______ of sound.",
@@ -13054,27 +13054,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The Doppler effect is the change in ______ of a wave.",
-                "a": "frequency",
-                "b": "amplitude",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "amplitude",
+                "b": "none",
+                "c": "both",
+                "d": "frequency",
+                "correct": "d"
             },
             {
                 "question": "Light travels in ______ lines.",
-                "a": "straight",
-                "b": "curved",
-                "c": "zigzag",
-                "d": "none",
-                "correct": "a"
+                "a": "zigzag",
+                "b": "none",
+                "c": "straight",
+                "d": "curved",
+                "correct": "c"
             },
             {
                 "question": "Reflection of light occurs when light ______ a surface.",
-                "a": "bounces off",
-                "b": "passes through",
-                "c": "bends",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "bounces off",
+                "c": "passes through",
+                "d": "bends",
+                "correct": "b"
             },
             {
                 "question": "Refraction of light occurs when light ______ from one medium to another.",
@@ -13086,27 +13086,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The angle of incidence equals the angle of ______.",
-                "a": "reflection",
-                "b": "refraction",
-                "c": "diffraction",
-                "d": "none",
-                "correct": "a"
+                "a": "refraction",
+                "b": "diffraction",
+                "c": "none",
+                "d": "reflection",
+                "correct": "d"
             },
             {
                 "question": "A convex lens ______ light.",
-                "a": "converges",
-                "b": "diverges",
-                "c": "reflects",
-                "d": "none",
-                "correct": "a"
+                "a": "reflects",
+                "b": "none",
+                "c": "converges",
+                "d": "diverges",
+                "correct": "c"
             },
             {
                 "question": "A concave lens ______ light.",
-                "a": "diverges",
-                "b": "converges",
-                "c": "reflects",
-                "d": "none",
-                "correct": "a"
+                "a": "none",
+                "b": "diverges",
+                "c": "converges",
+                "d": "reflects",
+                "correct": "b"
             },
             {
                 "question": "The unit of radioactivity is the ______.",
@@ -13118,27 +13118,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The half-life of a radioactive substance is the time for ______ to decay.",
-                "a": "half the nuclei",
-                "b": "all the nuclei",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "all the nuclei",
+                "b": "none",
+                "c": "both",
+                "d": "half the nuclei",
+                "correct": "d"
             },
             {
                 "question": "Nuclear fission is the ______ of a heavy nucleus.",
-                "a": "splitting",
-                "b": "joining",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "none",
+                "b": "both",
+                "c": "splitting",
+                "d": "joining",
+                "correct": "c"
             },
             {
                 "question": "Nuclear fusion is the ______ of light nuclei.",
-                "a": "joining",
-                "b": "splitting",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
+                "a": "both",
+                "b": "joining",
+                "c": "splitting",
+                "d": "none",
+                "correct": "b"
             },
             {
                 "question": "The photoelectric effect is used in ______.",
@@ -13172,19 +13172,19 @@ const sssQuestionBank = {
         "Digital Technologies": [
             {
                 "question": "A computer network is a ______ of computers.",
-                "a": "single",
-                "b": "connection",
-                "c": "type",
-                "d": "game",
-                "correct": "b"
+                "a": "type",
+                "b": "game",
+                "c": "single",
+                "d": "connection",
+                "correct": "d"
             },
             {
                 "question": "LAN stands for ______.",
-                "a": "Large Area Network",
-                "b": "Local Area Network",
-                "c": "Long Area Network",
-                "d": "none",
-                "correct": "b"
+                "a": "none",
+                "b": "Large Area Network",
+                "c": "Local Area Network",
+                "d": "Long Area Network",
+                "correct": "c"
             },
             {
                 "question": "WAN stands for ______.",
@@ -13196,27 +13196,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "MAN stands for ______.",
-                "a": "Main Area Network",
-                "b": "Metropolitan Area Network",
+                "a": "Metropolitan Area Network",
+                "b": "none",
                 "c": "none",
-                "d": "none",
-                "correct": "b"
+                "d": "Main Area Network",
+                "correct": "a"
             },
             {
                 "question": "Network devices include ______.",
-                "a": "only routers",
-                "b": "routers, switches and hubs",
-                "c": "only switches",
-                "d": "only hubs",
-                "correct": "b"
+                "a": "only switches",
+                "b": "only hubs",
+                "c": "only routers",
+                "d": "routers, switches and hubs",
+                "correct": "d"
             },
             {
                 "question": "The internet is a ______ network.",
-                "a": "local",
-                "b": "global",
-                "c": "none",
-                "d": "only private",
-                "correct": "b"
+                "a": "only private",
+                "b": "local",
+                "c": "global",
+                "d": "none",
+                "correct": "c"
             },
             {
                 "question": "Internet technologies include ______.",
@@ -13228,27 +13228,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "E-commerce is the ______ of goods and services online.",
-                "a": "only buying",
-                "b": "buying and selling",
-                "c": "only selling",
-                "d": "none",
-                "correct": "b"
+                "a": "buying and selling",
+                "b": "only selling",
+                "c": "none",
+                "d": "only buying",
+                "correct": "a"
             },
             {
                 "question": "Examples of e-commerce platforms include ______.",
-                "a": "only Jumia",
-                "b": "Jumia and Amazon",
-                "c": "only Amazon",
-                "d": "none",
-                "correct": "b"
+                "a": "only Amazon",
+                "b": "none",
+                "c": "only Jumia",
+                "d": "Jumia and Amazon",
+                "correct": "d"
             },
             {
                 "question": "Cyber security protects against ______.",
-                "a": "food",
-                "b": "cyber threats",
-                "c": "clothes",
-                "d": "cars",
-                "correct": "b"
+                "a": "cars",
+                "b": "food",
+                "c": "cyber threats",
+                "d": "clothes",
+                "correct": "c"
             },
             {
                 "question": "Cyber threats include ______.",
@@ -13260,27 +13260,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Cyber security solutions include ______.",
-                "a": "only antivirus",
-                "b": "antivirus and firewalls",
-                "c": "only firewalls",
-                "d": "none",
-                "correct": "b"
+                "a": "antivirus and firewalls",
+                "b": "only firewalls",
+                "c": "none",
+                "d": "only antivirus",
+                "correct": "a"
             },
             {
                 "question": "A database is an organised collection of ______.",
-                "a": "food",
-                "b": "data",
-                "c": "clothes",
-                "d": "cars",
-                "correct": "b"
+                "a": "clothes",
+                "b": "cars",
+                "c": "food",
+                "d": "data",
+                "correct": "d"
             },
             {
                 "question": "A database management system is ______.",
-                "a": "hardware",
-                "b": "software for managing databases",
-                "c": "none",
-                "d": "only a table",
-                "correct": "b"
+                "a": "only a table",
+                "b": "hardware",
+                "c": "software for managing databases",
+                "d": "none",
+                "correct": "c"
             },
             {
                 "question": "A database table consists of ______.",
@@ -13292,27 +13292,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A record in a database is a ______.",
-                "a": "column of data",
-                "b": "row of data",
-                "c": "table",
-                "d": "file",
-                "correct": "b"
+                "a": "row of data",
+                "b": "table",
+                "c": "file",
+                "d": "column of data",
+                "correct": "a"
             },
             {
                 "question": "A field in a database is a ______.",
-                "a": "row of data",
-                "b": "column of data",
-                "c": "table",
-                "d": "file",
-                "correct": "b"
+                "a": "table",
+                "b": "file",
+                "c": "row of data",
+                "d": "column of data",
+                "correct": "d"
             },
             {
                 "question": "Computer programming is the process of writing ______.",
-                "a": "only games",
-                "b": "instructions for computers",
-                "c": "only websites",
-                "d": "none",
-                "correct": "b"
+                "a": "none",
+                "b": "only games",
+                "c": "instructions for computers",
+                "d": "only websites",
+                "correct": "c"
             },
             {
                 "question": "A program is a set of ______.",
@@ -13324,27 +13324,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Programming languages include ______.",
-                "a": "only Python",
-                "b": "Python, Java and C++",
-                "c": "only Java",
-                "d": "only C++",
-                "correct": "b"
+                "a": "Python, Java and C++",
+                "b": "only Java",
+                "c": "only C++",
+                "d": "only Python",
+                "correct": "a"
             },
             {
                 "question": "An algorithm is a ______ of steps.",
-                "a": "single",
-                "b": "sequence",
-                "c": "none",
-                "d": "only loop",
-                "correct": "b"
+                "a": "none",
+                "b": "only loop",
+                "c": "single",
+                "d": "sequence",
+                "correct": "d"
             },
             {
                 "question": "Web design uses ______.",
-                "a": "only HTML",
-                "b": "HTML and CSS",
-                "c": "only CSS",
-                "d": "none",
-                "correct": "b"
+                "a": "none",
+                "b": "only HTML",
+                "c": "HTML and CSS",
+                "d": "only CSS",
+                "correct": "c"
             },
             {
                 "question": "HTML stands for ______.",
@@ -13356,27 +13356,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "CSS stands for ______.",
-                "a": "Computer Style Sheets",
-                "b": "Cascading Style Sheets",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
+                "a": "Cascading Style Sheets",
+                "b": "none",
+                "c": "both",
+                "d": "Computer Style Sheets",
+                "correct": "a"
             },
             {
                 "question": "Emerging technologies include ______.",
-                "a": "only AI",
-                "b": "AI and blockchain",
-                "c": "only blockchain",
-                "d": "none",
-                "correct": "b"
+                "a": "only blockchain",
+                "b": "none",
+                "c": "only AI",
+                "d": "AI and blockchain",
+                "correct": "d"
             },
             {
                 "question": "AI stands for ______.",
-                "a": "Automatic Intelligence",
-                "b": "Artificial Intelligence",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
+                "a": "both",
+                "b": "Automatic Intelligence",
+                "c": "Artificial Intelligence",
+                "d": "none",
+                "correct": "c"
             },
             {
                 "question": "Blockchain is used in ______.",
@@ -13388,27 +13388,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Binary uses ______ digits.",
-                "a": "ten",
-                "b": "two",
-                "c": "sixteen",
-                "d": "eight",
-                "correct": "b"
+                "a": "two",
+                "b": "sixteen",
+                "c": "eight",
+                "d": "ten",
+                "correct": "a"
             },
             {
                 "question": "Decimal uses ______ digits.",
-                "a": "two",
-                "b": "ten",
-                "c": "sixteen",
-                "d": "eight",
-                "correct": "b"
+                "a": "sixteen",
+                "b": "eight",
+                "c": "two",
+                "d": "ten",
+                "correct": "d"
             },
             {
                 "question": "Hexadecimal uses ______ digits.",
-                "a": "two",
-                "b": "sixteen",
-                "c": "ten",
-                "d": "eight",
-                "correct": "b"
+                "a": "eight",
+                "b": "two",
+                "c": "sixteen",
+                "d": "ten",
+                "correct": "c"
             },
             {
                 "question": "A logic gate is a ______ circuit.",
@@ -13420,27 +13420,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The AND gate outputs 1 when ______.",
-                "a": "any input is 1",
-                "b": "all inputs are 1",
-                "c": "no input is 1",
-                "d": "none",
-                "correct": "b"
+                "a": "all inputs are 1",
+                "b": "no input is 1",
+                "c": "none",
+                "d": "any input is 1",
+                "correct": "a"
             },
             {
                 "question": "The OR gate outputs 1 when ______.",
-                "a": "all inputs are 1",
-                "b": "any input is 1",
-                "c": "no input is 1",
-                "d": "none",
-                "correct": "b"
+                "a": "no input is 1",
+                "b": "none",
+                "c": "all inputs are 1",
+                "d": "any input is 1",
+                "correct": "d"
             },
             {
                 "question": "The NOT gate ______ the input.",
-                "a": "copies",
-                "b": "inverts",
-                "c": "none",
-                "d": "doubles",
-                "correct": "b"
+                "a": "doubles",
+                "b": "copies",
+                "c": "inverts",
+                "d": "none",
+                "correct": "c"
             },
             {
                 "question": "A truth table shows ______.",
@@ -13452,27 +13452,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A router is used to ______.",
-                "a": "print",
-                "b": "connect networks",
-                "c": "type",
-                "d": "scan",
-                "correct": "b"
+                "a": "connect networks",
+                "b": "type",
+                "c": "scan",
+                "d": "print",
+                "correct": "a"
             },
             {
                 "question": "A firewall is used to ______.",
-                "a": "print",
-                "b": "block unauthorized access",
-                "c": "type",
-                "d": "scan",
-                "correct": "b"
+                "a": "type",
+                "b": "scan",
+                "c": "print",
+                "d": "block unauthorized access",
+                "correct": "d"
             },
             {
                 "question": "Antivirus software protects against ______.",
-                "a": "typing",
-                "b": "viruses",
-                "c": "printing",
-                "d": "drawing",
-                "correct": "b"
+                "a": "drawing",
+                "b": "typing",
+                "c": "viruses",
+                "d": "printing",
+                "correct": "c"
             },
             {
                 "question": "A password should be ______.",
@@ -13484,27 +13484,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Cyberbullying is ______.",
-                "a": "playing online",
-                "b": "bullying online",
-                "c": "typing",
-                "d": "printing",
-                "correct": "b"
+                "a": "bullying online",
+                "b": "typing",
+                "c": "printing",
+                "d": "playing online",
+                "correct": "a"
             },
             {
                 "question": "Safe online practice includes ______.",
-                "a": "sharing personal details",
-                "b": "never sharing passwords",
-                "c": "meeting strangers",
-                "d": "clicking all links",
-                "correct": "b"
+                "a": "meeting strangers",
+                "b": "clicking all links",
+                "c": "sharing personal details",
+                "d": "never sharing passwords",
+                "correct": "d"
             },
             {
                 "question": "Spreadsheet formulas begin with ______.",
-                "a": "+",
-                "b": "=",
-                "c": "–",
-                "d": "*",
-                "correct": "b"
+                "a": "*",
+                "b": "+",
+                "c": "=",
+                "d": "–",
+                "correct": "c"
             },
             {
                 "question": "The SUM function is used to ______.",
@@ -13516,19 +13516,19 @@ const sssQuestionBank = {
             },
             {
                 "question": "The AVERAGE function calculates the ______.",
-                "a": "sum",
-                "b": "mean",
-                "c": "product",
-                "d": "difference",
-                "correct": "b"
+                "a": "mean",
+                "b": "product",
+                "c": "difference",
+                "d": "sum",
+                "correct": "a"
             },
             {
                 "question": "Digital technology helps in ______.",
-                "a": "fighting",
-                "b": "communication and work",
-                "c": "stealing",
-                "d": "littering",
-                "correct": "b"
+                "a": "stealing",
+                "b": "littering",
+                "c": "fighting",
+                "d": "communication and work",
+                "correct": "d"
             },
             {
                 "type": "caseStudy",
@@ -13549,11 +13549,11 @@ const sssQuestionBank = {
             },
             {
                 "question": "A personal area network (PAN) connects devices within ______.",
-                "a": "a whole continent",
-                "b": "a global satellite system",
-                "c": "an entire country",
-                "d": "a short range around one person",
-                "correct": "d"
+                "a": "a short range around one person",
+                "b": "a whole continent",
+                "c": "a global satellite system",
+                "d": "an entire country",
+                "correct": "a"
             }
         ]
     }
@@ -13562,27 +13562,27 @@ const sssQuestionBank = {
 sssQuestionBank["SS 3"]["CHS"] = [
   {
     "question": "The Nigerian constitution is the ______ law of the country.",
-    "a": "supreme",
-    "b": "lowest",
-    "c": "minor",
-    "d": "ordinary",
-    "correct": "a"
+    "a": "lowest",
+    "b": "minor",
+    "c": "ordinary",
+    "d": "supreme",
+    "correct": "d"
   },
   {
     "question": "The constitution defines the ______ of government.",
-    "a": "powers",
-    "b": "colour",
-    "c": "size",
-    "d": "shape",
-    "correct": "a"
+    "a": "size",
+    "b": "shape",
+    "c": "powers",
+    "d": "colour",
+    "correct": "c"
   },
   {
     "question": "Fundamental human rights are ______.",
-    "a": "basic entitlements",
-    "b": "privileges for some",
-    "c": "gifts",
-    "d": "favours",
-    "correct": "a"
+    "a": "favours",
+    "b": "basic entitlements",
+    "c": "privileges for some",
+    "d": "gifts",
+    "correct": "b"
   },
   {
     "question": "The right to life is a ______.",
@@ -13594,27 +13594,27 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "The rule of law means ______.",
-    "a": "everyone is equal before the law",
-    "b": "some are above the law",
-    "c": "no law",
-    "d": "only leaders are above the law",
-    "correct": "a"
+    "a": "some are above the law",
+    "b": "no law",
+    "c": "only leaders are above the law",
+    "d": "everyone is equal before the law",
+    "correct": "d"
   },
   {
     "question": "Democracy is ______.",
-    "a": "government by the people",
-    "b": "one-man rule",
-    "c": "military rule",
-    "d": "dictatorship",
-    "correct": "a"
+    "a": "military rule",
+    "b": "dictatorship",
+    "c": "government by the people",
+    "d": "one-man rule",
+    "correct": "c"
   },
   {
     "question": "Duties of citizens include ______.",
-    "a": "paying taxes",
-    "b": "breaking laws",
-    "c": "littering",
-    "d": "stealing",
-    "correct": "a"
+    "a": "stealing",
+    "b": "paying taxes",
+    "c": "breaking laws",
+    "d": "littering",
+    "correct": "b"
   },
   {
     "question": "Responsibilities of citizens include ______.",
@@ -13626,27 +13626,27 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "National integration means ______.",
-    "a": "bringing people together",
-    "b": "dividing people",
-    "c": "none",
-    "d": "both",
-    "correct": "a"
+    "a": "dividing people",
+    "b": "none",
+    "c": "both",
+    "d": "bringing people together",
+    "correct": "d"
   },
   {
     "question": "National unity is important for ______.",
-    "a": "development",
-    "b": "conflict",
-    "c": "war",
-    "d": "poverty",
-    "correct": "a"
+    "a": "war",
+    "b": "poverty",
+    "c": "development",
+    "d": "conflict",
+    "correct": "c"
   },
   {
     "question": "Corruption is ______.",
-    "a": "dishonest behaviour",
-    "b": "honesty",
-    "c": "fairness",
-    "d": "truth",
-    "correct": "a"
+    "a": "truth",
+    "b": "dishonest behaviour",
+    "c": "honesty",
+    "d": "fairness",
+    "correct": "b"
   },
   {
     "question": "Corruption causes ______.",
@@ -13658,27 +13658,27 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "Anti-corruption agencies in Nigeria include ______.",
-    "a": "EFCC and ICPC",
-    "b": "only EFCC",
-    "c": "only ICPC",
-    "d": "none",
-    "correct": "a"
+    "a": "only EFCC",
+    "b": "only ICPC",
+    "c": "none",
+    "d": "EFCC and ICPC",
+    "correct": "d"
   },
   {
     "question": "EFCC stands for ______.",
-    "a": "Economic and Financial Crimes Commission",
-    "b": "Economic Fraud Control Commission",
-    "c": "none",
-    "d": "both",
-    "correct": "a"
+    "a": "none",
+    "b": "both",
+    "c": "Economic and Financial Crimes Commission",
+    "d": "Economic Fraud Control Commission",
+    "correct": "c"
   },
   {
     "question": "ICPC stands for ______.",
-    "a": "Independent Corrupt Practices and Other Related Offences Commission",
-    "b": "International Crime Prevention Commission",
-    "c": "none",
-    "d": "both",
-    "correct": "a"
+    "a": "both",
+    "b": "Independent Corrupt Practices and Other Related Offences Commission",
+    "c": "International Crime Prevention Commission",
+    "d": "none",
+    "correct": "b"
   },
   {
     "question": "National identity is promoted by ______.",
@@ -13690,27 +13690,27 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "The Nigerian flag has ______ colours.",
-    "a": "two",
-    "b": "three",
-    "c": "four",
-    "d": "five",
-    "correct": "a"
+    "a": "three",
+    "b": "four",
+    "c": "five",
+    "d": "two",
+    "correct": "d"
   },
   {
     "question": "The national anthem is a ______.",
-    "a": "national symbol",
-    "b": "song only",
-    "c": "game",
-    "d": "dance",
-    "correct": "a"
+    "a": "game",
+    "b": "dance",
+    "c": "national symbol",
+    "d": "song only",
+    "correct": "c"
   },
   {
     "question": "Agencies promoting good governance include ______.",
-    "a": "the judiciary and the media",
-    "b": "only the judiciary",
-    "c": "only the media",
-    "d": "none",
-    "correct": "a"
+    "a": "none",
+    "b": "the judiciary and the media",
+    "c": "only the judiciary",
+    "d": "only the media",
+    "correct": "b"
   },
   {
     "question": "The judiciary interprets ______.",
@@ -13722,27 +13722,27 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "The media helps to ______.",
-    "a": "hold government accountable",
-    "b": "cause division",
-    "c": "fight",
-    "d": "steal",
-    "correct": "a"
+    "a": "cause division",
+    "b": "fight",
+    "c": "steal",
+    "d": "hold government accountable",
+    "correct": "d"
   },
   {
     "question": "Good governance means ______.",
-    "a": "transparent and accountable leadership",
-    "b": "corruption",
-    "c": "bad leadership",
-    "d": "dictatorship",
-    "correct": "a"
+    "a": "bad leadership",
+    "b": "dictatorship",
+    "c": "transparent and accountable leadership",
+    "d": "corruption",
+    "correct": "c"
   },
   {
     "question": "A good citizen is ______.",
-    "a": "law-abiding",
-    "b": "law-breaking",
-    "c": "lazy",
-    "d": "dishonest",
-    "correct": "a"
+    "a": "dishonest",
+    "b": "law-abiding",
+    "c": "law-breaking",
+    "d": "lazy",
+    "correct": "b"
   },
   {
     "question": "Citizens can participate in government by ______.",
@@ -13754,27 +13754,27 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "Human rights include the right to ______.",
-    "a": "education",
-    "b": "steal",
-    "c": "fight",
-    "d": "litter",
-    "correct": "a"
+    "a": "steal",
+    "b": "fight",
+    "c": "litter",
+    "d": "education",
+    "correct": "d"
   },
   {
     "question": "Child abuse is a violation of ______.",
-    "a": "human rights",
-    "b": "law",
-    "c": "good health",
-    "d": "education only",
-    "correct": "a"
+    "a": "good health",
+    "b": "education only",
+    "c": "human rights",
+    "d": "law",
+    "correct": "c"
   },
   {
     "question": "Respect for the rule of law promotes ______.",
-    "a": "order",
-    "b": "chaos",
-    "c": "conflict",
-    "d": "war",
-    "correct": "a"
+    "a": "war",
+    "b": "order",
+    "c": "chaos",
+    "d": "conflict",
+    "correct": "b"
   },
   {
     "question": "Paying taxes is a ______ of citizens.",
@@ -13786,27 +13786,27 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "Voting is a ______ right.",
-    "a": "civic",
-    "b": "criminal",
-    "c": "private",
-    "d": "family",
-    "correct": "a"
+    "a": "criminal",
+    "b": "private",
+    "c": "family",
+    "d": "civic",
+    "correct": "d"
   },
   {
     "question": "The police are responsible for ______.",
-    "a": "maintaining law and order",
-    "b": "cooking",
-    "c": "farming",
-    "d": "teaching",
-    "correct": "a"
+    "a": "farming",
+    "b": "teaching",
+    "c": "maintaining law and order",
+    "d": "cooking",
+    "correct": "c"
   },
   {
     "question": "The courts interpret ______.",
-    "a": "laws",
-    "b": "weather",
-    "c": "food",
-    "d": "fashion",
-    "correct": "a"
+    "a": "fashion",
+    "b": "laws",
+    "c": "weather",
+    "d": "food",
+    "correct": "b"
   },
   {
     "question": "National values include ______.",
@@ -13818,27 +13818,27 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "Patriotism is ______.",
-    "a": "love for one's country",
-    "b": "hate for one's country",
-    "c": "leaving one's country",
-    "d": "fighting one's country",
-    "correct": "a"
+    "a": "hate for one's country",
+    "b": "leaving one's country",
+    "c": "fighting one's country",
+    "d": "love for one's country",
+    "correct": "d"
   },
   {
     "question": "National consciousness means ______.",
-    "a": "awareness of one's nation",
-    "b": "ignorance",
-    "c": "hatred",
-    "d": "division",
-    "correct": "a"
+    "a": "hatred",
+    "b": "division",
+    "c": "awareness of one's nation",
+    "d": "ignorance",
+    "correct": "c"
   },
   {
     "question": "A citizen should protect ______ property.",
-    "a": "public",
-    "b": "private only",
-    "c": "no",
-    "d": "stolen",
-    "correct": "a"
+    "a": "stolen",
+    "b": "public",
+    "c": "private only",
+    "d": "no",
+    "correct": "b"
   },
   {
     "question": "Democracy promotes ______.",
@@ -13850,27 +13850,27 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "Social justice means ______.",
-    "a": "fairness in society",
-    "b": "corruption",
-    "c": "dishonesty",
-    "d": "laziness",
-    "correct": "a"
+    "a": "corruption",
+    "b": "dishonesty",
+    "c": "laziness",
+    "d": "fairness in society",
+    "correct": "d"
   },
   {
     "question": "A leader should be ______.",
-    "a": "accountable",
-    "b": "corrupt",
-    "c": "dishonest",
-    "d": "selfish",
-    "correct": "a"
+    "a": "dishonest",
+    "b": "selfish",
+    "c": "accountable",
+    "d": "corrupt",
+    "correct": "c"
   },
   {
     "question": "Gender equality means ______.",
-    "a": "equal rights for males and females",
-    "b": "only males have rights",
-    "c": "only females have rights",
-    "d": "no rights",
-    "correct": "a"
+    "a": "no rights",
+    "b": "equal rights for males and females",
+    "c": "only males have rights",
+    "d": "only females have rights",
+    "correct": "b"
   },
   {
     "question": "Respect for elders is a ______.",
@@ -13882,27 +13882,27 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "Discipline means ______.",
-    "a": "self-control",
-    "b": "laziness",
-    "c": "fighting",
-    "d": "stealing",
-    "correct": "a"
+    "a": "laziness",
+    "b": "fighting",
+    "c": "stealing",
+    "d": "self-control",
+    "correct": "d"
   },
   {
     "question": "Integrity means ______.",
-    "a": "moral uprightness",
-    "b": "corruption",
-    "c": "dishonesty",
-    "d": "laziness",
-    "correct": "a"
+    "a": "dishonesty",
+    "b": "laziness",
+    "c": "moral uprightness",
+    "d": "corruption",
+    "correct": "c"
   },
   {
     "question": "Peaceful coexistence means ______.",
-    "a": "living together in harmony",
-    "b": "fighting",
-    "c": "conflict",
-    "d": "war",
-    "correct": "a"
+    "a": "war",
+    "b": "living together in harmony",
+    "c": "fighting",
+    "d": "conflict",
+    "correct": "b"
   },
   {
     "question": "Tolerance promotes ______.",
@@ -13914,11 +13914,11 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "The family is the ______ unit of society.",
-    "a": "basic",
-    "b": "largest",
-    "c": "smallest",
-    "d": "highest",
-    "correct": "a"
+    "a": "largest",
+    "b": "smallest",
+    "c": "highest",
+    "d": "basic",
+    "correct": "d"
   },
   {
     "type": "theory",
@@ -13939,11 +13939,11 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "The right to a fair hearing means that a person must be allowed to ______.",
-    "a": "be punished without a trial",
-    "b": "ignore a court summons",
-    "c": "choose the judge in every case",
-    "d": "present their case before an impartial court",
-    "correct": "d"
+    "a": "choose the judge in every case",
+    "b": "present their case before an impartial court",
+    "c": "be punished without a trial",
+    "d": "ignore a court summons",
+    "correct": "b"
   }
 ];
 
