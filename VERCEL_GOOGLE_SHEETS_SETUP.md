@@ -6,7 +6,7 @@ The repository now contains server-side admin authentication, protected result r
 
 In Vercel, open the FHA CBT project → Settings → Environment Variables. Add these variables for **Production** (and Preview if you test preview deployments):
 
-- `ADMIN_PASSWORD` = `admin123`
+- `ADMIN_PASSWORD` = the private admin password you choose (you can enter `admin123`, but a stronger password is recommended)
 - `ADMIN_SESSION_SECRET` = a long random secret (at least 32 random bytes)
 - `GOOGLE_APPS_SCRIPT_URL` = the deployed Google Apps Script Web App URL ending in `/exec`
 - `GOOGLE_SHEETS_API_TOKEN` = a long random token
