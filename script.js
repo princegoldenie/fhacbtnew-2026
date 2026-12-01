@@ -829,7 +829,7 @@ function extractCaseStudyQuestions(answerText) {
         .replace(/<\s*PAGE[^>]*>/gi, " ")
         .replace(/\s+/g, " ");
     const parts = [];
-    const pattern = /(?:[·•]\s*)?\(([a-z])\)\s*([\s\S]*?)(?=(?:[·•]\s*)?\([a-z]\)\s*|$)/gi;
+    const pattern = /(?:^|[·•]\s*)\(([a-h])\)\s*([\s\S]*?)(?=(?:[·•]\s*)\([a-h]\)\s*|$)/gim;
     let match;
 
     while ((match = pattern.exec(source)) !== null) {
