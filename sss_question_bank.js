@@ -3,21 +3,6 @@ const sssQuestionBank = {
   "SS 1": {
     "English Language": [
       {
-        "type": "theory",
-        "question": "Write a letter to the Principal of First Harvard Academy as the Head Boy/Head Girl, on behalf of the students, requesting stable electricity, preferably solar power. Give reasons why it is important and explain how it can effectively increase students' productivity.",
-        "answer": ""
-      },
-      {
-        "type": "theory",
-        "question": "What are synonyms and antonyms?",
-        "answer": ""
-      },
-      {
-        "type": "theory",
-        "question": "What is comprehension?",
-        "answer": ""
-      },
-      {
         "question": "Concord means ______.",
         "a": "agreement between subject and verb",
         "b": "disagreement",
@@ -362,24 +347,24 @@ const sssQuestionBank = {
         "correct": "b"
       },
       {
-        "type": "theory",
-        "question": "Write a formal letter to the Principal of your school requesting permission to attend an inter-school debate. Include address, salutation, body and closing.",
-        "answer": "Address (¼), Salutation (¼), Body (¼), Closing (¼)."
-      },
-      {
-        "type": "theory",
-        "question": "Write five synonyms and five antonyms.",
-        "answer": "Any five correct synonyms (½); any five correct antonyms (½)."
-      },
-      {
-        "type": "theory",
-        "question": "Write a descriptive essay on \"My School Compound\" (5 lines), using at least four adjectives.",
-        "answer": "Content (½); correct use of four adjectives (½)."
-      },
-      {
         "type": "caseStudy",
         "question": "A student wrote: \"Me and my friend is going to school tomorrow.\"",
         "answer": "· (a) Identify two errors. (½ mark) — Answer: \"Me\" should be \"I\" (subject); \"is\" should be \"are\" (plural subject). · (b) Rewrite correctly. (½ mark) — Answer: \"My friend and I are going to school tomorrow.\""
+      },
+      {
+        "type": "theory",
+        "question": "Write a letter to the Principal of First Harvard Academy as the Head Boy/Head Girl, on behalf of the students, requesting stable electricity, preferably solar power. Give reasons why it is important and explain how it can effectively increase students' productivity.",
+        "answer": ""
+      },
+      {
+        "type": "theory",
+        "question": "What are synonyms and antonyms?",
+        "answer": ""
+      },
+      {
+        "type": "theory",
+        "question": "What is comprehension?",
+        "answer": ""
       }
     ],
     "Mathematics": [
@@ -5432,6 +5417,11 @@ const sssQuestionBank = {
         "correct": "a"
       },
       {
+        "type": "caseStudy",
+        "question": "A student wants to calculate the total and average of his test scores using a spreadsheet.",
+        "answer": "· (a) Formula to add scores in cells A1 to A5 (½ mark) — Answer: =SUM(A1:A5) · (b) Formula to find the average (½ mark) — Answer: =AVERAGE(A1:A5)"
+      },
+      {
         "type": "theory",
         "question": "Explain the following: (a) Data (b) Information (c) Computer (d) Hardware (e) Software.",
         "answer": ""
@@ -5445,31 +5435,11 @@ const sssQuestionBank = {
         "type": "theory",
         "question": "Differentiate between hardware and software, giving examples of each.",
         "answer": ""
-      },
-      {
-        "type": "caseStudy",
-        "question": "A student wants to calculate the total and average of his test scores using a spreadsheet.",
-        "answer": "· (a) Formula to add scores in cells A1 to A5 (½ mark) — Answer: =SUM(A1:A5) · (b) Formula to find the average (½ mark) — Answer: =AVERAGE(A1:A5)"
       }
     ]
   },
   "SS 2": {
     "English Language": [
-      {
-        "type": "theory",
-        "question": "Mention ten idioms and give their meanings. (b) What does comprehension mean? Differentiate between comprehension for specific details and comprehension for general idea.",
-        "answer": ""
-      },
-      {
-        "type": "theory",
-        "question": "Explain the meaning of the following: argumentative, narrative, expository, descriptive, informal writing and formal writing.",
-        "answer": ""
-      },
-      {
-        "type": "theory",
-        "question": "Write a formal letter to your principal requesting permission to organise a debate competition as the Students' Union President.",
-        "answer": ""
-      },
       {
         "question": "A figure of speech used for effect is a ______.",
         "a": "figure of speech",
@@ -5815,42 +5785,27 @@ const sssQuestionBank = {
         "correct": "c"
       },
       {
-        "type": "theory",
-        "question": "Write an argumentative essay on \"Boarding school is better than day school\" (5 lines).",
-        "answer": "Clear position (¼), supporting points (¼), grammar (¼), conclusion (¼)."
-      },
-      {
-        "type": "theory",
-        "question": "Write five idioms and their meanings.",
-        "answer": "Any five correct idioms + meanings (⅕ each)."
-      },
-      {
-        "type": "theory",
-        "question": "Write an expository essay on \"The Importance of Education\" (5 lines).",
-        "answer": "Clear explanation (½), grammar/expression (½)."
-      },
-      {
         "type": "caseStudy",
         "question": "A student wrote: \"Me and my friend is going to school tomorrow.\"",
         "answer": "· (a) Identify two errors. (½ mark) — Answer: \"Me\" should be \"I\"; \"is\" should be \"are\". · (b) Rewrite correctly. (½ mark) — Answer: \"My friend and I are going to school tomorrow.\""
+      },
+      {
+        "type": "theory",
+        "question": "Mention ten idioms and give their meanings. (b) What does comprehension mean? Differentiate between comprehension for specific details and comprehension for general idea.",
+        "answer": ""
+      },
+      {
+        "type": "theory",
+        "question": "Explain the meaning of the following: argumentative, narrative, expository, descriptive, informal writing and formal writing.",
+        "answer": ""
+      },
+      {
+        "type": "theory",
+        "question": "Write a formal letter to your principal requesting permission to organise a debate competition as the Students' Union President.",
+        "answer": ""
       }
     ],
     "CHS": [
-      {
-        "type": "theory",
-        "question": "Explain the term \"Constitution\". (b) Is a Constitution important in a country? Discuss and give your reasons.",
-        "answer": ""
-      },
-      {
-        "type": "theory",
-        "question": "Differentiate between a rigid Constitution and a flexible Constitution.",
-        "answer": ""
-      },
-      {
-        "type": "theory",
-        "question": "Explain the concept of law and order. (b) What are fundamental human rights? List them.",
-        "answer": ""
-      },
       {
         "question": "A good follower should be ______.",
         "a": "loyal and obedient",
@@ -6196,24 +6151,24 @@ const sssQuestionBank = {
         "correct": "a"
       },
       {
-        "type": "theory",
-        "question": "Define leadership and followership.",
-        "answer": "Leadership — ability to guide others (½); followership — ability to follow a leader (½)."
-      },
-      {
-        "type": "theory",
-        "question": "Explain the importance of public service and accountability.",
-        "answer": "Public service — work for government/community (½); accountability — being answerable for actions (½)."
-      },
-      {
-        "type": "theory",
-        "question": "Discuss the importance of national security and defense.",
-        "answer": "National security protects lives and property; defense protects from external attacks — ½ each."
-      },
-      {
         "type": "caseStudy",
         "question": "A public servant is accused of diverting funds meant for a road project.",
         "answer": "· (a) What offence has been committed? (½ mark) — Answer: Corruption/embezzlement of public funds. · (b) State two effects on the community. (½ mark) — Answer: Poor roads; poverty/ underdevelopment."
+      },
+      {
+        "type": "theory",
+        "question": "Explain the term \"Constitution\". (b) Is a Constitution important in a country? Discuss and give your reasons.",
+        "answer": ""
+      },
+      {
+        "type": "theory",
+        "question": "Differentiate between a rigid Constitution and a flexible Constitution.",
+        "answer": ""
+      },
+      {
+        "type": "theory",
+        "question": "Explain the concept of law and order. (b) What are fundamental human rights? List them.",
+        "answer": ""
       }
     ],
     "Biology": [
@@ -9728,26 +9683,6 @@ const sssQuestionBank = {
     ],
     "Digital Technologies": [
       {
-        "type": "theory",
-        "question": "Convert the following decimal numbers to binary and vice versa: (a) 45₁₀ (b) 1101₂ (c) 100₁₀ (d) 10110₂.",
-        "answer": ""
-      },
-      {
-        "type": "theory",
-        "question": "What is a spreadsheet? Mention three spreadsheet packages you know.",
-        "answer": ""
-      },
-      {
-        "type": "theory",
-        "question": "Define a computer network. List and explain the types of networks.",
-        "answer": ""
-      },
-      {
-        "type": "theory",
-        "question": "What is the Internet? List and explain five uses of the Internet.",
-        "answer": ""
-      },
-      {
         "question": "Hexadecimal uses ______ digits.",
         "a": "sixteen",
         "b": "two",
@@ -10092,24 +10027,29 @@ const sssQuestionBank = {
         "correct": "a"
       },
       {
-        "type": "theory",
-        "question": "Explain binary, decimal and hexadecimal number systems.",
-        "answer": "Binary — base 2 (0,1) (⅓); decimal — base 10 (0–9) (⅓); hexadecimal — base 16 (0–9, A–F) (⅓)."
-      },
-      {
-        "type": "theory",
-        "question": "List three logic gates and state their functions.",
-        "answer": "AND (1 when all inputs are 1), OR (1 when any input is 1), NOT (inverts input) — ⅓ each."
-      },
-      {
-        "type": "theory",
-        "question": "Outline five safe internet practices.",
-        "answer": "Keep passwords secret; don't share personal details; avoid unknown links; don't meet strangers; report cyberbullying (1 mark for any five)."
-      },
-      {
         "type": "caseStudy",
         "question": "A student wants to calculate the total and average of his test scores using a spreadsheet.",
         "answer": "· (a) Formula to add scores in cells A1 to A5 (½ mark) — Answer: =SUM(A1:A5) · (b) Formula to find the average (½ mark) — Answer: =AVERAGE(A1:A5)"
+      },
+      {
+        "type": "theory",
+        "question": "Convert the following decimal numbers to binary and vice versa: (a) 45₁₀ (b) 1101₂ (c) 100₁₀ (d) 10110₂.",
+        "answer": ""
+      },
+      {
+        "type": "theory",
+        "question": "What is a spreadsheet? Mention three spreadsheet packages you know.",
+        "answer": ""
+      },
+      {
+        "type": "theory",
+        "question": "Define a computer network. List and explain the types of networks.",
+        "answer": ""
+      },
+      {
+        "type": "theory",
+        "question": "What is the Internet? List and explain five uses of the Internet.",
+        "answer": ""
       }
     ]
   },
