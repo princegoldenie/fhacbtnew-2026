@@ -1,0 +1,49 @@
+# FHA CBT 2026 — Vercel and Google Sheets setup
+
+The repository now contains server-side admin authentication, protected result retrieval, a result-submission proxy, and the Google Apps Script backend source.
+
+## 1. Configure Vercel environment variables
+
+In Vercel, open the FHA CBT project → Settings → Environment Variables. Add these variables for **Production** (and Preview if you test preview deployments):
+
+- `ADMIN_PASSWORD` = `admin123`
+- `ADMIN_SESSION_SECRET` = a long random secret (at least 32 random bytes)
+- `GOOGLE_APPS_SCRIPT_URL` = the deployed Google Apps Script Web App URL ending in `/exec`
+- `GOOGLE_SHEETS_API_TOKEN` = a long random token
+
+On Windows PowerShell, generate a random value with:
+
+```powershell
+[Convert]::ToHexString([Security.Cryptography.RandomNumberGenerator]::GetBytes(32))
+```
+
+Generate one value for `ADMIN_SESSION_SECRET` and a different value for `GOOGLE_SHEETS_API_TOKEN`. Do not put either secret in GitHub or frontend JavaScript.
+
+After saving environment variables, redeploy the latest deployment so the serverless functions receive them.
+
+## 2. Configure the Google Sheet
+
+1. Open the Google spreadsheet that should store examination results.
+2. Open **Extensions → Apps Script** from that spreadsheet.
+3. Replace the contents of its Apps Script editor with the repository's `Code.gs` file.
+4. In Apps Script, open **Project Settings → Script Properties → Add script property**.
+5. Set the property name to `API_TOKEN` and its value to exactly the same value as Vercel's `GOOGLE_SHEETS_API_TOKEN`.
+6. Save the project.
+7. Choose **Deploy → New deployment → Web app**.
+8. Set **Execute as** to your account and **Who has access** to **Anyone**. The token check in the script protects the data actions.
+9. Deploy, authorize the requested spreadsheet access, and copy the Web App URL ending in `/exec`.
+10. Put that URL in Vercel as `GOOGLE_APPS_SCRIPT_URL`, then redeploy Vercel.
+
+If you already have a deployed Apps Script, update its code and create a **new deployment version**. Do not assume the old deployment automatically uses the new code.
+
+## 3. Admin access
+
+The home page now has a **Staff / Admin** link. The password is checked by a Vercel server function, not by public JavaScript. After successful login, the browser receives an HttpOnly session cookie. The dashboard retrieves results from the Google Sheet through a protected server endpoint.
+
+## 4. Result submission
+
+Student result submissions now go through `/api/submit-result`. The Google Sheets token stays on the server and is not sent to student browsers. The Apps Script backend checks that token before writing a row.
+
+## 5. Important security note
+
+`admin123` is a weak, guessable password. It is not exposed in the website source when configured as a Vercel environment variable, but it should be changed to a stronger password before the system is used for real examinations. Anyone who can access the Vercel project settings can also change the environment variables.
