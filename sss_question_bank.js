@@ -10264,27 +10264,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Which Gospel contains the Lord's Prayer in the Sermon on the Mount?",
-                "a": "Matthew",
-                "b": "Mark",
-                "c": "John",
-                "d": "Revelation",
-                "correct": "a"
+                "a": "Mark",
+                "b": "John",
+                "c": "Revelation",
+                "d": "Matthew",
+                "correct": "d"
             },
             {
                 "question": "Jesus taught His followers to forgive others as they want to be ______.",
-                "a": "forgiven",
-                "b": "praised",
-                "c": "rewarded",
-                "d": "feared",
-                "correct": "a"
+                "a": "rewarded",
+                "b": "feared",
+                "c": "forgiven",
+                "d": "praised",
+                "correct": "c"
             },
             {
                 "question": "The parable of the persistent widow teaches believers to ______.",
-                "a": "pray continually",
-                "b": "seek wealth",
-                "c": "avoid helping others",
-                "d": "judge their neighbours",
-                "correct": "a"
+                "a": "judge their neighbours",
+                "b": "pray continually",
+                "c": "seek wealth",
+                "d": "avoid helping others",
+                "correct": "b"
             },
             {
                 "question": "The tax collector in Jesus' parable approached God with ______.",
@@ -10296,27 +10296,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Hebrews 11:1 describes faith as confidence in what we hope for and assurance about what we do not ______.",
-                "a": "see",
-                "b": "own",
-                "c": "remember",
-                "d": "teach",
-                "correct": "a"
+                "a": "own",
+                "b": "remember",
+                "c": "teach",
+                "d": "see",
+                "correct": "d"
             },
             {
                 "question": "Jesus used the mustard seed to illustrate the power of ______.",
-                "a": "faith",
-                "b": "money",
-                "c": "politics",
-                "d": "education",
-                "correct": "a"
+                "a": "politics",
+                "b": "education",
+                "c": "faith",
+                "d": "money",
+                "correct": "c"
             },
             {
                 "question": "Abraham demonstrated obedience by leaving his homeland when ______ called him.",
-                "a": "God",
-                "b": "Pharaoh",
-                "c": "Herod",
-                "d": "Caesar",
-                "correct": "a"
+                "a": "Caesar",
+                "b": "God",
+                "c": "Pharaoh",
+                "d": "Herod",
+                "correct": "b"
             },
             {
                 "question": "Jesus prayed before His arrest in the Garden of ______.",
@@ -10328,27 +10328,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Judas identified Jesus to the arresting crowd with a ______.",
-                "a": "kiss",
-                "b": "handshake",
-                "c": "letter",
-                "d": "ring",
-                "correct": "a"
+                "a": "handshake",
+                "b": "letter",
+                "c": "ring",
+                "d": "kiss",
+                "correct": "d"
             },
             {
                 "question": "The Roman governor who authorised Jesus' crucifixion was ______.",
-                "a": "Pontius Pilate",
-                "b": "Herod the Great",
-                "c": "Felix",
-                "d": "Festus",
-                "correct": "a"
+                "a": "Felix",
+                "b": "Festus",
+                "c": "Pontius Pilate",
+                "d": "Herod the Great",
+                "correct": "c"
             },
             {
                 "question": "The name Golgotha means the place of the ______.",
-                "a": "skull",
-                "b": "cross",
-                "c": "temple",
-                "d": "garden",
-                "correct": "a"
+                "a": "garden",
+                "b": "skull",
+                "c": "cross",
+                "d": "temple",
+                "correct": "b"
             },
             {
                 "question": "Joseph of Arimathea provided a tomb for the ______ of Jesus.",
@@ -10360,27 +10360,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The women who visited Jesus' tomb found the stone ______.",
-                "a": "rolled away",
-                "b": "newly painted",
-                "c": "locked firmly",
-                "d": "covered with soil",
-                "correct": "a"
+                "a": "newly painted",
+                "b": "locked firmly",
+                "c": "covered with soil",
+                "d": "rolled away",
+                "correct": "d"
             },
             {
                 "question": "Christians celebrate the resurrection of Jesus on ______.",
-                "a": "Easter Sunday",
-                "b": "Good Friday",
-                "c": "Christmas Day",
-                "d": "Pentecost Monday",
-                "correct": "a"
+                "a": "Christmas Day",
+                "b": "Pentecost Monday",
+                "c": "Easter Sunday",
+                "d": "Good Friday",
+                "correct": "c"
             },
             {
                 "question": "Two disciples met the risen Jesus on the road to ______.",
-                "a": "Emmaus",
-                "b": "Damascus",
-                "c": "Jericho",
-                "d": "Bethany",
-                "correct": "a"
+                "a": "Bethany",
+                "b": "Emmaus",
+                "c": "Damascus",
+                "d": "Jericho",
+                "correct": "b"
             },
             {
                 "question": "The Great Commission is recorded at the end of the Gospel of ______.",
@@ -10392,27 +10392,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Jesus instructed His disciples to make disciples of ______.",
-                "a": "all nations",
-                "b": "Jerusalem alone",
-                "c": "the Roman army",
-                "d": "the priests only",
-                "correct": "a"
+                "a": "Jerusalem alone",
+                "b": "the Roman army",
+                "c": "the priests only",
+                "d": "all nations",
+                "correct": "d"
             },
             {
                 "question": "Christian baptism is performed in the name of the Father, Son and ______.",
-                "a": "Holy Spirit",
-                "b": "Moses",
-                "c": "David",
-                "d": "Elijah",
-                "correct": "a"
+                "a": "David",
+                "b": "Elijah",
+                "c": "Holy Spirit",
+                "d": "Moses",
+                "correct": "c"
             },
             {
                 "question": "The disciples received the Holy Spirit on the day of ______.",
-                "a": "Pentecost",
-                "b": "Passover",
-                "c": "Atonement",
-                "d": "Sabbath",
-                "correct": "a"
+                "a": "Sabbath",
+                "b": "Pentecost",
+                "c": "Passover",
+                "d": "Atonement",
+                "correct": "b"
             },
             {
                 "question": "At Pentecost, the disciples spoke in languages they had not previously ______.",
@@ -10424,19 +10424,19 @@ const sssQuestionBank = {
             },
             {
                 "question": "Peter urged the crowd at Pentecost to repent and be ______.",
-                "a": "baptised",
-                "b": "crowned",
-                "c": "imprisoned",
-                "d": "taxed",
-                "correct": "a"
+                "a": "crowned",
+                "b": "imprisoned",
+                "c": "taxed",
+                "d": "baptised",
+                "correct": "d"
             },
             {
                 "question": "Paul was travelling to ______ when he encountered Jesus in a vision.",
-                "a": "Damascus",
-                "b": "Rome",
-                "c": "Jerusalem",
-                "d": "Antioch",
-                "correct": "a"
+                "a": "Jerusalem",
+                "b": "Antioch",
+                "c": "Damascus",
+                "d": "Rome",
+                "correct": "c"
             }
         ],
         "Nigerian History": [
@@ -10622,27 +10622,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Herbert Macaulay is remembered as a pioneer of Nigerian ______.",
-                "a": "nationalism",
-                "b": "military rule",
-                "c": "oil production",
-                "d": "civil service",
-                "correct": "a"
+                "a": "military rule",
+                "b": "oil production",
+                "c": "civil service",
+                "d": "nationalism",
+                "correct": "d"
             },
             {
                 "question": "The nationalist newspaper associated with Nnamdi Azikiwe was the ______.",
-                "a": "West African Pilot",
-                "b": "Daily Sketch",
-                "c": "Nigerian Tribune",
-                "d": "The Punch",
-                "correct": "a"
+                "a": "Nigerian Tribune",
+                "b": "The Punch",
+                "c": "West African Pilot",
+                "d": "Daily Sketch",
+                "correct": "c"
             },
             {
                 "question": "The NCNC was closely associated with ______.",
-                "a": "Nnamdi Azikiwe",
-                "b": "Ahmadu Bello",
-                "c": "Obafemi Awolowo",
-                "d": "Yakubu Gowon",
-                "correct": "a"
+                "a": "Yakubu Gowon",
+                "b": "Nnamdi Azikiwe",
+                "c": "Ahmadu Bello",
+                "d": "Obafemi Awolowo",
+                "correct": "b"
             },
             {
                 "question": "The Action Group was founded by ______.",
@@ -10654,27 +10654,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The Northern People's Congress was led by ______.",
-                "a": "Ahmadu Bello",
-                "b": "Herbert Macaulay",
-                "c": "M.K.O. Abiola",
-                "d": "Aguiyi-Ironsi",
-                "correct": "a"
+                "a": "Herbert Macaulay",
+                "b": "M.K.O. Abiola",
+                "c": "Aguiyi-Ironsi",
+                "d": "Ahmadu Bello",
+                "correct": "d"
             },
             {
                 "question": "The Richards Constitution was introduced in ______.",
-                "a": "1946",
-                "b": "1951",
-                "c": "1954",
-                "d": "1960",
-                "correct": "a"
+                "a": "1954",
+                "b": "1960",
+                "c": "1946",
+                "d": "1951",
+                "correct": "c"
             },
             {
                 "question": "The Macpherson Constitution came into operation in ______.",
-                "a": "1951",
-                "b": "1946",
-                "c": "1954",
-                "d": "1963",
-                "correct": "a"
+                "a": "1963",
+                "b": "1951",
+                "c": "1946",
+                "d": "1954",
+                "correct": "b"
             },
             {
                 "question": "The Lyttleton Constitution was introduced in ______.",
@@ -10686,27 +10686,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Nigeria became a republic in ______.",
-                "a": "1963",
-                "b": "1960",
-                "c": "1954",
-                "d": "1966",
-                "correct": "a"
+                "a": "1960",
+                "b": "1954",
+                "c": "1966",
+                "d": "1963",
+                "correct": "d"
             },
             {
                 "question": "The first Governor-General of independent Nigeria was ______.",
-                "a": "Nnamdi Azikiwe",
-                "b": "Tafawa Balewa",
-                "c": "Ahmadu Bello",
-                "d": "Obafemi Awolowo",
-                "correct": "a"
+                "a": "Ahmadu Bello",
+                "b": "Obafemi Awolowo",
+                "c": "Nnamdi Azikiwe",
+                "d": "Tafawa Balewa",
+                "correct": "c"
             },
             {
                 "question": "The January 1966 coup was carried out by ______.",
-                "a": "military officers",
-                "b": "traditional rulers",
-                "c": "student unions",
-                "d": "foreign journalists",
-                "correct": "a"
+                "a": "foreign journalists",
+                "b": "military officers",
+                "c": "traditional rulers",
+                "d": "student unions",
+                "correct": "b"
             },
             {
                 "question": "After the July 1966 counter-coup, ______ became Head of State.",
@@ -10718,27 +10718,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A major political cause of the Nigerian Civil War was disagreement over ______.",
-                "a": "the unity and structure of the federation",
-                "b": "the national football league",
-                "c": "the national anthem",
-                "d": "the location of the capital only",
-                "correct": "a"
+                "a": "the national football league",
+                "b": "the national anthem",
+                "c": "the location of the capital only",
+                "d": "the unity and structure of the federation",
+                "correct": "d"
             },
             {
                 "question": "The secessionist state during the civil war was known as ______.",
-                "a": "Biafra",
-                "b": "Dahomey",
-                "c": "Niger",
-                "d": "Benin",
-                "correct": "a"
+                "a": "Niger",
+                "b": "Benin",
+                "c": "Biafra",
+                "d": "Dahomey",
+                "correct": "c"
             },
             {
                 "question": "The leader of Biafra was ______.",
-                "a": "Chukwuemeka Odumegwu Ojukwu",
-                "b": "Yakubu Gowon",
-                "c": "Aguiyi-Ironsi",
-                "d": "Murtala Mohammed",
-                "correct": "a"
+                "a": "Murtala Mohammed",
+                "b": "Chukwuemeka Odumegwu Ojukwu",
+                "c": "Yakubu Gowon",
+                "d": "Aguiyi-Ironsi",
+                "correct": "b"
             },
             {
                 "question": "The Nigerian Civil War began on 6 July ______.",
@@ -10750,27 +10750,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The civil war ended in January ______.",
-                "a": "1970",
-                "b": "1967",
-                "c": "1975",
-                "d": "1983",
-                "correct": "a"
+                "a": "1967",
+                "b": "1975",
+                "c": "1983",
+                "d": "1970",
+                "correct": "d"
             },
             {
                 "question": "One major humanitarian consequence of the civil war was ______.",
-                "a": "famine and displacement",
-                "b": "universal employment",
-                "c": "rapid industrial growth",
-                "d": "the end of migration",
-                "correct": "a"
+                "a": "rapid industrial growth",
+                "b": "the end of migration",
+                "c": "famine and displacement",
+                "d": "universal employment",
+                "correct": "c"
             },
             {
                 "question": "The federal post-war policy of reconciliation aimed to promote ______.",
-                "a": "national healing and reintegration",
-                "b": "permanent division",
-                "c": "military expansion",
-                "d": "colonial administration",
-                "correct": "a"
+                "a": "colonial administration",
+                "b": "national healing and reintegration",
+                "c": "permanent division",
+                "d": "military expansion",
+                "correct": "b"
             },
             {
                 "question": "The 3Rs policy was introduced under General ______.",
@@ -10782,27 +10782,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Nigeria was a founding member of the Organisation of African Unity in ______.",
-                "a": "1963",
-                "b": "1975",
-                "c": "1985",
-                "d": "2002",
-                "correct": "a"
+                "a": "1975",
+                "b": "1985",
+                "c": "2002",
+                "d": "1963",
+                "correct": "d"
             },
             {
                 "question": "The African Union officially replaced the OAU in ______.",
-                "a": "2002",
-                "b": "1963",
-                "c": "1975",
-                "d": "1990",
-                "correct": "a"
+                "a": "1975",
+                "b": "1990",
+                "c": "2002",
+                "d": "1963",
+                "correct": "c"
             },
             {
                 "question": "ECOWAS was established in ______.",
-                "a": "1975",
-                "b": "1960",
-                "c": "1985",
-                "d": "1999",
-                "correct": "a"
+                "a": "1999",
+                "b": "1975",
+                "c": "1960",
+                "d": "1985",
+                "correct": "b"
             },
             {
                 "question": "One major objective of ECOWAS is to promote ______.",
@@ -10814,19 +10814,19 @@ const sssQuestionBank = {
             },
             {
                 "question": "Nigeria's membership of the United Nations promotes international ______.",
-                "a": "cooperation",
-                "b": "isolation",
-                "c": "colonisation",
-                "d": "censorship",
-                "correct": "a"
+                "a": "isolation",
+                "b": "colonisation",
+                "c": "censorship",
+                "d": "cooperation",
+                "correct": "d"
             },
             {
                 "question": "International organisations can help Nigeria through technical assistance and ______.",
-                "a": "development cooperation",
-                "b": "the abolition of sovereignty",
-                "c": "the removal of national laws",
-                "d": "permanent isolation",
-                "correct": "a"
+                "a": "the removal of national laws",
+                "b": "permanent isolation",
+                "c": "development cooperation",
+                "d": "the abolition of sovereignty",
+                "correct": "c"
             }
         ],
         "Commerce": [
@@ -10972,27 +10972,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A business owned and controlled by one individual is a ______.",
-                "a": "sole proprietorship",
-                "b": "partnership",
-                "c": "public corporation",
-                "d": "co-operative",
-                "correct": "a"
+                "a": "partnership",
+                "b": "public corporation",
+                "c": "co-operative",
+                "d": "sole proprietorship",
+                "correct": "d"
             },
             {
                 "question": "The person who owns a sole proprietorship is called the ______.",
-                "a": "proprietor",
-                "b": "shareholder",
-                "c": "debenture holder",
-                "d": "trustee",
-                "correct": "a"
+                "a": "debenture holder",
+                "b": "trustee",
+                "c": "proprietor",
+                "d": "shareholder",
+                "correct": "c"
             },
             {
                 "question": "The owner of a sole proprietorship receives the business ______.",
-                "a": "profits and losses",
-                "b": "dividends only",
-                "c": "government grants only",
-                "d": "wages from partners",
-                "correct": "a"
+                "a": "wages from partners",
+                "b": "profits and losses",
+                "c": "dividends only",
+                "d": "government grants only",
+                "correct": "b"
             },
             {
                 "question": "A major source of capital for a sole trader is ______.",
@@ -11004,27 +11004,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "One advantage of a sole trader is that business information can be kept ______.",
-                "a": "private",
-                "b": "published to all competitors",
-                "c": "controlled by shareholders",
-                "d": "submitted to foreign banks",
-                "correct": "a"
+                "a": "published to all competitors",
+                "b": "controlled by shareholders",
+                "c": "submitted to foreign banks",
+                "d": "private",
+                "correct": "d"
             },
             {
                 "question": "A partnership agreement is also known as a partnership ______.",
-                "a": "deed",
-                "b": "share certificate",
-                "c": "bill of exchange",
-                "d": "policy",
-                "correct": "a"
+                "a": "bill of exchange",
+                "b": "policy",
+                "c": "deed",
+                "d": "share certificate",
+                "correct": "c"
             },
             {
                 "question": "A partner who takes part in daily management is an ______ partner.",
-                "a": "active",
-                "b": "sleeping",
-                "c": "nominal",
-                "d": "limited",
-                "correct": "a"
+                "a": "limited",
+                "b": "active",
+                "c": "sleeping",
+                "d": "nominal",
+                "correct": "b"
             },
             {
                 "question": "A partner whose name is lent to a firm but who takes no active role is a ______ partner.",
@@ -11036,27 +11036,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A limited partner's liability is restricted to the amount of ______.",
-                "a": "capital contributed",
-                "b": "all personal property",
-                "c": "the firm's annual sales",
-                "d": "the partners' salaries",
-                "correct": "a"
+                "a": "all personal property",
+                "b": "the firm's annual sales",
+                "c": "the partners' salaries",
+                "d": "capital contributed",
+                "correct": "d"
             },
             {
                 "question": "The owners of a joint-stock company are called ______.",
-                "a": "shareholders",
-                "b": "debtors",
-                "c": "customers",
-                "d": "creditors",
-                "correct": "a"
+                "a": "customers",
+                "b": "creditors",
+                "c": "shareholders",
+                "d": "debtors",
+                "correct": "c"
             },
             {
                 "question": "A certificate showing ownership of shares is called a share ______.",
-                "a": "certificate",
-                "b": "invoice",
-                "c": "receipt",
-                "d": "voucher",
-                "correct": "a"
+                "a": "voucher",
+                "b": "certificate",
+                "c": "invoice",
+                "d": "receipt",
+                "correct": "b"
             },
             {
                 "question": "A company that can invite the public to buy its shares is a ______ company.",
@@ -11068,27 +11068,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A company whose shares are not offered to the general public is usually ______.",
-                "a": "private limited",
-                "b": "public corporation",
-                "c": "co-operative society",
-                "d": "government ministry",
-                "correct": "a"
+                "a": "public corporation",
+                "b": "co-operative society",
+                "c": "government ministry",
+                "d": "private limited",
+                "correct": "d"
             },
             {
                 "question": "A public enterprise is owned or controlled by the ______.",
-                "a": "government",
-                "b": "one private trader",
-                "c": "foreign customers",
-                "d": "trade union alone",
-                "correct": "a"
+                "a": "foreign customers",
+                "b": "trade union alone",
+                "c": "government",
+                "d": "one private trader",
+                "correct": "c"
             },
             {
                 "question": "A public enterprise may be established to provide essential ______.",
-                "a": "services",
-                "b": "private inheritance",
-                "c": "personal gifts",
-                "d": "luxury imports only",
-                "correct": "a"
+                "a": "luxury imports only",
+                "b": "services",
+                "c": "private inheritance",
+                "d": "personal gifts",
+                "correct": "b"
             },
             {
                 "question": "A common problem of public enterprises is political ______.",
@@ -11100,27 +11100,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Working capital is the money used for the day-to-day running of a ______.",
-                "a": "business",
-                "b": "country's constitution",
-                "c": "family ceremony",
-                "d": "court case",
-                "correct": "a"
+                "a": "country's constitution",
+                "b": "family ceremony",
+                "c": "court case",
+                "d": "business",
+                "correct": "d"
             },
             {
                 "question": "A bank loan is an example of ______ finance.",
-                "a": "external",
-                "b": "internal",
-                "c": "personal savings only",
-                "d": "retained profit",
-                "correct": "a"
+                "a": "personal savings only",
+                "b": "retained profit",
+                "c": "external",
+                "d": "internal",
+                "correct": "c"
             },
             {
                 "question": "Retained earnings are profits kept in the business for ______.",
-                "a": "reinvestment",
-                "b": "payment to competitors",
-                "c": "personal gifts",
-                "d": "import duties only",
-                "correct": "a"
+                "a": "import duties only",
+                "b": "reinvestment",
+                "c": "payment to competitors",
+                "d": "personal gifts",
+                "correct": "b"
             },
             {
                 "question": "A hire-purchase agreement allows a buyer to pay for goods by ______.",
@@ -11132,27 +11132,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Trade credit is commonly granted by a supplier to a ______.",
-                "a": "buyer",
-                "b": "competitor",
-                "c": "tax authority",
-                "d": "share registrar",
-                "correct": "a"
+                "a": "competitor",
+                "b": "tax authority",
+                "c": "share registrar",
+                "d": "buyer",
+                "correct": "d"
             },
             {
                 "question": "The insurance principle requiring honesty from both parties is ______.",
-                "a": "utmost good faith",
-                "b": "contribution",
-                "c": "subrogation",
-                "d": "proximate cause",
-                "correct": "a"
+                "a": "subrogation",
+                "b": "proximate cause",
+                "c": "utmost good faith",
+                "d": "contribution",
+                "correct": "c"
             },
             {
                 "question": "The principle of insurable interest requires the insured to face a possible ______.",
-                "a": "financial loss",
-                "b": "guaranteed profit",
-                "c": "salary increase",
-                "d": "tax refund",
-                "correct": "a"
+                "a": "tax refund",
+                "b": "financial loss",
+                "c": "guaranteed profit",
+                "d": "salary increase",
+                "correct": "b"
             },
             {
                 "question": "The principle of indemnity prevents an insured person from making a ______.",
@@ -11164,27 +11164,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The principle of subrogation gives the insurer the right to recover from a responsible ______.",
-                "a": "third party",
-                "b": "policyholder's neighbour automatically",
-                "c": "tax office",
-                "d": "shareholder",
-                "correct": "a"
+                "a": "policyholder's neighbour automatically",
+                "b": "tax office",
+                "c": "shareholder",
+                "d": "third party",
+                "correct": "d"
             },
             {
                 "question": "A treasury bill is normally a short-term instrument of the ______.",
-                "a": "money market",
-                "b": "capital market",
-                "c": "commodity market",
-                "d": "labour market",
-                "correct": "a"
+                "a": "commodity market",
+                "b": "labour market",
+                "c": "money market",
+                "d": "capital market",
+                "correct": "c"
             },
             {
                 "question": "Commercial paper is used by companies to raise ______ funds.",
-                "a": "short-term",
-                "b": "permanent equity",
-                "c": "foreign aid",
-                "d": "insurance compensation",
-                "correct": "a"
+                "a": "insurance compensation",
+                "b": "short-term",
+                "c": "permanent equity",
+                "d": "foreign aid",
+                "correct": "b"
             },
             {
                 "question": "Shares and long-term bonds are traded mainly in the ______.",
@@ -11196,27 +11196,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The first sale of newly issued shares takes place in the ______ market.",
-                "a": "primary",
-                "b": "secondary",
-                "c": "black",
-                "d": "commodity",
-                "correct": "a"
+                "a": "secondary",
+                "b": "black",
+                "c": "commodity",
+                "d": "primary",
+                "correct": "d"
             },
             {
                 "question": "Investors trade previously issued securities in the ______ market.",
-                "a": "secondary",
-                "b": "primary",
-                "c": "labour",
-                "d": "consumer",
-                "correct": "a"
+                "a": "labour",
+                "b": "consumer",
+                "c": "secondary",
+                "d": "primary",
+                "correct": "c"
             },
             {
                 "question": "Globalization has made it easier for businesses to reach ______ markets.",
-                "a": "international",
-                "b": "household only",
-                "c": "local street only",
-                "d": "closed village",
-                "correct": "a"
+                "a": "closed village",
+                "b": "international",
+                "c": "household only",
+                "d": "local street only",
+                "correct": "b"
             }
         ],
         "Marketing": [
@@ -11338,27 +11338,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The marketing concept begins with identifying customer ______.",
-                "a": "needs and wants",
-                "b": "tax liabilities",
-                "c": "political opinions",
-                "d": "family names",
-                "correct": "a"
+                "a": "tax liabilities",
+                "b": "political opinions",
+                "c": "family names",
+                "d": "needs and wants",
+                "correct": "d"
             },
             {
                 "question": "Marketing is broader than selling because it includes research, pricing and ______.",
-                "a": "promotion",
-                "b": "punishment",
-                "c": "auditing only",
-                "d": "manufacturing only",
-                "correct": "a"
+                "a": "auditing only",
+                "b": "manufacturing only",
+                "c": "promotion",
+                "d": "punishment",
+                "correct": "c"
             },
             {
                 "question": "A market consists of actual and potential ______.",
-                "a": "buyers",
-                "b": "factories only",
-                "c": "government workers",
-                "d": "transport vehicles",
-                "correct": "a"
+                "a": "transport vehicles",
+                "b": "buyers",
+                "c": "factories only",
+                "d": "government workers",
+                "correct": "b"
             },
             {
                 "question": "A product can be tangible or ______.",
@@ -11370,27 +11370,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The stage of a product life cycle with rapidly rising sales is the ______ stage.",
-                "a": "growth",
-                "b": "decline",
-                "c": "withdrawal",
-                "d": "saturation only",
-                "correct": "a"
+                "a": "decline",
+                "b": "withdrawal",
+                "c": "saturation only",
+                "d": "growth",
+                "correct": "d"
             },
             {
                 "question": "At the maturity stage of a product life cycle, sales growth usually ______.",
-                "a": "slows down",
-                "b": "becomes impossible",
-                "c": "starts at zero",
-                "d": "doubles every day",
-                "correct": "a"
+                "a": "starts at zero",
+                "b": "doubles every day",
+                "c": "slows down",
+                "d": "becomes impossible",
+                "correct": "c"
             },
             {
                 "question": "A business may use penetration pricing to attract customers quickly with a ______ initial price.",
-                "a": "low",
-                "b": "very high",
-                "c": "random",
-                "d": "hidden",
-                "correct": "a"
+                "a": "hidden",
+                "b": "low",
+                "c": "very high",
+                "d": "random",
+                "correct": "b"
             },
             {
                 "question": "Price skimming is most suitable when a new product has strong demand and ______.",
@@ -11402,27 +11402,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Place in the marketing mix concerns product ______.",
-                "a": "distribution",
-                "b": "manufacturing cost only",
-                "c": "brand colour only",
-                "d": "staff salaries",
-                "correct": "a"
+                "a": "manufacturing cost only",
+                "b": "brand colour only",
+                "c": "staff salaries",
+                "d": "distribution",
+                "correct": "d"
             },
             {
                 "question": "A direct channel of distribution has no ______.",
-                "a": "intermediary",
-                "b": "producer",
-                "c": "consumer",
-                "d": "product",
-                "correct": "a"
+                "a": "consumer",
+                "b": "product",
+                "c": "intermediary",
+                "d": "producer",
+                "correct": "c"
             },
             {
                 "question": "A wholesaler usually sells goods in large quantities to ______.",
-                "a": "retailers",
-                "b": "final users only",
-                "c": "advertising agencies",
-                "d": "banks",
-                "correct": "a"
+                "a": "banks",
+                "b": "retailers",
+                "c": "final users only",
+                "d": "advertising agencies",
+                "correct": "b"
             },
             {
                 "question": "A retailer provides convenience by selling goods in ______ quantities.",
@@ -11434,27 +11434,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Advertising differs from personal selling because it is generally ______.",
-                "a": "non-personal",
-                "b": "always face-to-face",
-                "c": "never paid for",
-                "d": "only done by retailers",
-                "correct": "a"
+                "a": "always face-to-face",
+                "b": "never paid for",
+                "c": "only done by retailers",
+                "d": "non-personal",
+                "correct": "d"
             },
             {
                 "question": "A sales promotion technique that offers a temporary price reduction is a ______.",
-                "a": "discount",
-                "b": "trademark",
-                "c": "market survey",
-                "d": "brand audit",
-                "correct": "a"
+                "a": "market survey",
+                "b": "brand audit",
+                "c": "discount",
+                "d": "trademark",
+                "correct": "c"
             },
             {
                 "question": "A free sample is used to encourage consumers to ______ a product.",
-                "a": "try",
-                "b": "manufacture",
-                "c": "export",
-                "d": " insure",
-                "correct": "a"
+                "a": " insure",
+                "b": "try",
+                "c": "manufacture",
+                "d": "export",
+                "correct": "b"
             },
             {
                 "question": "Public relations seeks to maintain good relationships with an organisation's ______.",
@@ -11466,27 +11466,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Market segmentation helps a firm design offers for specific customer ______.",
-                "a": "groups",
-                "b": "machines",
-                "c": "governments only",
-                "d": "warehouses",
-                "correct": "a"
+                "a": "machines",
+                "b": "governments only",
+                "c": "warehouses",
+                "d": "groups",
+                "correct": "d"
             },
             {
                 "question": "Geographic segmentation divides consumers according to their ______.",
-                "a": "location",
-                "b": "personality",
-                "c": "brand loyalty",
-                "d": "education only",
-                "correct": "a"
+                "a": "brand loyalty",
+                "b": "education only",
+                "c": "location",
+                "d": "personality",
+                "correct": "c"
             },
             {
                 "question": "Behavioural segmentation may consider usage rate and brand ______.",
-                "a": "loyalty",
-                "b": "latitude",
-                "c": "rainfall",
-                "d": "population density",
-                "correct": "a"
+                "a": "population density",
+                "b": "loyalty",
+                "c": "latitude",
+                "d": "rainfall",
+                "correct": "b"
             },
             {
                 "question": "A target market is selected after evaluating market ______.",
@@ -11498,27 +11498,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "A brand symbol or design that identifies a product is part of its ______.",
-                "a": "brand identity",
-                "b": "price ceiling",
-                "c": "distribution cost",
-                "d": "sales tax",
-                "correct": "a"
+                "a": "price ceiling",
+                "b": "distribution cost",
+                "c": "sales tax",
+                "d": "brand identity",
+                "correct": "d"
             },
             {
                 "question": "A trademark helps prevent unauthorised use of a brand's ______.",
-                "a": "identity",
-                "b": "warehouse",
-                "c": "delivery van",
-                "d": "employee timetable",
-                "correct": "a"
+                "a": "delivery van",
+                "b": "employee timetable",
+                "c": "identity",
+                "d": "warehouse",
+                "correct": "c"
             },
             {
                 "question": "Protective packaging helps prevent damage during handling and ______.",
-                "a": "transportation",
-                "b": "advertising",
-                "c": "market research",
-                "d": "pricing",
-                "correct": "a"
+                "a": "pricing",
+                "b": "transportation",
+                "c": "advertising",
+                "d": "market research",
+                "correct": "b"
             },
             {
                 "question": "A label that lists ingredients helps consumers make informed ______.",
@@ -11530,27 +11530,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Digital marketing uses digital channels to reach and engage ______.",
-                "a": "customers",
-                "b": "only factory owners",
-                "c": "weather stations",
-                "d": "court officials",
-                "correct": "a"
+                "a": "only factory owners",
+                "b": "weather stations",
+                "c": "court officials",
+                "d": "customers",
+                "correct": "d"
             },
             {
                 "question": "Search engine optimisation improves a website's visibility in ______ results.",
-                "a": "organic search",
-                "b": "printed newspapers",
-                "c": "radio frequencies",
-                "d": "postal deliveries",
-                "correct": "a"
+                "a": "radio frequencies",
+                "b": "postal deliveries",
+                "c": "organic search",
+                "d": "printed newspapers",
+                "correct": "c"
             },
             {
                 "question": "Pay-per-click advertising charges the advertiser when a user ______.",
-                "a": "clicks the advert",
-                "b": "opens a textbook",
-                "c": "walks into a shop",
-                "d": "receives a salary",
-                "correct": "a"
+                "a": "receives a salary",
+                "b": "clicks the advert",
+                "c": "opens a textbook",
+                "d": "walks into a shop",
+                "correct": "b"
             },
             {
                 "question": "An influencer promotes a product to followers through online ______.",
@@ -11562,27 +11562,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Email marketing is effective when messages are sent to a relevant ______.",
-                "a": "mailing list",
-                "b": "random telephone directory",
-                "c": "competitors' accounts",
-                "d": "government register",
-                "correct": "a"
+                "a": "random telephone directory",
+                "b": "competitors' accounts",
+                "c": "government register",
+                "d": "mailing list",
+                "correct": "d"
             },
             {
                 "question": "Social media engagement may include likes, comments and ______.",
-                "a": "shares",
-                "b": "invoices",
-                "c": "customs duties",
-                "d": "receipts",
-                "correct": "a"
+                "a": "customs duties",
+                "b": "receipts",
+                "c": "shares",
+                "d": "invoices",
+                "correct": "c"
             },
             {
                 "question": "Content marketing aims to attract an audience by providing useful ______.",
-                "a": "information",
-                "b": "false claims",
-                "c": "passwords",
-                "d": "spam",
-                "correct": "a"
+                "a": "spam",
+                "b": "information",
+                "c": "false claims",
+                "d": "passwords",
+                "correct": "b"
             },
             {
                 "question": "Green marketing highlights the environmental benefits of a product or ______.",
@@ -11594,19 +11594,19 @@ const sssQuestionBank = {
             },
             {
                 "question": "Customer relationship management uses information to improve customer ______.",
-                "a": "relationships",
-                "b": "tax rates",
-                "c": "weather forecasts",
-                "d": "factory noise",
-                "correct": "a"
+                "a": "tax rates",
+                "b": "weather forecasts",
+                "c": "factory noise",
+                "d": "relationships",
+                "correct": "d"
             },
             {
                 "question": "Marketing research helps a business understand customer preferences and market ______.",
-                "a": "conditions",
-                "b": "court procedures",
-                "c": "family trees",
-                "d": "soil types",
-                "correct": "a"
+                "a": "family trees",
+                "b": "soil types",
+                "c": "conditions",
+                "d": "court procedures",
+                "correct": "c"
             }
         ],
         "Geography": [
@@ -11784,27 +11784,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Population density is the number of people per unit of ______.",
-                "a": "area",
-                "b": "rainfall",
-                "c": "birth",
-                "d": "time",
-                "correct": "a"
+                "a": "rainfall",
+                "b": "birth",
+                "c": "time",
+                "d": "area",
+                "correct": "d"
             },
             {
                 "question": "A sparsely populated region has relatively ______ people per unit area.",
-                "a": "few",
-                "b": "many",
-                "c": "equal",
-                "d": "no",
-                "correct": "a"
+                "a": "equal",
+                "b": "no",
+                "c": "few",
+                "d": "many",
+                "correct": "c"
             },
             {
                 "question": "Malthus argued that population grows geometrically while food supply grows ______.",
-                "a": "arithmetically",
-                "b": "geometrically",
-                "c": "randomly",
-                "d": "not at all",
-                "correct": "a"
+                "a": "not at all",
+                "b": "arithmetically",
+                "c": "geometrically",
+                "d": "randomly",
+                "correct": "b"
             },
             {
                 "question": "A preventive check in Malthusian theory is intended to reduce the ______ rate.",
@@ -11816,27 +11816,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Late marriage is an example of a ______ check in Malthusian theory.",
-                "a": "preventive",
-                "b": "positive",
-                "c": "natural disaster",
-                "d": "medical",
-                "correct": "a"
+                "a": "positive",
+                "b": "natural disaster",
+                "c": "medical",
+                "d": "preventive",
+                "correct": "d"
             },
             {
                 "question": "Famine is an example of a ______ check in Malthusian theory.",
-                "a": "positive",
-                "b": "preventive",
-                "c": "voluntary",
-                "d": "economic incentive",
-                "correct": "a"
+                "a": "voluntary",
+                "b": "economic incentive",
+                "c": "positive",
+                "d": "preventive",
+                "correct": "c"
             },
             {
                 "question": "Modern agricultural technology challenges Malthus' prediction by increasing food ______.",
-                "a": "production",
-                "b": "scarcity",
-                "c": "imports only",
-                "d": "waste",
-                "correct": "a"
+                "a": "waste",
+                "b": "production",
+                "c": "scarcity",
+                "d": "imports only",
+                "correct": "b"
             },
             {
                 "question": "A high birth rate can contribute to rapid population ______.",
@@ -11848,27 +11848,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "People may move from rural to urban areas in search of better ______.",
-                "a": "employment",
-                "b": "isolation",
-                "c": "farm land",
-                "d": "fewer services",
-                "correct": "a"
+                "a": "isolation",
+                "b": "farm land",
+                "c": "fewer services",
+                "d": "employment",
+                "correct": "d"
             },
             {
                 "question": "The movement of people into a city is called urban ______.",
-                "a": "migration",
-                "b": "erosion",
-                "c": "weathering",
-                "d": "irrigation",
-                "correct": "a"
+                "a": "weathering",
+                "b": "irrigation",
+                "c": "migration",
+                "d": "erosion",
+                "correct": "c"
             },
             {
                 "question": "Unplanned urban growth can lead to overcrowded ______.",
-                "a": "housing",
-                "b": "farms",
-                "c": "forests",
-                "d": "mountains",
-                "correct": "a"
+                "a": "mountains",
+                "b": "housing",
+                "c": "farms",
+                "d": "forests",
+                "correct": "b"
             },
             {
                 "question": "A major environmental problem associated with rapid urbanization is poor waste ______.",
@@ -11880,27 +11880,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Urban planning helps provide roads, drainage and other ______.",
-                "a": "infrastructure",
-                "b": "minerals",
-                "c": "rainfall",
-                "d": "natural vegetation",
-                "correct": "a"
+                "a": "minerals",
+                "b": "rainfall",
+                "c": "natural vegetation",
+                "d": "infrastructure",
+                "correct": "d"
             },
             {
                 "question": "A settlement that develops along a road or river is often ______.",
-                "a": "linear",
-                "b": "nucleated",
-                "c": "circular",
-                "d": "dispersed only",
-                "correct": "a"
+                "a": "circular",
+                "b": "dispersed only",
+                "c": "linear",
+                "d": "nucleated",
+                "correct": "c"
             },
             {
                 "question": "A nucleated settlement has buildings grouped ______.",
-                "a": "closely together",
-                "b": "in a straight line only",
-                "c": "far apart",
-                "d": "along a coastline only",
-                "correct": "a"
+                "a": "along a coastline only",
+                "b": "closely together",
+                "c": "in a straight line only",
+                "d": "far apart",
+                "correct": "b"
             },
             {
                 "question": "A dispersed settlement consists of houses that are ______.",
@@ -11912,27 +11912,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "The merging of expanding towns to form one continuous built-up area is called ______.",
-                "a": "conurbation",
-                "b": "deforestation",
-                "c": "desertification",
-                "d": "ruralisation",
-                "correct": "a"
+                "a": "deforestation",
+                "b": "desertification",
+                "c": "ruralisation",
+                "d": "conurbation",
+                "correct": "d"
             },
             {
                 "question": "Transport enables the movement of people and ______.",
-                "a": "goods",
-                "b": "clouds",
-                "c": "seasons",
-                "d": "soil horizons",
-                "correct": "a"
+                "a": "seasons",
+                "b": "soil horizons",
+                "c": "goods",
+                "d": "clouds",
+                "correct": "c"
             },
             {
                 "question": "Water transport is particularly useful for carrying bulky goods over ______ distances.",
-                "a": "long",
-                "b": "very short",
-                "c": "indoor",
-                "d": "vertical",
-                "correct": "a"
+                "a": "vertical",
+                "b": "long",
+                "c": "very short",
+                "d": "indoor",
+                "correct": "b"
             },
             {
                 "question": "Air transport is usually the fastest mode for long-distance ______.",
@@ -11944,27 +11944,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Rail transport is efficient for carrying heavy goods in large ______.",
-                "a": "quantities",
-                "b": "containers only by air",
-                "c": "single packages",
-                "d": "private cars",
-                "correct": "a"
+                "a": "containers only by air",
+                "b": "single packages",
+                "c": "private cars",
+                "d": "quantities",
+                "correct": "d"
             },
             {
                 "question": "Communication involves the exchange of ______.",
-                "a": "information",
-                "b": "minerals",
-                "c": "rainwater",
-                "d": "crops",
-                "correct": "a"
+                "a": "rainwater",
+                "b": "crops",
+                "c": "information",
+                "d": "minerals",
+                "correct": "c"
             },
             {
                 "question": "A mobile telephone is an example of a ______ communication device.",
-                "a": "wireless",
-                "b": "mechanical",
-                "c": "printed",
-                "d": "non-electronic",
-                "correct": "a"
+                "a": "non-electronic",
+                "b": "wireless",
+                "c": "mechanical",
+                "d": "printed",
+                "correct": "b"
             },
             {
                 "question": "Radio and television are forms of ______ communication.",
@@ -11976,27 +11976,27 @@ const sssQuestionBank = {
             },
             {
                 "question": "Manufacturing industries change raw materials into ______ goods.",
-                "a": "finished",
-                "b": "unprocessed",
-                "c": "natural",
-                "d": "waste",
-                "correct": "a"
+                "a": "unprocessed",
+                "b": "natural",
+                "c": "waste",
+                "d": "finished",
+                "correct": "d"
             },
             {
                 "question": "An industry that processes cocoa into chocolate is an example of ______.",
-                "a": "manufacturing",
-                "b": "extractive",
-                "c": "quarrying",
-                "d": "fishing",
-                "correct": "a"
+                "a": "quarrying",
+                "b": "fishing",
+                "c": "manufacturing",
+                "d": "extractive",
+                "correct": "c"
             },
             {
                 "question": "Industries often locate near raw materials to reduce ______ costs.",
-                "a": "transport",
-                "b": "advertising",
-                "c": "school",
-                "d": "medical",
-                "correct": "a"
+                "a": "medical",
+                "b": "transport",
+                "c": "advertising",
+                "d": "school",
+                "correct": "b"
             }
         ],
         "Biology": [
@@ -13549,11 +13549,11 @@ const sssQuestionBank = {
             },
             {
                 "question": "A personal area network (PAN) connects devices within ______.",
-                "a": "a short range around one person",
-                "b": "a whole continent",
-                "c": "a global satellite system",
-                "d": "an entire country",
-                "correct": "a"
+                "a": "a whole continent",
+                "b": "a global satellite system",
+                "c": "an entire country",
+                "d": "a short range around one person",
+                "correct": "d"
             }
         ]
     }
@@ -13939,11 +13939,11 @@ sssQuestionBank["SS 3"]["CHS"] = [
   },
   {
     "question": "The right to a fair hearing means that a person must be allowed to ______.",
-    "a": "present their case before an impartial court",
-    "b": "be punished without a trial",
-    "c": "ignore a court summons",
-    "d": "choose the judge in every case",
-    "correct": "a"
+    "a": "be punished without a trial",
+    "b": "ignore a court summons",
+    "c": "choose the judge in every case",
+    "d": "present their case before an impartial court",
+    "correct": "d"
   }
 ];
 
