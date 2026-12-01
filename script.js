@@ -812,33 +812,46 @@ function continueToTheory() {
 
 function cleanTheoryText(value) {
     return String(value || "")
-        .replace(/<\\s*PAGE[^>]*>/gi, "")
-        .replace(/^\\s*\\d+\\.\\s*/, "")
-        .replace(/^\\s*Case Study:\\s*/i, "")
-        .replace(/\\s*Marking guide:[\\s\\S]*$/i, "")
-        .replace(/\\(\\s*[\\d½¼⅓⅕]+\\s*marks?\\s*\\)/gi, "")
+        .replace(/<\s*PAGE[^>]*>/gi, " ")
+        .replace(/<[^>]+>/g, " ")
+        .replace(/^\s*\d+\.\s*/, "")
+        .replace(/^\s*Case Study:\s*/i, "")
+        .replace(/\s*Marking guide\s*:[\s\S]*$/i, "")
+        .replace(/\(\s*[\d½¼⅓⅕¾]+\s*marks?\s*\)/gi, "")
+        .replace(/\s+/g, " ")
         .trim();
 }
 
+// Case-study prompts are stored before "— Answer:" in the answer field.
+// Extract only the prompts; never expose the answer key or marking notes.
 function extractCaseStudyQuestions(answerText) {
-    const source = String(answerText || "").replace(/<\\s*PAGE[^>]*>/gi, " ");
+    const source = String(answerText || "")
+        .replace(/<\s*PAGE[^>]*>/gi, " ")
+        .replace(/\s+/g, " ");
     const parts = [];
-    const pattern = /(?:·\\s*)?\\(([a-z])\\)\\s*([\\s\\S]*?)\\s*—\\s*Answer:/gi;
+    const pattern = /(?:[·•]\s*)?\(([a-z])\)\s*([\s\S]*?)(?=(?:[·•]\s*)?\([a-z]\)\s*|$)/gi;
     let match;
+
     while ((match = pattern.exec(source)) !== null) {
-        const prompt = match[2]
-            .replace(/\\(\\s*[\\d½¼⅓⅕]+\\s*marks?\\s*\\)/gi, "")
-            .replace(/\\s+/g, " ")
+        let prompt = match[2]
+            .split(/\s*[—–-]\s*Answer\s*:/i)[0]
+            .replace(/\(\s*[\d½¼⅓⅕¾]+\s*marks?\s*\)/gi, "")
+            .replace(/\s*Marking guide\s*:[\s\S]*$/i, "")
             .trim();
-        if (prompt) parts.push({ label: match[1].toUpperCase(), text: prompt });
+
+        if (prompt) {
+            parts.push({ label: match[1].toUpperCase(), text: prompt });
+        }
     }
     return parts;
 }
 
 function loadTheory() {
+    const studentClass = localStorage.getItem("class");
+    const subject = localStorage.getItem("subject");
     const bank = (typeof questionBank !== "undefined" &&
-        questionBank[localStorage.getItem("class")] &&
-        questionBank[localStorage.getItem("class")][localStorage.getItem("subject")]) || [];
+        questionBank[studentClass] &&
+        questionBank[studentClass][subject]) || [];
 
     const theoryQuestions = bank.filter(function (q) {
         return q && (q.type === "theory" || q.type === "caseStudy");
@@ -853,6 +866,7 @@ function loadTheory() {
     } else {
         let theoryNumber = 0;
         let caseNumber = 0;
+
         list.innerHTML = theoryQuestions.map(function (q) {
             const isCase = q.type === "caseStudy";
             const heading = isCase
@@ -869,10 +883,13 @@ function loadTheory() {
                         return '<li><strong>(' + part.label.toLowerCase() + ')</strong> ' +
                             escapeHTML(part.text) + '</li>';
                     }).join("") + '</ol>';
+                } else {
+                    body += '<p class="case-study-missing">The case-study questions for this item have not yet been added. Please inform your teacher.</p>';
                 }
             }
 
-            return '<article class="theory-question ' + (isCase ? 'case-study-question' : 'written-theory-question') + '">' +
+            return '<article class="theory-question ' +
+                (isCase ? 'case-study-question' : 'written-theory-question') + '">' +
                 '<div class="theory-question-heading"><h3>' + heading + '</h3>' +
                 '<span class="theory-marks">' + marks + ' Marks</span></div>' +
                 body + '</article>';
@@ -881,10 +898,10 @@ function loadTheory() {
 
     const name = document.getElementById("theoryStudentName");
     const className = document.getElementById("theoryStudentClass");
-    const subject = document.getElementById("theoryStudentSubject");
+    const subjectName = document.getElementById("theoryStudentSubject");
     if (name) name.textContent = localStorage.getItem("name") || "";
-    if (className) className.textContent = localStorage.getItem("class") || "";
-    if (subject) subject.textContent = localStorage.getItem("subject") || "";
+    if (className) className.textContent = studentClass || "";
+    if (subjectName) subjectName.textContent = subject || "";
 
     if (localStorage.getItem("theoryFinished") === "true") {
         showTheoryFinished();
