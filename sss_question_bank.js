@@ -13543,7 +13543,19 @@ const sssQuestionBank = {
             "question": "You were asked to create a detailed proposal or project on education improvement in Nigeria.",
             "answer": "(a) What type of software will you use? — Word processing software (e.g. Microsoft Word). (b) Mention your step-by-step process from starting until saving the document."
         }
-    ]
+    ,
+        {
+            "type": "theory",
+            "question": "Define computer network and explain the following network types with examples: (a) LAN (b) MAN (c) WAN (d) PAN."
+        },
+        {
+            "type": "theory",
+            "question": "What is e-commerce? Explain the following types: (a) B2B (b) B2C (c) C2C."
+        },
+        {
+            "type": "theory",
+            "question": "Mention three emerging technologies you know."
+        }]
 }
 };
 // SSS 3 Citizenship & Heritage Studies (common paper for Art and Science)
