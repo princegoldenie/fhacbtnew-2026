@@ -844,10 +844,16 @@ function finishExam() {
             percentage: percentage,
             status: status
         })
+    }).then(function (response) {
+        if (!response.ok) throw new Error("The result submission endpoint returned an error.");
+        return response.json();
+    }).then(function () {
+        window.location.href = "result.html";
     }).catch(function (error) {
         console.log("Google Sheets submission error:", error);
+        alert("Your result has been calculated, but it could not be confirmed as saved to Google Sheets. Please inform the examination administrator.");
+        window.location.href = "result.html";
     });
-    window.location.href = "result.html";
 }
 
 
