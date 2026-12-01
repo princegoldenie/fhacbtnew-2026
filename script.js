@@ -900,7 +900,7 @@ window.location.href="index.html";
 // =======================================================
 
 let typingText =
-"FIRST HARVARD ACADEMY CBT 2026 • THIRD TERM EXAMINATION";
+"FIRST HARVARD ACADEMY CBT 2026 • FIRST TERM EXAMINATION";
 
 let typingIndex = 0;
 
