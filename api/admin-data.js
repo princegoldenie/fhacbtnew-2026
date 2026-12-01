@@ -9,7 +9,7 @@ function send(res, status, body) {
 function validSession(req) {
   const secret = process.env.ADMIN_SESSION_SECRET;
   const cookie = req.headers.cookie || "";
-  const match = cookie.match(/(?:^|;\\s*)fha_admin=([^;]+)/);
+  const match = cookie.match(/(?:^|;\s*)fha_admin=([^;]+)/);
   if (!secret || !match) return false;
   const parts = match[1].split(".");
   if (parts.length !== 2) return false;
