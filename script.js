@@ -949,7 +949,11 @@ loadExam();
 
 if(window.location.pathname.includes("result.html")){
 loadResult();
-} 
+}
+
+if(window.location.pathname.includes("theory.html")){
+loadTheory();
+}
 });
 
 
