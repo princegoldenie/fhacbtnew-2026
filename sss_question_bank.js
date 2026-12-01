@@ -3,28 +3,19 @@ const sssQuestionBank = {
   "SS 1": {
     "English Language": [
       {
-        "question": "Reading for main ideas means finding the ______ of a passage.",
-        "a": "central message",
-        "b": "last word",
-        "c": "punctuation",
-        "d": "title only",
-        "correct": "a"
+        "type": "theory",
+        "question": "Write a letter to the Principal of First Harvard Academy as the Head Boy/Head Girl, on behalf of the students, requesting stable electricity, preferably solar power. Give reasons why it is important and explain how it can effectively increase students' productivity.",
+        "answer": ""
       },
       {
-        "question": "A synonym is a word that ______.",
-        "a": "means the same as another",
-        "b": "is opposite in meaning",
-        "c": "is misspelt",
-        "d": "is a noun",
-        "correct": "a"
+        "type": "theory",
+        "question": "What are synonyms and antonyms?",
+        "answer": ""
       },
       {
-        "question": "An antonym is a word that ______.",
-        "a": "means the opposite of another",
-        "b": "means the same",
-        "c": "is a verb",
-        "d": "is a pronoun",
-        "correct": "a"
+        "type": "theory",
+        "question": "What is comprehension?",
+        "answer": ""
       },
       {
         "question": "Concord means ______.",
@@ -5442,18 +5433,18 @@ const sssQuestionBank = {
       },
       {
         "type": "theory",
-        "question": "Explain binary, decimal and hexadecimal number systems.",
-        "answer": "Binary — base 2 (0,1) (⅓); decimal — base 10 (0–9) (⅓); hexadecimal — base 16 (0–9, A–F) (⅓)."
+        "question": "Explain the following: (a) Data (b) Information (c) Computer (d) Hardware (e) Software.",
+        "answer": ""
       },
       {
         "type": "theory",
-        "question": "List three logic gates and state their functions.",
-        "answer": "AND (1 when all inputs are 1), OR (1 when any input is 1), NOT (inverts input) — ⅓ each."
+        "question": "Explain and illustrate the data cycle process with a diagram.",
+        "answer": ""
       },
       {
         "type": "theory",
-        "question": "Outline five safe internet practices.",
-        "answer": "Keep passwords secret; don't share personal details; avoid unknown links; don't meet strangers; report cyberbullying (1 mark for any five)."
+        "question": "Differentiate between hardware and software, giving examples of each.",
+        "answer": ""
       },
       {
         "type": "caseStudy",
@@ -5465,28 +5456,19 @@ const sssQuestionBank = {
   "SS 2": {
     "English Language": [
       {
-        "question": "Reading for specific details means finding ______.",
-        "a": "particular information",
-        "b": "general ideas",
-        "c": "the title",
-        "d": "the last word",
-        "correct": "a"
+        "type": "theory",
+        "question": "Mention ten idioms and give their meanings. (b) What does comprehension mean? Differentiate between comprehension for specific details and comprehension for general idea.",
+        "answer": ""
       },
       {
-        "question": "An idiom is an expression whose meaning ______.",
-        "a": "is not literal",
-        "b": "is literal",
-        "c": "is always clear",
-        "d": "is simple",
-        "correct": "a"
+        "type": "theory",
+        "question": "Explain the meaning of the following: argumentative, narrative, expository, descriptive, informal writing and formal writing.",
+        "answer": ""
       },
       {
-        "question": "\"To bury the hatchet\" means ______.",
-        "a": "to make peace",
-        "b": "to dig",
-        "c": "to fight",
-        "d": "to hide",
-        "correct": "a"
+        "type": "theory",
+        "question": "Write a formal letter to your principal requesting permission to organise a debate competition as the Students' Union President.",
+        "answer": ""
       },
       {
         "question": "A figure of speech used for effect is a ______.",
@@ -5855,28 +5837,19 @@ const sssQuestionBank = {
     ],
     "CHS": [
       {
-        "question": "Leadership is the ability to ______.",
-        "a": "guide others",
-        "b": "follow only",
-        "c": "fight",
-        "d": "steal",
-        "correct": "a"
+        "type": "theory",
+        "question": "Explain the term \"Constitution\". (b) Is a Constitution important in a country? Discuss and give your reasons.",
+        "answer": ""
       },
       {
-        "question": "Followership is the ability to ______.",
-        "a": "follow a leader",
-        "b": "lead only",
-        "c": "fight",
-        "d": "steal",
-        "correct": "a"
+        "type": "theory",
+        "question": "Differentiate between a rigid Constitution and a flexible Constitution.",
+        "answer": ""
       },
       {
-        "question": "A good leader should be ______.",
-        "a": "fair and accountable",
-        "b": "selfish",
-        "c": "dishonest",
-        "d": "lazy",
-        "correct": "a"
+        "type": "theory",
+        "question": "Explain the concept of law and order. (b) What are fundamental human rights? List them.",
+        "answer": ""
       },
       {
         "question": "A good follower should be ______.",
@@ -9755,28 +9728,24 @@ const sssQuestionBank = {
     ],
     "Digital Technologies": [
       {
-        "question": "Data representation in computers uses ______.",
-        "a": "binary, decimal and hexadecimal",
-        "b": "only binary",
-        "c": "only decimal",
-        "d": "only hexadecimal",
-        "correct": "a"
+        "type": "theory",
+        "question": "Convert the following decimal numbers to binary and vice versa: (a) 45₁₀ (b) 1101₂ (c) 100₁₀ (d) 10110₂.",
+        "answer": ""
       },
       {
-        "question": "Binary uses ______ digits.",
-        "a": "two",
-        "b": "ten",
-        "c": "sixteen",
-        "d": "eight",
-        "correct": "a"
+        "type": "theory",
+        "question": "What is a spreadsheet? Mention three spreadsheet packages you know.",
+        "answer": ""
       },
       {
-        "question": "Decimal uses ______ digits.",
-        "a": "ten",
-        "b": "two",
-        "c": "sixteen",
-        "d": "eight",
-        "correct": "a"
+        "type": "theory",
+        "question": "Define a computer network. List and explain the types of networks.",
+        "answer": ""
+      },
+      {
+        "type": "theory",
+        "question": "What is the Internet? List and explain five uses of the Internet.",
+        "answer": ""
       },
       {
         "question": "Hexadecimal uses ______ digits.",
@@ -10141,6 +10110,25 @@ const sssQuestionBank = {
         "type": "caseStudy",
         "question": "A student wants to calculate the total and average of his test scores using a spreadsheet.",
         "answer": "· (a) Formula to add scores in cells A1 to A5 (½ mark) — Answer: =SUM(A1:A5) · (b) Formula to find the average (½ mark) — Answer: =AVERAGE(A1:A5)"
+      }
+    ]
+  },
+  "SS 3": {
+    "Digital Technologies": [
+      {
+        "type": "theory",
+        "question": "Define a computer network. (b) Explain the following with examples: LAN, MAN, WAN and PAN.",
+        "answer": ""
+      },
+      {
+        "type": "theory",
+        "question": "What is e-commerce? (b) Explain the following: B2B, B2C and C2C.",
+        "answer": ""
+      },
+      {
+        "type": "theory",
+        "question": "Mention three emerging technologies you know.",
+        "answer": ""
       }
     ]
   }
