@@ -898,22 +898,22 @@ function extractCaseStudyQuestions(answerText) {
     // Supports both bullet-form marking guides ("· (a) ...") and plain
     // labels ("(a) ... (b) ..."). Only the prompt before the answer is shown.
     const source = String(answerText || "")
-        .replace(/<\\s*PAGE[^>]*>/gi, " ")
-        .replace(/\\s+/g, " ")
+        .replace(/<\s*PAGE[^>]*>/gi, " ")
+        .replace(/\s+/g, " ")
         .trim();
 
     const parts = [];
-    const pattern = /(?:^|[·•]\\s*|\\s+)\\(([a-h])\\)\\s*([\\s\\S]*?)(?=(?:\\s*[·•]\\s*|\\s+)\\([a-h]\\)\\s*|$)/gi;
+    const pattern = /(?:^|[·•]\s*|\s+)\(([a-h])\)\s*([\s\S]*?)(?=(?:\s*[·•]\s*|\s+)\([a-h]\)\s*|$)/gi;
     let match;
 
     while ((match = pattern.exec(source)) !== null) {
         let prompt = match[2]
-            .split(/\\s*(?:—|–)\\s*(?:Answer\\s*:\\s*)?/i)[0]
-            .replace(/\\(\\s*[\\d½¼⅓⅕¾]+\\s*marks?\\s*\\)/gi, "")
-            .replace(/\\s+/g, " ")
+            .split(/\s*(?:—|–)\s*(?:Answer\s*:\s*)?/i)[0]
+            .replace(/\(\s*[\d½¼⅓⅕¾]+\s*marks?\s*\)/gi, "")
+            .replace(/\s+/g, " ")
             .trim();
 
-        if (prompt && !/^Answer\\s*:/i.test(prompt)) {
+        if (prompt && !/^Answer\s*:/i.test(prompt)) {
             parts.push({ label: match[1].toUpperCase(), text: prompt });
         }
     }
