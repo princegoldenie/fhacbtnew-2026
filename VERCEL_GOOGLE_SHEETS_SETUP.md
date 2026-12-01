@@ -6,7 +6,7 @@ The repository now contains server-side admin authentication, protected result r
 
 In Vercel, open the FHA CBT project → Settings → Environment Variables. Add these variables for **Production** (and Preview if you test preview deployments):
 
-- `ADMIN_PASSWORD` = the private admin password you choose (you can enter `admin123`, but a stronger password is recommended)
+- `ADMIN_PASSWORD` = a strong private admin password
 - `ADMIN_SESSION_SECRET` = a long random secret (at least 32 random bytes)
 - `GOOGLE_APPS_SCRIPT_URL` = the deployed Google Apps Script Web App URL ending in `/exec`
 - `GOOGLE_SHEETS_API_TOKEN` = a long random token
@@ -49,4 +49,4 @@ Student result submissions now go through `/api/submit-result`. The Google Sheet
 
 ## 5. Important security note
 
-`admin123` is a weak, guessable password. It is not exposed in the website source when configured as a Vercel environment variable, but it should be changed to a stronger password before the system is used for real examinations. Anyone who can access the Vercel project settings can also change the environment variables.
+Use a strong password rather than a short, guessable one. The password is not exposed in website source when configured as a Vercel environment variable. Anyone who can access the Vercel project settings can also change the environment variables.
