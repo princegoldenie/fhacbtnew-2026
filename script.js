@@ -825,37 +825,28 @@ function cleanTheoryText(value) {
 // Case-study prompts are stored before "— Answer:" in the answer field.
 // Extract only the prompts; never expose the answer key or marking notes.
 function extractCaseStudyQuestions(answerText) {
-    // The question bank stores each case-study prompt and its marking answer
-    // in the same string. Split only at the bullet separators that introduce
-    // parts (a), (b), etc. This prevents labels such as (i), (ii) inside an
-    // answer explanation from being mistaken for student questions.
+    // Each case-study part begins with a bullet and a letter label.
+    // The answer key follows "Answer:" and must never be shown to students.
     const source = String(answerText || "")
-        .replace(/<\\s*PAGE[^>]*>/gi, " ")
-        .replace(/\\s+/g, " ")
+        .replace(/<\s*PAGE[^>]*>/gi, " ")
+        .replace(/\s+/g, " ")
         .trim();
 
     const parts = [];
-    const chunks = source.split(/[·•]/);
-
-    chunks.forEach(function (chunk) {
-        const match = chunk.match(/^\\s*\\(([a-h])\\)\\s*([\\s\\S]*?)\\s*$/i);
+    source.split(/[·•]/).forEach(function (chunk) {
+        const match = chunk.match(/^\s*\(([a-h])\)\s*([\s\S]*?)\s*$/i);
         if (!match) return;
 
-        // Everything after the answer marker belongs to the teacher's key.
-        // Accept the common dash variants, and also a plain "Answer:" marker.
-        let prompt = match[2].split(/\\s*(?:(?:—|–|-)\\s*)?Answer\\s*:/i)[0];
-
+        let prompt = match[2].split(/\s*(?:(?:—|–|-)\s*)?Answer\s*:/i)[0];
         prompt = prompt
-            .replace(/\\(\\s*[\\d½¼⅓⅕¾]+\\s*marks?\\s*\\)/gi, "")
-            .replace(/\\s+/g, " ")
+            .replace(/\(\s*[\d½¼⅓⅕¾]+\s*marks?\s*\)/gi, "")
+            .replace(/\s+/g, " ")
             .trim();
 
-        // A final safety check: never render a chunk containing answer-key text.
-        if (prompt && !/\\bAnswer\\s*:/i.test(prompt)) {
+        if (prompt && !/\bAnswer\s*:/i.test(prompt)) {
             parts.push({ label: match[1].toUpperCase(), text: prompt });
         }
     });
-
     return parts;
 }
 
