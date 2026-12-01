@@ -833,6 +833,7 @@ function finishExam() {
     const WEB_APP_URL = "/api/submit-result";
     fetch(WEB_APP_URL, {
         method: "POST",
+        headers: { "Content-Type": "application/json" },
         keepalive: true,
         body: JSON.stringify({
             name: localStorage.getItem("name"),
