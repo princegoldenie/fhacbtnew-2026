@@ -259,6 +259,12 @@ localStorage.setItem("class",studentClass);
 
 localStorage.setItem("subject",subject);
 
+// Start a completely fresh attempt for this student.
+["theoryEndTime", "theoryFinished", "score", "total", "percentage", "correctAnswers", "questionCount", "status"].forEach(function (key) {
+    localStorage.removeItem(key);
+});
+localStorage.setItem("examPhase", "objective");
+
 
 
 // Success Tick
@@ -745,8 +751,8 @@ function finishExam() {
     });
 
     const questionCount = examQuestions.length;
-    const score = questionCount ? Math.round((correctAnswers / questionCount) * 4000) / 100 : 0;
-    const total = 40;
+    const score = questionCount ? Math.round((correctAnswers / questionCount) * 3000) / 100 : 0;
+    const total = 30;
     const percentage = Math.round((score / total) * 100);
     const status = "OBJECTIVE SCORE ONLY";
 
@@ -787,7 +793,7 @@ function loadResult() {
         resultName: localStorage.getItem("name") || "",
         resultClass: localStorage.getItem("class") || "",
         resultSubject: localStorage.getItem("subject") || "",
-        resultScore: (localStorage.getItem("score") || "0") + " / 40",
+        resultScore: (localStorage.getItem("score") || "0") + " / 30",
         resultPercentage: (localStorage.getItem("percentage") || "0") + "%",
         resultStatus: "OBJECTIVE SCORE ONLY"
     };
@@ -802,7 +808,7 @@ function loadResult() {
 
     const message = document.getElementById("resultMessage");
     if (message) {
-        message.textContent = "This is your computer-marked objective score out of 40. The remaining 10 marks for theory and case-study work are marked separately by your teacher on paper.";
+        message.textContent = "This is your computer-marked objective score out of 30. The theory and case-study section carries 20 marks and will be marked by your teacher on paper.";
     }
 
     const correct = document.getElementById("resultCorrect");
@@ -815,6 +821,9 @@ function loadResult() {
 }
 
 function continueToTheory() {
+    // Give every student a fresh 30-minute theory period after the objective section.
+    localStorage.setItem("theoryEndTime", String(Date.now() + 30 * 60 * 1000));
+    localStorage.removeItem("theoryFinished");
     localStorage.setItem("examPhase", "theory");
     window.location.href = "theory.html";
 }
@@ -885,7 +894,7 @@ function loadTheory() {
             const heading = isCase
                 ? "Case Study " + (++caseNumber)
                 : "Theory Question " + (++theoryNumber);
-            const marks = isCase ? 4 : 3;
+            const marks = 5;
             const questionText = cleanTheoryText(q.question);
             let body = '<p class="theory-prompt">' + escapeHTML(formatStudentMath(questionText)) + '</p>';
 
@@ -943,6 +952,12 @@ function startTheoryTimer() {
     timer = setInterval(tick, 1000);
 }
 
+function endTheoryEarly() {
+    if (confirm("Are you sure you want to end the theory section now? You will not be able to return to it.")) {
+        finishTheory();
+    }
+}
+
 function finishTheory() {
     clearInterval(timer);
     localStorage.setItem("theoryFinished", "true");
@@ -962,9 +977,10 @@ function showTheoryFinished() {
 // =======================================================
 
 function newExam(){
-
-window.location.href="index.html";
-
+    ["theoryEndTime", "theoryFinished", "examPhase", "score", "total", "percentage", "correctAnswers", "questionCount", "status"].forEach(function (key) {
+        localStorage.removeItem(key);
+    });
+    window.location.href = "index.html";
 }
 
 
