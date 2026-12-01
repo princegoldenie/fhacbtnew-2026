@@ -373,13 +373,29 @@ function loadExam() {
             q.c !== undefined && q.d !== undefined && q.correct !== undefined;
     });
 
-    for (let i = objectiveQuestions.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [objectiveQuestions[i], objectiveQuestions[j]] = [objectiveQuestions[j], objectiveQuestions[i]];
+    // Remove exact repeated question prompts before shuffling so a student
+    // never receives the same objective question twice in one attempt.
+    const seenPrompts = new Set();
+    const uniqueObjectiveQuestions = objectiveQuestions.filter(function (q) {
+        const prompt = String(q.question || "").replace(/\\s+/g, " ").trim().toLowerCase();
+        if (!prompt || seenPrompts.has(prompt)) return false;
+        seenPrompts.add(prompt);
+        return true;
+    });
+
+    if (uniqueObjectiveQuestions.length < 46) {
+        console.warn("This paper has only " + uniqueObjectiveQuestions.length +
+            " unique objective questions; duplicate prompts were excluded.");
     }
 
-    // Select up to 46 objectives; use all available if the bank has fewer.
-    examQuestions = objectiveQuestions.slice(0, 46);
+    for (let i = uniqueObjectiveQuestions.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [uniqueObjectiveQuestions[i], uniqueObjectiveQuestions[j]] =
+            [uniqueObjectiveQuestions[j], uniqueObjectiveQuestions[i]];
+    }
+
+    // Select up to 46 unique objectives; use all available if the bank has fewer.
+    examQuestions = uniqueObjectiveQuestions.slice(0, 46);
     if (examQuestions.length === 0) {
         alert("No objective questions are available for this subject.");
         window.location.href = "index.html";
