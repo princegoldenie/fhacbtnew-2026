@@ -10951,254 +10951,6 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "question": "A sole proprietorship is owned by ______ person(s).",
-                "a": "one",
-                "b": "two",
-                "c": "three",
-                "d": "four",
-                "correct": "a"
-            },
-            {
-                "question": "A sole proprietorship has ______ liability.",
-                "a": "unlimited",
-                "b": "limited",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "A partnership is owned by ______ persons.",
-                "a": "two or more",
-                "b": "one",
-                "c": "zero",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Types of partnership include ______.",
-                "a": "general and limited",
-                "b": "only general",
-                "c": "only limited",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A joint-stock company is owned by ______.",
-                "a": "shareholders",
-                "b": "one person",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Types of companies include ______.",
-                "a": "private and public",
-                "b": "only private",
-                "c": "only public",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A public enterprise is owned by ______.",
-                "a": "the government",
-                "b": "individuals",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Sources of business finance include ______.",
-                "a": "loans and shares",
-                "b": "only loans",
-                "c": "only shares",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Insurance provides ______.",
-                "a": "protection against risk",
-                "b": "food",
-                "c": "clothes",
-                "d": "cars",
-                "correct": "a"
-            },
-            {
-                "question": "Principles of insurance include ______.",
-                "a": "indemnity and insurable interest",
-                "b": "only indemnity",
-                "c": "only insurable interest",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The money market deals in ______.",
-                "a": "short-term funds",
-                "b": "long-term funds",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "The capital market deals in ______.",
-                "a": "long-term funds",
-                "b": "short-term funds",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "The stock exchange is a market for ______.",
-                "a": "shares and stocks",
-                "b": "food",
-                "c": "clothes",
-                "d": "cars",
-                "correct": "a"
-            },
-            {
-                "question": "Globalization is the ______ of economies.",
-                "a": "integration",
-                "b": "separation",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Globalization affects commerce by ______.",
-                "a": "increasing trade",
-                "b": "reducing trade",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "A sole proprietorship is owned by ______ person(s).",
-                "a": "one",
-                "b": "two",
-                "c": "three",
-                "d": "four",
-                "correct": "a"
-            },
-            {
-                "question": "A sole proprietorship has ______ liability.",
-                "a": "unlimited",
-                "b": "limited",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "A partnership is owned by ______ persons.",
-                "a": "two or more",
-                "b": "one",
-                "c": "zero",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Types of partnership include ______.",
-                "a": "general and limited",
-                "b": "only general",
-                "c": "only limited",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A joint-stock company is owned by ______.",
-                "a": "shareholders",
-                "b": "one person",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Types of companies include ______.",
-                "a": "private and public",
-                "b": "only private",
-                "c": "only public",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A public enterprise is owned by ______.",
-                "a": "the government",
-                "b": "individuals",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Sources of business finance include ______.",
-                "a": "loans and shares",
-                "b": "only loans",
-                "c": "only shares",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Insurance provides ______.",
-                "a": "protection against risk",
-                "b": "food",
-                "c": "clothes",
-                "d": "cars",
-                "correct": "a"
-            },
-            {
-                "question": "Principles of insurance include ______.",
-                "a": "indemnity and insurable interest",
-                "b": "only indemnity",
-                "c": "only insurable interest",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The money market deals in ______.",
-                "a": "short-term funds",
-                "b": "long-term funds",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "The capital market deals in ______.",
-                "a": "long-term funds",
-                "b": "short-term funds",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "The stock exchange is a market for ______.",
-                "a": "shares and stocks",
-                "b": "food",
-                "c": "clothes",
-                "d": "cars",
-                "correct": "a"
-            },
-            {
-                "question": "Globalization is the ______ of economies.",
-                "a": "integration",
-                "b": "separation",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Globalization affects commerce by ______.",
-                "a": "increasing trade",
-                "b": "reducing trade",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "A sole proprietorship is owned by ______ person(s).",
-                "a": "one",
-                "b": "two",
-                "c": "three",
-                "d": "four",
-                "correct": "a"
-            },
-            {
                 "type": "theory",
                 "question": "Differentiate between a sole proprietorship and a partnership.",
                 "answer": ""
@@ -11217,6 +10969,254 @@ const sssQuestionBank = {
                 "type": "caseStudy",
                 "question": "A young entrepreneur wants to start a small business selling snacks.",
                 "answer": "(a) What form of business ownership is best? — Sole proprietorship. (b) State two sources of capital. — Personal savings; loan from family/bank."
+            },
+            {
+                "question": "A business owned and controlled by one individual is a ______.",
+                "a": "sole proprietorship",
+                "b": "partnership",
+                "c": "public corporation",
+                "d": "co-operative",
+                "correct": "a"
+            },
+            {
+                "question": "The person who owns a sole proprietorship is called the ______.",
+                "a": "proprietor",
+                "b": "shareholder",
+                "c": "debenture holder",
+                "d": "trustee",
+                "correct": "a"
+            },
+            {
+                "question": "The owner of a sole proprietorship receives the business ______.",
+                "a": "profits and losses",
+                "b": "dividends only",
+                "c": "government grants only",
+                "d": "wages from partners",
+                "correct": "a"
+            },
+            {
+                "question": "A major source of capital for a sole trader is ______.",
+                "a": "personal savings",
+                "b": "public share issue",
+                "c": "debenture issue",
+                "d": "government treasury bills",
+                "correct": "a"
+            },
+            {
+                "question": "One advantage of a sole trader is that business information can be kept ______.",
+                "a": "private",
+                "b": "published to all competitors",
+                "c": "controlled by shareholders",
+                "d": "submitted to foreign banks",
+                "correct": "a"
+            },
+            {
+                "question": "A partnership agreement is also known as a partnership ______.",
+                "a": "deed",
+                "b": "share certificate",
+                "c": "bill of exchange",
+                "d": "policy",
+                "correct": "a"
+            },
+            {
+                "question": "A partner who takes part in daily management is an ______ partner.",
+                "a": "active",
+                "b": "sleeping",
+                "c": "nominal",
+                "d": "limited",
+                "correct": "a"
+            },
+            {
+                "question": "A partner whose name is lent to a firm but who takes no active role is a ______ partner.",
+                "a": "nominal",
+                "b": "active",
+                "c": "secretary",
+                "d": "auditor",
+                "correct": "a"
+            },
+            {
+                "question": "A limited partner's liability is restricted to the amount of ______.",
+                "a": "capital contributed",
+                "b": "all personal property",
+                "c": "the firm's annual sales",
+                "d": "the partners' salaries",
+                "correct": "a"
+            },
+            {
+                "question": "The owners of a joint-stock company are called ______.",
+                "a": "shareholders",
+                "b": "debtors",
+                "c": "customers",
+                "d": "creditors",
+                "correct": "a"
+            },
+            {
+                "question": "A certificate showing ownership of shares is called a share ______.",
+                "a": "certificate",
+                "b": "invoice",
+                "c": "receipt",
+                "d": "voucher",
+                "correct": "a"
+            },
+            {
+                "question": "A company that can invite the public to buy its shares is a ______ company.",
+                "a": "public limited",
+                "b": "sole trading",
+                "c": "private family",
+                "d": "partnership",
+                "correct": "a"
+            },
+            {
+                "question": "A company whose shares are not offered to the general public is usually ______.",
+                "a": "private limited",
+                "b": "public corporation",
+                "c": "co-operative society",
+                "d": "government ministry",
+                "correct": "a"
+            },
+            {
+                "question": "A public enterprise is owned or controlled by the ______.",
+                "a": "government",
+                "b": "one private trader",
+                "c": "foreign customers",
+                "d": "trade union alone",
+                "correct": "a"
+            },
+            {
+                "question": "A public enterprise may be established to provide essential ______.",
+                "a": "services",
+                "b": "private inheritance",
+                "c": "personal gifts",
+                "d": "luxury imports only",
+                "correct": "a"
+            },
+            {
+                "question": "A common problem of public enterprises is political ______.",
+                "a": "interference",
+                "b": "competition from households",
+                "c": "shareholder voting",
+                "d": "private ownership",
+                "correct": "a"
+            },
+            {
+                "question": "Working capital is the money used for the day-to-day running of a ______.",
+                "a": "business",
+                "b": "country's constitution",
+                "c": "family ceremony",
+                "d": "court case",
+                "correct": "a"
+            },
+            {
+                "question": "A bank loan is an example of ______ finance.",
+                "a": "external",
+                "b": "internal",
+                "c": "personal savings only",
+                "d": "retained profit",
+                "correct": "a"
+            },
+            {
+                "question": "Retained earnings are profits kept in the business for ______.",
+                "a": "reinvestment",
+                "b": "payment to competitors",
+                "c": "personal gifts",
+                "d": "import duties only",
+                "correct": "a"
+            },
+            {
+                "question": "A hire-purchase agreement allows a buyer to pay for goods by ______.",
+                "a": "instalments",
+                "b": "one free transfer",
+                "c": "barter only",
+                "d": "annual dividends",
+                "correct": "a"
+            },
+            {
+                "question": "Trade credit is commonly granted by a supplier to a ______.",
+                "a": "buyer",
+                "b": "competitor",
+                "c": "tax authority",
+                "d": "share registrar",
+                "correct": "a"
+            },
+            {
+                "question": "The insurance principle requiring honesty from both parties is ______.",
+                "a": "utmost good faith",
+                "b": "contribution",
+                "c": "subrogation",
+                "d": "proximate cause",
+                "correct": "a"
+            },
+            {
+                "question": "The principle of insurable interest requires the insured to face a possible ______.",
+                "a": "financial loss",
+                "b": "guaranteed profit",
+                "c": "salary increase",
+                "d": "tax refund",
+                "correct": "a"
+            },
+            {
+                "question": "The principle of indemnity prevents an insured person from making a ______.",
+                "a": "profit from a loss",
+                "b": "valid claim",
+                "c": "premium payment",
+                "d": "written contract",
+                "correct": "a"
+            },
+            {
+                "question": "The principle of subrogation gives the insurer the right to recover from a responsible ______.",
+                "a": "third party",
+                "b": "policyholder's neighbour automatically",
+                "c": "tax office",
+                "d": "shareholder",
+                "correct": "a"
+            },
+            {
+                "question": "A treasury bill is normally a short-term instrument of the ______.",
+                "a": "money market",
+                "b": "capital market",
+                "c": "commodity market",
+                "d": "labour market",
+                "correct": "a"
+            },
+            {
+                "question": "Commercial paper is used by companies to raise ______ funds.",
+                "a": "short-term",
+                "b": "permanent equity",
+                "c": "foreign aid",
+                "d": "insurance compensation",
+                "correct": "a"
+            },
+            {
+                "question": "Shares and long-term bonds are traded mainly in the ______.",
+                "a": "capital market",
+                "b": "money market",
+                "c": "retail market",
+                "d": "foreign exchange bureau",
+                "correct": "a"
+            },
+            {
+                "question": "The first sale of newly issued shares takes place in the ______ market.",
+                "a": "primary",
+                "b": "secondary",
+                "c": "black",
+                "d": "commodity",
+                "correct": "a"
+            },
+            {
+                "question": "Investors trade previously issued securities in the ______ market.",
+                "a": "secondary",
+                "b": "primary",
+                "c": "labour",
+                "d": "consumer",
+                "correct": "a"
+            },
+            {
+                "question": "Globalization has made it easier for businesses to reach ______ markets.",
+                "a": "international",
+                "b": "household only",
+                "c": "local street only",
+                "d": "closed village",
+                "correct": "a"
             }
         ],
         "Marketing": [
@@ -11317,278 +11317,6 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "question": "Marketing is the ______ of goods and services to consumers.",
-                "a": "distribution and promotion",
-                "b": "production only",
-                "c": "consumption only",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The nature of marketing includes ______.",
-                "a": "product, price, place and promotion",
-                "b": "only product",
-                "c": "only price",
-                "d": "only place",
-                "correct": "a"
-            },
-            {
-                "question": "Product refers to ______.",
-                "a": "goods or services offered for sale",
-                "b": "only goods",
-                "c": "only services",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Price is the ______ of a product.",
-                "a": "amount charged",
-                "b": "colour",
-                "c": "size",
-                "d": "shape",
-                "correct": "a"
-            },
-            {
-                "question": "Place refers to ______.",
-                "a": "where the product is sold",
-                "b": "the colour",
-                "c": "the size",
-                "d": "the shape",
-                "correct": "a"
-            },
-            {
-                "question": "Promotion refers to ______.",
-                "a": "activities to increase sales",
-                "b": "reducing price only",
-                "c": "none",
-                "d": "only advertising",
-                "correct": "a"
-            },
-            {
-                "question": "Consumer behaviour is the study of ______.",
-                "a": "how consumers buy",
-                "b": "only what consumers buy",
-                "c": "only when they buy",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Market research helps to ______.",
-                "a": "understand consumers",
-                "b": "fight",
-                "c": "steal",
-                "d": "litter",
-                "correct": "a"
-            },
-            {
-                "question": "Branding is the ______ of a product.",
-                "a": "name or symbol",
-                "b": "colour only",
-                "c": "size only",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Packaging protects ______.",
-                "a": "products",
-                "b": "only consumers",
-                "c": "only sellers",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Digital marketing uses ______.",
-                "a": "the internet",
-                "b": "only TV",
-                "c": "only radio",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Emerging trends in marketing include ______.",
-                "a": "digital marketing",
-                "b": "only traditional marketing",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing is the ______ of goods and services to consumers.",
-                "a": "distribution and promotion",
-                "b": "production only",
-                "c": "consumption only",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The nature of marketing includes ______.",
-                "a": "product, price, place and promotion",
-                "b": "only product",
-                "c": "only price",
-                "d": "only place",
-                "correct": "a"
-            },
-            {
-                "question": "Product refers to ______.",
-                "a": "goods or services offered for sale",
-                "b": "only goods",
-                "c": "only services",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Price is the ______ of a product.",
-                "a": "amount charged",
-                "b": "colour",
-                "c": "size",
-                "d": "shape",
-                "correct": "a"
-            },
-            {
-                "question": "Place refers to ______.",
-                "a": "where the product is sold",
-                "b": "the colour",
-                "c": "the size",
-                "d": "the shape",
-                "correct": "a"
-            },
-            {
-                "question": "Promotion refers to ______.",
-                "a": "activities to increase sales",
-                "b": "reducing price only",
-                "c": "none",
-                "d": "only advertising",
-                "correct": "a"
-            },
-            {
-                "question": "Consumer behaviour is the study of ______.",
-                "a": "how consumers buy",
-                "b": "only what consumers buy",
-                "c": "only when they buy",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Market research helps to ______.",
-                "a": "understand consumers",
-                "b": "fight",
-                "c": "steal",
-                "d": "litter",
-                "correct": "a"
-            },
-            {
-                "question": "Branding is the ______ of a product.",
-                "a": "name or symbol",
-                "b": "colour only",
-                "c": "size only",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Packaging protects ______.",
-                "a": "products",
-                "b": "only consumers",
-                "c": "only sellers",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Digital marketing uses ______.",
-                "a": "the internet",
-                "b": "only TV",
-                "c": "only radio",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Emerging trends in marketing include ______.",
-                "a": "digital marketing",
-                "b": "only traditional marketing",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing is the ______ of goods and services to consumers.",
-                "a": "distribution and promotion",
-                "b": "production only",
-                "c": "consumption only",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The nature of marketing includes ______.",
-                "a": "product, price, place and promotion",
-                "b": "only product",
-                "c": "only price",
-                "d": "only place",
-                "correct": "a"
-            },
-            {
-                "question": "Product refers to ______.",
-                "a": "goods or services offered for sale",
-                "b": "only goods",
-                "c": "only services",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Price is the ______ of a product.",
-                "a": "amount charged",
-                "b": "colour",
-                "c": "size",
-                "d": "shape",
-                "correct": "a"
-            },
-            {
-                "question": "Place refers to ______.",
-                "a": "where the product is sold",
-                "b": "the colour",
-                "c": "the size",
-                "d": "the shape",
-                "correct": "a"
-            },
-            {
-                "question": "Promotion refers to ______.",
-                "a": "activities to increase sales",
-                "b": "reducing price only",
-                "c": "none",
-                "d": "only advertising",
-                "correct": "a"
-            },
-            {
-                "question": "Consumer behaviour is the study of ______.",
-                "a": "how consumers buy",
-                "b": "only what consumers buy",
-                "c": "only when they buy",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Market research helps to ______.",
-                "a": "understand consumers",
-                "b": "fight",
-                "c": "steal",
-                "d": "litter",
-                "correct": "a"
-            },
-            {
-                "question": "Branding is the ______ of a product.",
-                "a": "name or symbol",
-                "b": "colour only",
-                "c": "size only",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Packaging protects ______.",
-                "a": "products",
-                "b": "only consumers",
-                "c": "only sellers",
-                "d": "none",
-                "correct": "a"
-            },
-            {
                 "type": "theory",
                 "question": "Define marketing and state its nature.",
                 "answer": ""
@@ -11607,6 +11335,278 @@ const sssQuestionBank = {
                 "type": "caseStudy",
                 "question": "A company wants to launch a new soft drink in Nigeria.",
                 "answer": "(a) List the four Ps. — Product, price, place, promotion. (b) State two ways to promote the drink. — Radio/TV advertising; sales promotions/discounts."
+            },
+            {
+                "question": "The marketing concept begins with identifying customer ______.",
+                "a": "needs and wants",
+                "b": "tax liabilities",
+                "c": "political opinions",
+                "d": "family names",
+                "correct": "a"
+            },
+            {
+                "question": "Marketing is broader than selling because it includes research, pricing and ______.",
+                "a": "promotion",
+                "b": "punishment",
+                "c": "auditing only",
+                "d": "manufacturing only",
+                "correct": "a"
+            },
+            {
+                "question": "A market consists of actual and potential ______.",
+                "a": "buyers",
+                "b": "factories only",
+                "c": "government workers",
+                "d": "transport vehicles",
+                "correct": "a"
+            },
+            {
+                "question": "A product can be tangible or ______.",
+                "a": "intangible",
+                "b": "invisible only",
+                "c": "illegal",
+                "d": "unusable",
+                "correct": "a"
+            },
+            {
+                "question": "The stage of a product life cycle with rapidly rising sales is the ______ stage.",
+                "a": "growth",
+                "b": "decline",
+                "c": "withdrawal",
+                "d": "saturation only",
+                "correct": "a"
+            },
+            {
+                "question": "At the maturity stage of a product life cycle, sales growth usually ______.",
+                "a": "slows down",
+                "b": "becomes impossible",
+                "c": "starts at zero",
+                "d": "doubles every day",
+                "correct": "a"
+            },
+            {
+                "question": "A business may use penetration pricing to attract customers quickly with a ______ initial price.",
+                "a": "low",
+                "b": "very high",
+                "c": "random",
+                "d": "hidden",
+                "correct": "a"
+            },
+            {
+                "question": "Price skimming is most suitable when a new product has strong demand and ______.",
+                "a": "few direct competitors",
+                "b": "no buyers",
+                "c": "no unique features",
+                "d": "a legal ban",
+                "correct": "a"
+            },
+            {
+                "question": "Place in the marketing mix concerns product ______.",
+                "a": "distribution",
+                "b": "manufacturing cost only",
+                "c": "brand colour only",
+                "d": "staff salaries",
+                "correct": "a"
+            },
+            {
+                "question": "A direct channel of distribution has no ______.",
+                "a": "intermediary",
+                "b": "producer",
+                "c": "consumer",
+                "d": "product",
+                "correct": "a"
+            },
+            {
+                "question": "A wholesaler usually sells goods in large quantities to ______.",
+                "a": "retailers",
+                "b": "final users only",
+                "c": "advertising agencies",
+                "d": "banks",
+                "correct": "a"
+            },
+            {
+                "question": "A retailer provides convenience by selling goods in ______ quantities.",
+                "a": "small",
+                "b": "industrial",
+                "c": "unlimited",
+                "d": "export-only",
+                "correct": "a"
+            },
+            {
+                "question": "Advertising differs from personal selling because it is generally ______.",
+                "a": "non-personal",
+                "b": "always face-to-face",
+                "c": "never paid for",
+                "d": "only done by retailers",
+                "correct": "a"
+            },
+            {
+                "question": "A sales promotion technique that offers a temporary price reduction is a ______.",
+                "a": "discount",
+                "b": "trademark",
+                "c": "market survey",
+                "d": "brand audit",
+                "correct": "a"
+            },
+            {
+                "question": "A free sample is used to encourage consumers to ______ a product.",
+                "a": "try",
+                "b": "manufacture",
+                "c": "export",
+                "d": " insure",
+                "correct": "a"
+            },
+            {
+                "question": "Public relations seeks to maintain good relationships with an organisation's ______.",
+                "a": "publics",
+                "b": "competitors' suppliers only",
+                "c": "machines",
+                "d": "raw materials",
+                "correct": "a"
+            },
+            {
+                "question": "Market segmentation helps a firm design offers for specific customer ______.",
+                "a": "groups",
+                "b": "machines",
+                "c": "governments only",
+                "d": "warehouses",
+                "correct": "a"
+            },
+            {
+                "question": "Geographic segmentation divides consumers according to their ______.",
+                "a": "location",
+                "b": "personality",
+                "c": "brand loyalty",
+                "d": "education only",
+                "correct": "a"
+            },
+            {
+                "question": "Behavioural segmentation may consider usage rate and brand ______.",
+                "a": "loyalty",
+                "b": "latitude",
+                "c": "rainfall",
+                "d": "population density",
+                "correct": "a"
+            },
+            {
+                "question": "A target market is selected after evaluating market ______.",
+                "a": "segments",
+                "b": "factory machines",
+                "c": "tax offices",
+                "d": "transport routes",
+                "correct": "a"
+            },
+            {
+                "question": "A brand symbol or design that identifies a product is part of its ______.",
+                "a": "brand identity",
+                "b": "price ceiling",
+                "c": "distribution cost",
+                "d": "sales tax",
+                "correct": "a"
+            },
+            {
+                "question": "A trademark helps prevent unauthorised use of a brand's ______.",
+                "a": "identity",
+                "b": "warehouse",
+                "c": "delivery van",
+                "d": "employee timetable",
+                "correct": "a"
+            },
+            {
+                "question": "Protective packaging helps prevent damage during handling and ______.",
+                "a": "transportation",
+                "b": "advertising",
+                "c": "market research",
+                "d": "pricing",
+                "correct": "a"
+            },
+            {
+                "question": "A label that lists ingredients helps consumers make informed ______.",
+                "a": "choices",
+                "b": "loans",
+                "c": "exports",
+                "d": "tax returns",
+                "correct": "a"
+            },
+            {
+                "question": "Digital marketing uses digital channels to reach and engage ______.",
+                "a": "customers",
+                "b": "only factory owners",
+                "c": "weather stations",
+                "d": "court officials",
+                "correct": "a"
+            },
+            {
+                "question": "Search engine optimisation improves a website's visibility in ______ results.",
+                "a": "organic search",
+                "b": "printed newspapers",
+                "c": "radio frequencies",
+                "d": "postal deliveries",
+                "correct": "a"
+            },
+            {
+                "question": "Pay-per-click advertising charges the advertiser when a user ______.",
+                "a": "clicks the advert",
+                "b": "opens a textbook",
+                "c": "walks into a shop",
+                "d": "receives a salary",
+                "correct": "a"
+            },
+            {
+                "question": "An influencer promotes a product to followers through online ______.",
+                "a": "content",
+                "b": "warehouse stock",
+                "c": "court documents",
+                "d": "bank cheques",
+                "correct": "a"
+            },
+            {
+                "question": "Email marketing is effective when messages are sent to a relevant ______.",
+                "a": "mailing list",
+                "b": "random telephone directory",
+                "c": "competitors' accounts",
+                "d": "government register",
+                "correct": "a"
+            },
+            {
+                "question": "Social media engagement may include likes, comments and ______.",
+                "a": "shares",
+                "b": "invoices",
+                "c": "customs duties",
+                "d": "receipts",
+                "correct": "a"
+            },
+            {
+                "question": "Content marketing aims to attract an audience by providing useful ______.",
+                "a": "information",
+                "b": "false claims",
+                "c": "passwords",
+                "d": "spam",
+                "correct": "a"
+            },
+            {
+                "question": "Green marketing highlights the environmental benefits of a product or ______.",
+                "a": "business practice",
+                "b": "political party",
+                "c": "bank loan",
+                "d": "court order",
+                "correct": "a"
+            },
+            {
+                "question": "Customer relationship management uses information to improve customer ______.",
+                "a": "relationships",
+                "b": "tax rates",
+                "c": "weather forecasts",
+                "d": "factory noise",
+                "correct": "a"
+            },
+            {
+                "question": "Marketing research helps a business understand customer preferences and market ______.",
+                "a": "conditions",
+                "b": "court procedures",
+                "c": "family trees",
+                "d": "soil types",
+                "correct": "a"
             }
         ],
         "Geography": [
@@ -11763,222 +11763,6 @@ const sssQuestionBank = {
                 "correct": "b"
             },
             {
-                "question": "World population distribution is ______.",
-                "a": "even",
-                "b": "uneven",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "Factors affecting population distribution include ______.",
-                "a": "only climate",
-                "b": "climate and relief",
-                "c": "only relief",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "Population theories include ______.",
-                "a": "only Malthusian",
-                "b": "Malthusian theory",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "The Malthusian theory states that population grows ______.",
-                "a": "arithmetically",
-                "b": "geometrically",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "Settlement geography studies ______.",
-                "a": "only rural settlements",
-                "b": "types of settlements",
-                "c": "only urban settlements",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "Types of settlements include ______.",
-                "a": "only rural",
-                "b": "rural and urban",
-                "c": "only urban",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "Urbanization is the ______ of urban areas.",
-                "a": "decline",
-                "b": "growth",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "Causes of urbanization include ______.",
-                "a": "only migration",
-                "b": "rural-urban migration",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "Effects of urbanization include ______.",
-                "a": "only overcrowding",
-                "b": "overcrowding and pollution",
-                "c": "only pollution",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "Transport and communication are ______.",
-                "a": "not important",
-                "b": "important for development",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "Modes of transport include ______.",
-                "a": "only road",
-                "b": "road, rail and air",
-                "c": "only rail",
-                "d": "only air",
-                "correct": "b"
-            },
-            {
-                "question": "Manufacturing industries are ______ industries.",
-                "a": "primary",
-                "b": "secondary",
-                "c": "tertiary",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "Types of industries include ______.",
-                "a": "only primary",
-                "b": "primary, secondary and tertiary",
-                "c": "only secondary",
-                "d": "only tertiary",
-                "correct": "b"
-            },
-            {
-                "question": "Agriculture is important for ______.",
-                "a": "only food",
-                "b": "food and employment",
-                "c": "only employment",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "Types of agriculture include ______.",
-                "a": "only subsistence",
-                "b": "subsistence and commercial",
-                "c": "only commercial",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "Trade is the ______ of goods and services.",
-                "a": "production",
-                "b": "exchange",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "Types of trade include ______.",
-                "a": "only domestic",
-                "b": "domestic and international",
-                "c": "only international",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "Environmental management involves ______.",
-                "a": "destroying the environment",
-                "b": "protecting the environment",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "Environmental problems include ______.",
-                "a": "only pollution",
-                "b": "pollution and deforestation",
-                "c": "only deforestation",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "World population distribution is ______.",
-                "a": "even",
-                "b": "uneven",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "Factors affecting population distribution include ______.",
-                "a": "only climate",
-                "b": "climate and relief",
-                "c": "only relief",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "Population theories include ______.",
-                "a": "only Malthusian",
-                "b": "Malthusian theory",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "The Malthusian theory states that population grows ______.",
-                "a": "arithmetically",
-                "b": "geometrically",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "Settlement geography studies ______.",
-                "a": "only rural settlements",
-                "b": "types of settlements",
-                "c": "only urban settlements",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "Types of settlements include ______.",
-                "a": "only rural",
-                "b": "rural and urban",
-                "c": "only urban",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "Urbanization is the ______ of urban areas.",
-                "a": "decline",
-                "b": "growth",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "Causes of urbanization include ______.",
-                "a": "only migration",
-                "b": "rural-urban migration",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
                 "type": "theory",
                 "question": "Explain the Malthusian theory of population.",
                 "answer": ""
@@ -11997,6 +11781,222 @@ const sssQuestionBank = {
                 "type": "caseStudy",
                 "question": "A city experiences rapid population growth, leading to overcrowding and poor sanitation.",
                 "answer": "(a) What process is described? — Urbanization. (b) Suggest two solutions. — Urban planning; provision of social amenities."
+            },
+            {
+                "question": "Population density is the number of people per unit of ______.",
+                "a": "area",
+                "b": "rainfall",
+                "c": "birth",
+                "d": "time",
+                "correct": "a"
+            },
+            {
+                "question": "A sparsely populated region has relatively ______ people per unit area.",
+                "a": "few",
+                "b": "many",
+                "c": "equal",
+                "d": "no",
+                "correct": "a"
+            },
+            {
+                "question": "Malthus argued that population grows geometrically while food supply grows ______.",
+                "a": "arithmetically",
+                "b": "geometrically",
+                "c": "randomly",
+                "d": "not at all",
+                "correct": "a"
+            },
+            {
+                "question": "A preventive check in Malthusian theory is intended to reduce the ______ rate.",
+                "a": "birth",
+                "b": "death",
+                "c": "migration",
+                "d": "employment",
+                "correct": "a"
+            },
+            {
+                "question": "Late marriage is an example of a ______ check in Malthusian theory.",
+                "a": "preventive",
+                "b": "positive",
+                "c": "natural disaster",
+                "d": "medical",
+                "correct": "a"
+            },
+            {
+                "question": "Famine is an example of a ______ check in Malthusian theory.",
+                "a": "positive",
+                "b": "preventive",
+                "c": "voluntary",
+                "d": "economic incentive",
+                "correct": "a"
+            },
+            {
+                "question": "Modern agricultural technology challenges Malthus' prediction by increasing food ______.",
+                "a": "production",
+                "b": "scarcity",
+                "c": "imports only",
+                "d": "waste",
+                "correct": "a"
+            },
+            {
+                "question": "A high birth rate can contribute to rapid population ______.",
+                "a": "growth",
+                "b": "decline",
+                "c": "emigration",
+                "d": "ageing only",
+                "correct": "a"
+            },
+            {
+                "question": "People may move from rural to urban areas in search of better ______.",
+                "a": "employment",
+                "b": "isolation",
+                "c": "farm land",
+                "d": "fewer services",
+                "correct": "a"
+            },
+            {
+                "question": "The movement of people into a city is called urban ______.",
+                "a": "migration",
+                "b": "erosion",
+                "c": "weathering",
+                "d": "irrigation",
+                "correct": "a"
+            },
+            {
+                "question": "Unplanned urban growth can lead to overcrowded ______.",
+                "a": "housing",
+                "b": "farms",
+                "c": "forests",
+                "d": "mountains",
+                "correct": "a"
+            },
+            {
+                "question": "A major environmental problem associated with rapid urbanization is poor waste ______.",
+                "a": "disposal",
+                "b": "harvesting",
+                "c": "irrigation",
+                "d": "pollination",
+                "correct": "a"
+            },
+            {
+                "question": "Urban planning helps provide roads, drainage and other ______.",
+                "a": "infrastructure",
+                "b": "minerals",
+                "c": "rainfall",
+                "d": "natural vegetation",
+                "correct": "a"
+            },
+            {
+                "question": "A settlement that develops along a road or river is often ______.",
+                "a": "linear",
+                "b": "nucleated",
+                "c": "circular",
+                "d": "dispersed only",
+                "correct": "a"
+            },
+            {
+                "question": "A nucleated settlement has buildings grouped ______.",
+                "a": "closely together",
+                "b": "in a straight line only",
+                "c": "far apart",
+                "d": "along a coastline only",
+                "correct": "a"
+            },
+            {
+                "question": "A dispersed settlement consists of houses that are ______.",
+                "a": "widely scattered",
+                "b": "closely clustered",
+                "c": "built in rings",
+                "d": "all multi-storey",
+                "correct": "a"
+            },
+            {
+                "question": "The merging of expanding towns to form one continuous built-up area is called ______.",
+                "a": "conurbation",
+                "b": "deforestation",
+                "c": "desertification",
+                "d": "ruralisation",
+                "correct": "a"
+            },
+            {
+                "question": "Transport enables the movement of people and ______.",
+                "a": "goods",
+                "b": "clouds",
+                "c": "seasons",
+                "d": "soil horizons",
+                "correct": "a"
+            },
+            {
+                "question": "Water transport is particularly useful for carrying bulky goods over ______ distances.",
+                "a": "long",
+                "b": "very short",
+                "c": "indoor",
+                "d": "vertical",
+                "correct": "a"
+            },
+            {
+                "question": "Air transport is usually the fastest mode for long-distance ______.",
+                "a": "passenger travel",
+                "b": "movement of crude oil",
+                "c": "bulk sand delivery",
+                "d": "local farming",
+                "correct": "a"
+            },
+            {
+                "question": "Rail transport is efficient for carrying heavy goods in large ______.",
+                "a": "quantities",
+                "b": "containers only by air",
+                "c": "single packages",
+                "d": "private cars",
+                "correct": "a"
+            },
+            {
+                "question": "Communication involves the exchange of ______.",
+                "a": "information",
+                "b": "minerals",
+                "c": "rainwater",
+                "d": "crops",
+                "correct": "a"
+            },
+            {
+                "question": "A mobile telephone is an example of a ______ communication device.",
+                "a": "wireless",
+                "b": "mechanical",
+                "c": "printed",
+                "d": "non-electronic",
+                "correct": "a"
+            },
+            {
+                "question": "Radio and television are forms of ______ communication.",
+                "a": "mass",
+                "b": "private written",
+                "c": "face-to-face",
+                "d": "one-to-one only",
+                "correct": "a"
+            },
+            {
+                "question": "Manufacturing industries change raw materials into ______ goods.",
+                "a": "finished",
+                "b": "unprocessed",
+                "c": "natural",
+                "d": "waste",
+                "correct": "a"
+            },
+            {
+                "question": "An industry that processes cocoa into chocolate is an example of ______.",
+                "a": "manufacturing",
+                "b": "extractive",
+                "c": "quarrying",
+                "d": "fishing",
+                "correct": "a"
+            },
+            {
+                "question": "Industries often locate near raw materials to reduce ______ costs.",
+                "a": "transport",
+                "b": "advertising",
+                "c": "school",
+                "d": "medical",
+                "correct": "a"
             }
         ],
         "Biology": [
