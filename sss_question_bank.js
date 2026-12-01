@@ -11999,6 +11999,1176 @@ const sssQuestionBank = {
             "answer": "(a) What process is described? — Urbanization. (b) Suggest two solutions. — Urban planning; provision of social amenities."
         }
     ],
+    "Biology":     [
+            {
+                    "question": "Evolution is the ______ of species over time.",
+                    "a": "change",
+                    "b": "creation",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The theory of evolution by natural selection was proposed by ______.",
+                    "a": "Charles Darwin",
+                    "b": "Isaac Newton",
+                    "c": "Albert Einstein",
+                    "d": "Louis Pasteur",
+                    "correct": "a"
+            },
+            {
+                    "question": "Evidence of evolution includes ______.",
+                    "a": "fossils and comparative anatomy",
+                    "b": "only fossils",
+                    "c": "only comparative anatomy",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Fossils are ______.",
+                    "a": "preserved remains of organisms",
+                    "b": "living organisms",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "An ecosystem is a community of organisms interacting with their ______.",
+                    "a": "environment",
+                    "b": "food only",
+                    "c": "water only",
+                    "d": "air only",
+                    "correct": "a"
+            },
+            {
+                    "question": "Components of an ecosystem include ______.",
+                    "a": "biotic and abiotic factors",
+                    "b": "only biotic",
+                    "c": "only abiotic",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Biotic factors include ______.",
+                    "a": "living organisms",
+                    "b": "water",
+                    "c": "air",
+                    "d": "light",
+                    "correct": "a"
+            },
+            {
+                    "question": "Abiotic factors include ______.",
+                    "a": "water, air and light",
+                    "b": "living organisms",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Energy flow in an ecosystem starts from the ______.",
+                    "a": "sun",
+                    "b": "moon",
+                    "c": "stars",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Producers are ______.",
+                    "a": "green plants",
+                    "b": "animals",
+                    "c": "fungi",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Consumers are ______.",
+                    "a": "animals",
+                    "b": "green plants",
+                    "c": "fungi",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Decomposers are ______.",
+                    "a": "bacteria and fungi",
+                    "b": "green plants",
+                    "c": "animals",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "A food chain shows ______.",
+                    "a": "energy flow",
+                    "b": "water flow",
+                    "c": "air flow",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Pollution is the ______ of the environment.",
+                    "a": "contamination",
+                    "b": "cleaning",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Air pollution is caused by ______.",
+                    "a": "smoke and gases",
+                    "b": "water",
+                    "c": "soil",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Water pollution is caused by ______.",
+                    "a": "industrial waste",
+                    "b": "air",
+                    "c": "light",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Pollution control methods include ______.",
+                    "a": "recycling and treatment",
+                    "b": "only recycling",
+                    "c": "only treatment",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Conservation of natural resources means ______.",
+                    "a": "protecting resources",
+                    "b": "destroying resources",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Natural resources include ______.",
+                    "a": "forests and water",
+                    "b": "only forests",
+                    "c": "only water",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Conservation methods include ______.",
+                    "a": "afforestation and wildlife protection",
+                    "b": "only afforestation",
+                    "c": "only wildlife protection",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Adaptation is the ______ of organisms to their environment.",
+                    "a": "adjustment",
+                    "b": "none",
+                    "c": "both",
+                    "d": "only change",
+                    "correct": "a"
+            },
+            {
+                    "question": "Adaptations of organisms include ______.",
+                    "a": "structural and behavioural",
+                    "b": "only structural",
+                    "c": "only behavioural",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "A camel's hump is an adaptation to ______.",
+                    "a": "desert life",
+                    "b": "water life",
+                    "c": "forest life",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Biotechnology is the use of ______ in technology.",
+                    "a": "living organisms",
+                    "b": "machines",
+                    "c": "water",
+                    "d": "air",
+                    "correct": "a"
+            },
+            {
+                    "question": "Applications of biotechnology include ______.",
+                    "a": "medicine and agriculture",
+                    "b": "only medicine",
+                    "c": "only agriculture",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Genetics is the study of ______.",
+                    "a": "heredity",
+                    "b": "evolution",
+                    "c": "ecology",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Genes are found in ______.",
+                    "a": "chromosomes",
+                    "b": "water",
+                    "c": "air",
+                    "d": "light",
+                    "correct": "a"
+            },
+            {
+                    "question": "A dominant gene ______.",
+                    "a": "expresses itself",
+                    "b": "hides",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "A recessive gene ______.",
+                    "a": "is hidden",
+                    "b": "expresses",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The genotype is the ______ makeup.",
+                    "a": "genetic",
+                    "b": "physical",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The phenotype is the ______ appearance.",
+                    "a": "physical",
+                    "b": "genetic",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "A food web is ______.",
+                    "a": "interconnected food chains",
+                    "b": "a single food chain",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "A habitat is the ______ of an organism.",
+                    "a": "home",
+                    "b": "food",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "A population is a group of organisms of ______ species.",
+                    "a": "the same",
+                    "b": "different",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "A community is a group of ______ populations.",
+                    "a": "different",
+                    "b": "same",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "A biome is a large ______ region.",
+                    "a": "ecological",
+                    "b": "urban",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Ecological succession is the ______ change in a community.",
+                    "a": "gradual",
+                    "b": "sudden",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "A pioneer species is the ______ to colonise an area.",
+                    "a": "first",
+                    "b": "last",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "A climax community is a ______ community.",
+                    "a": "stable",
+                    "b": "unstable",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Carbon cycle involves the ______ of carbon.",
+                    "a": "circulation",
+                    "b": "creation",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Nitrogen cycle involves the ______ of nitrogen.",
+                    "a": "circulation",
+                    "b": "creation",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Decomposers return nutrients to the ______.",
+                    "a": "soil",
+                    "b": "air",
+                    "c": "water",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Overpopulation can lead to ______.",
+                    "a": "resource depletion",
+                    "b": "abundance",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Deforestation leads to ______.",
+                    "a": "soil erosion",
+                    "b": "afforestation",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Wildlife conservation protects ______.",
+                    "a": "endangered species",
+                    "b": "only plants",
+                    "c": "only animals",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Sustainable development meets present needs without ______ future generations.",
+                    "a": "compromising",
+                    "b": "helping",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "type": "theory",
+                    "question": "State three evidence of evolution.",
+                    "answer": ""
+            },
+            {
+                    "type": "theory",
+                    "question": "Explain energy flow in an ecosystem.",
+                    "answer": ""
+            },
+            {
+                    "type": "theory",
+                    "question": "List five causes of pollution and state one control measure.",
+                    "answer": ""
+            },
+            {
+                    "type": "caseStudy",
+                    "question": "A student observes that a river near a factory has turned dark and fish are dying.",
+                    "answer": "(a) Type of pollution: Water pollution. (b) Two controls: treat industrial waste before discharge; enforce environmental laws."
+            }
+    ],
+    "Chemistry":     [
+            {
+                    "question": "Organic chemistry is the study of ______ compounds.",
+                    "a": "carbon",
+                    "b": "hydrogen",
+                    "c": "oxygen",
+                    "d": "nitrogen",
+                    "correct": "a"
+            },
+            {
+                    "question": "Alkanes are ______ hydrocarbons.",
+                    "a": "saturated",
+                    "b": "unsaturated",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The general formula of alkanes is ______.",
+                    "a": "C_nH_{2n+2}",
+                    "b": "C_nH_{2n}",
+                    "c": "C_nH_{2n-2}",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Methane is an example of ______.",
+                    "a": "alkane",
+                    "b": "alkene",
+                    "c": "alkyne",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Alkenes are ______ hydrocarbons.",
+                    "a": "unsaturated",
+                    "b": "saturated",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The general formula of alkenes is ______.",
+                    "a": "C_nH_{2n}",
+                    "b": "C_nH_{2n+2}",
+                    "c": "C_nH_{2n-2}",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Ethene is an example of ______.",
+                    "a": "alkene",
+                    "b": "alkane",
+                    "c": "alkyne",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Alkynes are ______ hydrocarbons.",
+                    "a": "unsaturated",
+                    "b": "saturated",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The general formula of alkynes is ______.",
+                    "a": "C_nH_{2n-2}",
+                    "b": "C_nH_{2n+2}",
+                    "c": "C_nH_{2n}",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Ethyne is an example of ______.",
+                    "a": "alkyne",
+                    "b": "alkane",
+                    "c": "alkene",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Benzene is an ______ hydrocarbon.",
+                    "a": "aromatic",
+                    "b": "aliphatic",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The molecular formula of benzene is ______.",
+                    "a": "C_6H_6",
+                    "b": "C_6H_{12}",
+                    "c": "C_2H_6",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Alcohols contain the ______ group.",
+                    "a": "–OH",
+                    "b": "–COOH",
+                    "c": "–CHO",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Ethanol is an example of ______.",
+                    "a": "alcohol",
+                    "b": "acid",
+                    "c": "ester",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Ethers contain the ______ linkage.",
+                    "a": "C–O–C",
+                    "b": "C–C",
+                    "c": "C=O",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Carboxylic acids contain the ______ group.",
+                    "a": "–COOH",
+                    "b": "–OH",
+                    "c": "–CHO",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Ethanoic acid is an example of ______.",
+                    "a": "carboxylic acid",
+                    "b": "alcohol",
+                    "c": "ester",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Esters are formed from ______.",
+                    "a": "alcohol and acid",
+                    "b": "alkane and alkene",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Polymers are ______ molecules.",
+                    "a": "large",
+                    "b": "small",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Natural polymers include ______.",
+                    "a": "starch and protein",
+                    "b": "only starch",
+                    "c": "only protein",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Synthetic polymers include ______.",
+                    "a": "polythene and PVC",
+                    "b": "only polythene",
+                    "c": "only PVC",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Petrochemicals are chemicals from ______.",
+                    "a": "petroleum",
+                    "b": "coal",
+                    "c": "water",
+                    "d": "air",
+                    "correct": "a"
+            },
+            {
+                    "question": "Industrial chemistry involves ______.",
+                    "a": "large-scale chemical production",
+                    "b": "only laboratory work",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Qualitative analysis identifies ______.",
+                    "a": "substances present",
+                    "b": "amounts only",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Tests for functional groups include ______.",
+                    "a": "bromine water and Fehling's solution",
+                    "b": "only bromine water",
+                    "c": "only Fehling's solution",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Alkanes undergo ______ reactions.",
+                    "a": "substitution",
+                    "b": "addition",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Alkenes undergo ______ reactions.",
+                    "a": "addition",
+                    "b": "substitution",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Alkynes undergo ______ reactions.",
+                    "a": "addition",
+                    "b": "substitution",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The IUPAC name of CH_4 is ______.",
+                    "a": "methane",
+                    "b": "ethane",
+                    "c": "propane",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The IUPAC name of C_2H_6 is ______.",
+                    "a": "ethane",
+                    "b": "methane",
+                    "c": "propane",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The IUPAC name of C_3H_8 is ______.",
+                    "a": "propane",
+                    "b": "methane",
+                    "c": "ethane",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The IUPAC name of C_2H_4 is ______.",
+                    "a": "ethene",
+                    "b": "ethane",
+                    "c": "ethyne",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The IUPAC name of C_2H_2 is ______.",
+                    "a": "ethyne",
+                    "b": "ethene",
+                    "c": "ethane",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Isomers are compounds with the same ______ but different structures.",
+                    "a": "molecular formula",
+                    "b": "physical state",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Benzene undergoes ______ reactions.",
+                    "a": "substitution",
+                    "b": "addition only",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The functional group of an aldehyde is ______.",
+                    "a": "–CHO",
+                    "b": "–OH",
+                    "c": "–COOH",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The functional group of a ketone is ______.",
+                    "a": "–CO–",
+                    "b": "–OH",
+                    "c": "–COOH",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The functional group of an amine is ______.",
+                    "a": "–NH_2",
+                    "b": "–OH",
+                    "c": "–COOH",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The functional group of an ester is ______.",
+                    "a": "–COO–",
+                    "b": "–OH",
+                    "c": "–COOH",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Soap is made by ______.",
+                    "a": "saponification",
+                    "b": "fermentation",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Crude oil is separated by ______.",
+                    "a": "fractional distillation",
+                    "b": "filtration",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Cracking breaks large hydrocarbons into ______ ones.",
+                    "a": "smaller",
+                    "b": "larger",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The general formula of alkanols is ______.",
+                    "a": "C_nH_{2n+1}OH",
+                    "b": "C_nH_{2n}OH",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Ethanol is produced by ______ of sugars.",
+                    "a": "fermentation",
+                    "b": "distillation",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The test for unsaturation is ______.",
+                    "a": "bromine water decolourisation",
+                    "b": "litmus test",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The test for carboxylic acid is ______.",
+                    "a": "sodium carbonate (effervescence)",
+                    "b": "litmus only",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "type": "theory",
+                    "question": "Differentiate between alkanes, alkenes and alkynes.",
+                    "answer": ""
+            },
+            {
+                    "type": "theory",
+                    "question": "State three uses of ethanol.",
+                    "answer": ""
+            },
+            {
+                    "type": "theory",
+                    "question": "Describe the test for unsaturation using bromine water.",
+                    "answer": ""
+            },
+            {
+                    "type": "caseStudy",
+                    "question": "A student adds bromine water to two unknown liquids. One decolourises it; the other does not.",
+                    "answer": "(a) Unsaturated liquid: the one that decolourised bromine water. (b) Example: Ethene (or any alkene/alkyne)."
+            }
+    ],
+    "Physics":     [
+            {
+                    "question": "Simple harmonic motion is a ______ motion.",
+                    "a": "periodic",
+                    "b": "random",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "In SHM, acceleration is directed towards the ______.",
+                    "a": "equilibrium position",
+                    "b": "extreme position",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The period of a simple pendulum depends on ______.",
+                    "a": "length and gravity",
+                    "b": "mass only",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Waves transfer ______.",
+                    "a": "energy",
+                    "b": "matter",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Wave properties include ______.",
+                    "a": "reflection, refraction and diffraction",
+                    "b": "only reflection",
+                    "c": "only refraction",
+                    "d": "only diffraction",
+                    "correct": "a"
+            },
+            {
+                    "question": "The wavelength is the distance between ______ points.",
+                    "a": "two successive crests",
+                    "b": "two troughs only",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Frequency is measured in ______.",
+                    "a": "hertz",
+                    "b": "metres",
+                    "c": "seconds",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Sound waves are ______ waves.",
+                    "a": "longitudinal",
+                    "b": "transverse",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Sound travels fastest in ______.",
+                    "a": "solids",
+                    "b": "liquids",
+                    "c": "gases",
+                    "d": "vacuum",
+                    "correct": "a"
+            },
+            {
+                    "question": "Light waves are ______ waves.",
+                    "a": "transverse",
+                    "b": "longitudinal",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Diffraction is the ______ of waves around obstacles.",
+                    "a": "bending",
+                    "b": "reflection",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Interference is the ______ of waves.",
+                    "a": "superposition",
+                    "b": "reflection",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Electromagnetic waves include ______.",
+                    "a": "radio, light and X-rays",
+                    "b": "only radio",
+                    "c": "only light",
+                    "d": "only X-rays",
+                    "correct": "a"
+            },
+            {
+                    "question": "Electromagnetic waves travel at ______.",
+                    "a": "3 × 10^8 m/s",
+                    "b": "3 × 10^6 m/s",
+                    "c": "3 × 10^4 m/s",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Radioactivity is the ______ of unstable nuclei.",
+                    "a": "decay",
+                    "b": "formation",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Types of radiation include ______.",
+                    "a": "alpha, beta and gamma",
+                    "b": "only alpha",
+                    "c": "only beta",
+                    "d": "only gamma",
+                    "correct": "a"
+            },
+            {
+                    "question": "Alpha particles are ______.",
+                    "a": "helium nuclei",
+                    "b": "electrons",
+                    "c": "photons",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Beta particles are ______.",
+                    "a": "electrons",
+                    "b": "helium nuclei",
+                    "c": "photons",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Gamma rays are ______.",
+                    "a": "electromagnetic waves",
+                    "b": "electrons",
+                    "c": "helium nuclei",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The photoelectric effect is the emission of ______ from a metal surface.",
+                    "a": "electrons",
+                    "b": "protons",
+                    "c": "neutrons",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The photoelectric effect supports the ______ theory of light.",
+                    "a": "particle",
+                    "b": "wave",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Relativity is associated with ______.",
+                    "a": "Albert Einstein",
+                    "b": "Isaac Newton",
+                    "c": "Charles Darwin",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The speed of light is ______ for all observers.",
+                    "a": "constant",
+                    "b": "variable",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "A diode allows current to flow in ______ direction.",
+                    "a": "one",
+                    "b": "both",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "A transistor is used for ______.",
+                    "a": "amplification",
+                    "b": "rectification",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "A diode is used for ______.",
+                    "a": "rectification",
+                    "b": "amplification",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The unit of frequency is ______.",
+                    "a": "hertz",
+                    "b": "metre",
+                    "c": "second",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The unit of wavelength is ______.",
+                    "a": "metre",
+                    "b": "hertz",
+                    "c": "second",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The period is the ______ for one complete oscillation.",
+                    "a": "time",
+                    "b": "distance",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Amplitude is the ______ displacement from equilibrium.",
+                    "a": "maximum",
+                    "b": "minimum",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The speed of a wave is v = ______.",
+                    "a": "fλ",
+                    "b": "f/λ",
+                    "c": "λ/f",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The frequency of a wave is f = ______.",
+                    "a": "1/T",
+                    "b": "T",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Sound cannot travel in a ______.",
+                    "a": "vacuum",
+                    "b": "solid",
+                    "c": "liquid",
+                    "d": "gas",
+                    "correct": "a"
+            },
+            {
+                    "question": "Echo is due to ______ of sound.",
+                    "a": "reflection",
+                    "b": "refraction",
+                    "c": "diffraction",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The Doppler effect is the change in ______ of a wave.",
+                    "a": "frequency",
+                    "b": "amplitude",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Light travels in ______ lines.",
+                    "a": "straight",
+                    "b": "curved",
+                    "c": "zigzag",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Reflection of light occurs when light ______ a surface.",
+                    "a": "bounces off",
+                    "b": "passes through",
+                    "c": "bends",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "Refraction of light occurs when light ______ from one medium to another.",
+                    "a": "bends",
+                    "b": "bounces",
+                    "c": "stops",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The angle of incidence equals the angle of ______.",
+                    "a": "reflection",
+                    "b": "refraction",
+                    "c": "diffraction",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "A convex lens ______ light.",
+                    "a": "converges",
+                    "b": "diverges",
+                    "c": "reflects",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "A concave lens ______ light.",
+                    "a": "diverges",
+                    "b": "converges",
+                    "c": "reflects",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The unit of radioactivity is the ______.",
+                    "a": "becquerel",
+                    "b": "joule",
+                    "c": "newton",
+                    "d": "none",
+                    "correct": "a"
+            },
+            {
+                    "question": "The half-life of a radioactive substance is the time for ______ to decay.",
+                    "a": "half the nuclei",
+                    "b": "all the nuclei",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Nuclear fission is the ______ of a heavy nucleus.",
+                    "a": "splitting",
+                    "b": "joining",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "Nuclear fusion is the ______ of light nuclei.",
+                    "a": "joining",
+                    "b": "splitting",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "question": "The photoelectric effect is used in ______.",
+                    "a": "solar cells",
+                    "b": "generators",
+                    "c": "none",
+                    "d": "both",
+                    "correct": "a"
+            },
+            {
+                    "type": "theory",
+                    "question": "State three properties of waves.",
+                    "answer": ""
+            },
+            {
+                    "type": "theory",
+                    "question": "Differentiate between alpha, beta and gamma radiation.",
+                    "answer": ""
+            },
+            {
+                    "type": "theory",
+                    "question": "Explain the photoelectric effect.",
+                    "answer": ""
+            },
+            {
+                    "type": "caseStudy",
+                    "question": "A radioactive sample has a half-life of 10 days.",
+                    "answer": "(a) Fraction remaining after 30 days: 1/8 (three half-lives). (b) One use: cancer treatment / carbon dating / sterilisation."
+            }
+    ],
     "Digital Technologies": [
         {
             "question": "A computer network is a ______ of computers.",
