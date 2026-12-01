@@ -10,7 +10,7 @@ function getResultsSheet_() {
   const sheetName = props.getProperty("RESULTS_SHEET_NAME") || "Results";
   let sheet = ss.getSheetByName(sheetName);
   if (!sheet) {
-    sheet = ss.getSheets()[0] || ss.insertSheet(sheetName);
+    sheet = ss.insertSheet(sheetName);
     sheet.appendRow(["Timestamp", "Name", "Class", "Subject", "Score", "Total", "Percentage", "Status"]);
   }
   if (sheet.getLastRow() === 0) sheet.appendRow(["Timestamp", "Name", "Class", "Subject", "Score", "Total", "Percentage", "Status"]);
