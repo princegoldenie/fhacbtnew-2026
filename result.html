@@ -1,79 +1,31 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-
-<title>
-FHA CBT Result
-</title>
-
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FHA CBT Result</title>
 <link rel="stylesheet" href="style.css">
-
 </head>
-
-
-<body>
-
-
-
-<div class="main-card">
-
-
-<h1>
-EXAM COMPLETED
-</h1>
-
-
-<div id="resultIcon">
-
-✓
-
-</div>
-
-
-
-<h2>
-FIRST HARVARD ACADEMY
-</h2>
-
-
-
-<h3 id="resultName">
-
-</h3>
-
-
-
-<h2 id="resultScore">
-
-</h2>
-
-
-
-<p id="resultMessage">
-
-</p>
-
-
-
-<button onclick="newExam()">
-
-START NEXT EXAM
-
-</button>
-
-
-
-</div>
-
-
-
+<body class="result-page">
+<main class="main-card result-card">
+    <div class="result-icon">✓</div>
+    <h1>EXAM COMPLETED</h1>
+    <h2>FIRST HARVARD ACADEMY</h2>
+    <section class="result-details">
+        <p><strong>Student:</strong> <span id="resultName"></span></p>
+        <p><strong>Class:</strong> <span id="resultClass"></span></p>
+        <p><strong>Subject:</strong> <span id="resultSubject"></span></p>
+    </section>
+    <div class="score-panel">
+        <p class="score-label">OBJECTIVE SCORE</p>
+        <h2 id="resultScore">0 / 40</h2>
+        <p id="resultCorrect" class="result-correct"></p>
+        <p id="resultPercentage">0%</p>
+        <p id="resultStatus" class="result-status">OBJECTIVE SCORE ONLY</p>
+    </div>
+    <p id="resultMessage" class="result-message">This is your computer-marked objective score out of 40. The remaining 10 marks for theory and case-study work are marked separately by your teacher on paper.</p>
+    <button type="button" onclick="newExam()">START NEXT EXAM</button>
+</main>
 <script src="script.js"></script>
-
-
 </body>
-
-
 </html>
