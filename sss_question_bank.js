@@ -13546,6 +13546,395 @@ const sssQuestionBank = {
     ]
 }
 };
+// SSS 3 Citizenship & Heritage Studies (common paper for Art and Science)
+sssQuestionBank["SS 3"]["CHS"] = [
+  {
+    "question": "The Nigerian constitution is the ______ law of the country.",
+    "a": "supreme",
+    "b": "lowest",
+    "c": "minor",
+    "d": "ordinary",
+    "correct": "a"
+  },
+  {
+    "question": "The constitution defines the ______ of government.",
+    "a": "powers",
+    "b": "colour",
+    "c": "size",
+    "d": "shape",
+    "correct": "a"
+  },
+  {
+    "question": "Fundamental human rights are ______.",
+    "a": "basic entitlements",
+    "b": "privileges for some",
+    "c": "gifts",
+    "d": "favours",
+    "correct": "a"
+  },
+  {
+    "question": "The right to life is a ______.",
+    "a": "human right",
+    "b": "privilege",
+    "c": "gift",
+    "d": "favour",
+    "correct": "a"
+  },
+  {
+    "question": "The rule of law means ______.",
+    "a": "everyone is equal before the law",
+    "b": "some are above the law",
+    "c": "no law",
+    "d": "only leaders are above the law",
+    "correct": "a"
+  },
+  {
+    "question": "Democracy is ______.",
+    "a": "government by the people",
+    "b": "one-man rule",
+    "c": "military rule",
+    "d": "dictatorship",
+    "correct": "a"
+  },
+  {
+    "question": "Duties of citizens include ______.",
+    "a": "paying taxes",
+    "b": "breaking laws",
+    "c": "littering",
+    "d": "stealing",
+    "correct": "a"
+  },
+  {
+    "question": "Responsibilities of citizens include ______.",
+    "a": "obeying laws",
+    "b": "fighting",
+    "c": "stealing",
+    "d": "littering",
+    "correct": "a"
+  },
+  {
+    "question": "National integration means ______.",
+    "a": "bringing people together",
+    "b": "dividing people",
+    "c": "none",
+    "d": "both",
+    "correct": "a"
+  },
+  {
+    "question": "National unity is important for ______.",
+    "a": "development",
+    "b": "conflict",
+    "c": "war",
+    "d": "poverty",
+    "correct": "a"
+  },
+  {
+    "question": "Corruption is ______.",
+    "a": "dishonest behaviour",
+    "b": "honesty",
+    "c": "fairness",
+    "d": "truth",
+    "correct": "a"
+  },
+  {
+    "question": "Corruption causes ______.",
+    "a": "poverty",
+    "b": "wealth",
+    "c": "peace",
+    "d": "unity",
+    "correct": "a"
+  },
+  {
+    "question": "Anti-corruption agencies in Nigeria include ______.",
+    "a": "EFCC and ICPC",
+    "b": "only EFCC",
+    "c": "only ICPC",
+    "d": "none",
+    "correct": "a"
+  },
+  {
+    "question": "EFCC stands for ______.",
+    "a": "Economic and Financial Crimes Commission",
+    "b": "Economic Fraud Control Commission",
+    "c": "none",
+    "d": "both",
+    "correct": "a"
+  },
+  {
+    "question": "ICPC stands for ______.",
+    "a": "Independent Corrupt Practices and Other Related Offences Commission",
+    "b": "International Crime Prevention Commission",
+    "c": "none",
+    "d": "both",
+    "correct": "a"
+  },
+  {
+    "question": "National identity is promoted by ______.",
+    "a": "national symbols",
+    "b": "corruption",
+    "c": "division",
+    "d": "war",
+    "correct": "a"
+  },
+  {
+    "question": "The Nigerian flag has ______ colours.",
+    "a": "two",
+    "b": "three",
+    "c": "four",
+    "d": "five",
+    "correct": "a"
+  },
+  {
+    "question": "The national anthem is a ______.",
+    "a": "national symbol",
+    "b": "song only",
+    "c": "game",
+    "d": "dance",
+    "correct": "a"
+  },
+  {
+    "question": "Agencies promoting good governance include ______.",
+    "a": "the judiciary and the media",
+    "b": "only the judiciary",
+    "c": "only the media",
+    "d": "none",
+    "correct": "a"
+  },
+  {
+    "question": "The judiciary interprets ______.",
+    "a": "laws",
+    "b": "weather",
+    "c": "food",
+    "d": "fashion",
+    "correct": "a"
+  },
+  {
+    "question": "The media helps to ______.",
+    "a": "hold government accountable",
+    "b": "cause division",
+    "c": "fight",
+    "d": "steal",
+    "correct": "a"
+  },
+  {
+    "question": "Good governance means ______.",
+    "a": "transparent and accountable leadership",
+    "b": "corruption",
+    "c": "bad leadership",
+    "d": "dictatorship",
+    "correct": "a"
+  },
+  {
+    "question": "A good citizen is ______.",
+    "a": "law-abiding",
+    "b": "law-breaking",
+    "c": "lazy",
+    "d": "dishonest",
+    "correct": "a"
+  },
+  {
+    "question": "Citizens can participate in government by ______.",
+    "a": "voting",
+    "b": "fighting",
+    "c": "stealing",
+    "d": "littering",
+    "correct": "a"
+  },
+  {
+    "question": "Human rights include the right to ______.",
+    "a": "education",
+    "b": "steal",
+    "c": "fight",
+    "d": "litter",
+    "correct": "a"
+  },
+  {
+    "question": "Child abuse is a violation of ______.",
+    "a": "human rights",
+    "b": "law",
+    "c": "good health",
+    "d": "education only",
+    "correct": "a"
+  },
+  {
+    "question": "Respect for the rule of law promotes ______.",
+    "a": "order",
+    "b": "chaos",
+    "c": "conflict",
+    "d": "war",
+    "correct": "a"
+  },
+  {
+    "question": "Paying taxes is a ______ of citizens.",
+    "a": "duty",
+    "b": "crime",
+    "c": "sin",
+    "d": "mistake",
+    "correct": "a"
+  },
+  {
+    "question": "Voting is a ______ right.",
+    "a": "civic",
+    "b": "criminal",
+    "c": "private",
+    "d": "family",
+    "correct": "a"
+  },
+  {
+    "question": "The police are responsible for ______.",
+    "a": "maintaining law and order",
+    "b": "cooking",
+    "c": "farming",
+    "d": "teaching",
+    "correct": "a"
+  },
+  {
+    "question": "The courts interpret ______.",
+    "a": "laws",
+    "b": "weather",
+    "c": "food",
+    "d": "fashion",
+    "correct": "a"
+  },
+  {
+    "question": "National values include ______.",
+    "a": "honesty and discipline",
+    "b": "corruption",
+    "c": "laziness",
+    "d": "stealing",
+    "correct": "a"
+  },
+  {
+    "question": "Patriotism is ______.",
+    "a": "love for one's country",
+    "b": "hate for one's country",
+    "c": "leaving one's country",
+    "d": "fighting one's country",
+    "correct": "a"
+  },
+  {
+    "question": "National consciousness means ______.",
+    "a": "awareness of one's nation",
+    "b": "ignorance",
+    "c": "hatred",
+    "d": "division",
+    "correct": "a"
+  },
+  {
+    "question": "A citizen should protect ______ property.",
+    "a": "public",
+    "b": "private only",
+    "c": "no",
+    "d": "stolen",
+    "correct": "a"
+  },
+  {
+    "question": "Democracy promotes ______.",
+    "a": "participation",
+    "b": "dictatorship",
+    "c": "one-man rule",
+    "d": "military rule",
+    "correct": "a"
+  },
+  {
+    "question": "Social justice means ______.",
+    "a": "fairness in society",
+    "b": "corruption",
+    "c": "dishonesty",
+    "d": "laziness",
+    "correct": "a"
+  },
+  {
+    "question": "A leader should be ______.",
+    "a": "accountable",
+    "b": "corrupt",
+    "c": "dishonest",
+    "d": "selfish",
+    "correct": "a"
+  },
+  {
+    "question": "Gender equality means ______.",
+    "a": "equal rights for males and females",
+    "b": "only males have rights",
+    "c": "only females have rights",
+    "d": "no rights",
+    "correct": "a"
+  },
+  {
+    "question": "Respect for elders is a ______.",
+    "a": "value",
+    "b": "crime",
+    "c": "sin",
+    "d": "mistake",
+    "correct": "a"
+  },
+  {
+    "question": "Discipline means ______.",
+    "a": "self-control",
+    "b": "laziness",
+    "c": "fighting",
+    "d": "stealing",
+    "correct": "a"
+  },
+  {
+    "question": "Integrity means ______.",
+    "a": "moral uprightness",
+    "b": "corruption",
+    "c": "dishonesty",
+    "d": "laziness",
+    "correct": "a"
+  },
+  {
+    "question": "Peaceful coexistence means ______.",
+    "a": "living together in harmony",
+    "b": "fighting",
+    "c": "conflict",
+    "d": "war",
+    "correct": "a"
+  },
+  {
+    "question": "Tolerance promotes ______.",
+    "a": "peace",
+    "b": "conflict",
+    "c": "war",
+    "d": "fighting",
+    "correct": "a"
+  },
+  {
+    "question": "The family is the ______ unit of society.",
+    "a": "basic",
+    "b": "largest",
+    "c": "smallest",
+    "d": "highest",
+    "correct": "a"
+  },
+  {
+    "question": "National unity is important for ______.",
+    "a": "development",
+    "b": "conflict",
+    "c": "war",
+    "d": "poverty",
+    "correct": "a"
+  },
+  {
+    "type": "theory",
+    "question": "Define fundamental human rights and list five examples."
+  },
+  {
+    "type": "theory",
+    "question": "Explain three causes of corruption in Nigeria."
+  },
+  {
+    "type": "theory",
+    "question": "State five duties of a citizen."
+  },
+  {
+    "type": "caseStudy",
+    "question": "A local government official diverted funds meant for building a science laboratory. (a) What offence has been committed? (b) State two agencies that can investigate this offence.",
+    "answer": "(a) Corruption/embezzlement of public funds. (b) EFCC and ICPC."
+  }
+];
+
 Object.keys(sssQuestionBank).forEach(function (className) {
     questionBank[className] = Object.assign(questionBank[className] || {}, sssQuestionBank[className]);
 });
