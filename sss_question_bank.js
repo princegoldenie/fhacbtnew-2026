@@ -10027,11 +10027,6 @@ const sssQuestionBank = {
         "correct": "a"
       },
       {
-        "type": "caseStudy",
-        "question": "A student wants to calculate the total and average of his test scores using a spreadsheet.",
-        "answer": "· (a) Formula to add scores in cells A1 to A5 (½ mark) — Answer: =SUM(A1:A5) · (b) Formula to find the average (½ mark) — Answer: =AVERAGE(A1:A5)"
-      },
-      {
         "type": "theory",
         "question": "Convert the following decimal numbers to binary and vice versa: (a) 45₁₀ (b) 1101₂ (c) 100₁₀ (d) 10110₂.",
         "answer": ""
