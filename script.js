@@ -28,7 +28,9 @@ const seniorSubjects = [
 "Agriculture",
 "Mathematics",
 "Further Maths",
-"English Language"
+"English Language",
+"Nigerian History",
+"Geography"
 
 ];
 
