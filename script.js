@@ -847,8 +847,6 @@ function finishExam() {
     }).catch(function (error) {
         console.log("Google Sheets submission error:", error);
     });
-
-    saveResult();
     window.location.href = "result.html";
 }
 
