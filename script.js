@@ -810,6 +810,31 @@ function continueToTheory() {
     window.location.href = "theory.html";
 }
 
+function cleanTheoryText(value) {
+    return String(value || "")
+        .replace(/<\\s*PAGE[^>]*>/gi, "")
+        .replace(/^\\s*\\d+\\.\\s*/, "")
+        .replace(/^\\s*Case Study:\\s*/i, "")
+        .replace(/\\s*Marking guide:[\\s\\S]*$/i, "")
+        .replace(/\\(\\s*[\\d½¼⅓⅕]+\\s*marks?\\s*\\)/gi, "")
+        .trim();
+}
+
+function extractCaseStudyQuestions(answerText) {
+    const source = String(answerText || "").replace(/<\\s*PAGE[^>]*>/gi, " ");
+    const parts = [];
+    const pattern = /(?:·\\s*)?\\(([a-z])\\)\\s*([\\s\\S]*?)\\s*—\\s*Answer:/gi;
+    let match;
+    while ((match = pattern.exec(source)) !== null) {
+        const prompt = match[2]
+            .replace(/\\(\\s*[\\d½¼⅓⅕]+\\s*marks?\\s*\\)/gi, "")
+            .replace(/\\s+/g, " ")
+            .trim();
+        if (prompt) parts.push({ label: match[1].toUpperCase(), text: prompt });
+    }
+    return parts;
+}
+
 function loadTheory() {
     const bank = (typeof questionBank !== "undefined" &&
         questionBank[localStorage.getItem("class")] &&
@@ -826,10 +851,31 @@ function loadTheory() {
     if (!theoryQuestions.length) {
         if (empty) empty.style.display = "block";
     } else {
-        list.innerHTML = theoryQuestions.map(function (q, index) {
-            const heading = q.type === "caseStudy" ? "Case Study" : "Theory Question";
-            return '<article class="theory-question"><h3>' + heading + ' ' + (index + 1) +
-                '</h3><p>' + escapeHTML(q.question || "") + '</p></article>';
+        let theoryNumber = 0;
+        let caseNumber = 0;
+        list.innerHTML = theoryQuestions.map(function (q) {
+            const isCase = q.type === "caseStudy";
+            const heading = isCase
+                ? "Case Study " + (++caseNumber)
+                : "Theory Question " + (++theoryNumber);
+            const marks = isCase ? 4 : 3;
+            const questionText = cleanTheoryText(q.question);
+            let body = '<p class="theory-prompt">' + escapeHTML(questionText) + '</p>';
+
+            if (isCase) {
+                const subQuestions = extractCaseStudyQuestions(q.answer);
+                if (subQuestions.length) {
+                    body += '<ol class="case-study-parts">' + subQuestions.map(function (part) {
+                        return '<li><strong>(' + part.label.toLowerCase() + ')</strong> ' +
+                            escapeHTML(part.text) + '</li>';
+                    }).join("") + '</ol>';
+                }
+            }
+
+            return '<article class="theory-question ' + (isCase ? 'case-study-question' : 'written-theory-question') + '">' +
+                '<div class="theory-question-heading"><h3>' + heading + '</h3>' +
+                '<span class="theory-marks">' + marks + ' Marks</span></div>' +
+                body + '</article>';
         }).join("");
     }
 
