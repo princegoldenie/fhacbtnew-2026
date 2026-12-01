@@ -10049,24 +10049,2332 @@ const sssQuestionBank = {
     ]
   },
   "SS 3": {
+    "CRS": [
+        {
+            "question": "Jesus taught His disciples to pray the ______ prayer.",
+            "a": "Lord's",
+            "b": "only",
+            "c": "special",
+            "d": "secret",
+            "correct": "a"
+        },
+        {
+            "question": "\"Our Father who art in heaven\" is the beginning of the ______.",
+            "a": "Lord's Prayer",
+            "b": "Ten Commandments",
+            "c": "Beatitudes",
+            "d": "Psalms",
+            "correct": "a"
+        },
+        {
+            "question": "Jesus taught that prayer should be ______.",
+            "a": "sincere",
+            "b": "showy",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Faith is ______.",
+            "a": "belief and trust in God",
+            "b": "doubt",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Jesus taught that faith can ______.",
+            "a": "move mountains",
+            "b": "do nothing",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The death of Jesus Christ was by ______.",
+            "a": "crucifixion",
+            "b": "stoning",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Jesus was crucified at ______.",
+            "a": "Calvary",
+            "b": "Bethlehem",
+            "c": "Nazareth",
+            "d": "Jericho",
+            "correct": "a"
+        },
+        {
+            "question": "Jesus died for the ______ of mankind.",
+            "a": "sins",
+            "b": "wealth",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The resurrection of Jesus occurred on the ______ day.",
+            "a": "third",
+            "b": "first",
+            "c": "second",
+            "d": "fourth",
+            "correct": "a"
+        },
+        {
+            "question": "The resurrection is celebrated at ______.",
+            "a": "Easter",
+            "b": "Christmas",
+            "c": "Lent",
+            "d": "Advent",
+            "correct": "a"
+        },
+        {
+            "question": "The resurrection shows Jesus' victory over ______.",
+            "a": "death",
+            "b": "wealth",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The Great Commission commands believers to ______.",
+            "a": "make disciples of all nations",
+            "b": "stay home",
+            "c": "fight",
+            "d": "steal",
+            "correct": "a"
+        },
+        {
+            "question": "The Great Commission is found in ______.",
+            "a": "Matthew 28",
+            "b": "Genesis 1",
+            "c": "Exodus 20",
+            "d": "Psalms 23",
+            "correct": "a"
+        },
+        {
+            "question": "The Holy Spirit descended on the disciples at ______.",
+            "a": "Pentecost",
+            "b": "Easter",
+            "c": "Christmas",
+            "d": "Lent",
+            "correct": "a"
+        },
+        {
+            "question": "Pentecost is celebrated ______ days after Easter.",
+            "a": "50",
+            "b": "40",
+            "c": "30",
+            "d": "10",
+            "correct": "a"
+        },
+        {
+            "question": "The Holy Spirit gives ______.",
+            "a": "power and gifts",
+            "b": "only power",
+            "c": "only gifts",
+            "d": "nothing",
+            "correct": "a"
+        },
+        {
+            "question": "Paul's missionary journeys spread ______.",
+            "a": "Christianity",
+            "b": "Judaism",
+            "c": "Islam",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Paul was converted on the road to ______.",
+            "a": "Damascus",
+            "b": "Jerusalem",
+            "c": "Rome",
+            "d": "Athens",
+            "correct": "a"
+        },
+        {
+            "question": "Paul became known as ______.",
+            "a": "Paul",
+            "b": "Peter",
+            "c": "John",
+            "d": "Stephen",
+            "correct": "a"
+        },
+        {
+            "question": "Christian living in society involves ______.",
+            "a": "love and service",
+            "b": "fighting",
+            "c": "stealing",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Christians are called to be ______.",
+            "a": "salt and light",
+            "b": "rich",
+            "c": "powerful",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Persecution of early Christians was ______.",
+            "a": "severe",
+            "b": "mild",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The first Christian martyr was ______.",
+            "a": "Stephen",
+            "b": "Peter",
+            "c": "Paul",
+            "d": "John",
+            "correct": "a"
+        },
+        {
+            "question": "Persecution helped to ______ the church.",
+            "a": "spread",
+            "b": "destroy",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Jesus taught His disciples to pray the ______ prayer.",
+            "a": "Lord's",
+            "b": "only",
+            "c": "special",
+            "d": "secret",
+            "correct": "a"
+        },
+        {
+            "question": "\"Our Father who art in heaven\" is the beginning of the ______.",
+            "a": "Lord's Prayer",
+            "b": "Ten Commandments",
+            "c": "Beatitudes",
+            "d": "Psalms",
+            "correct": "a"
+        },
+        {
+            "question": "Jesus taught that prayer should be ______.",
+            "a": "sincere",
+            "b": "showy",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Faith is ______.",
+            "a": "belief and trust in God",
+            "b": "doubt",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Jesus taught that faith can ______.",
+            "a": "move mountains",
+            "b": "do nothing",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The death of Jesus Christ was by ______.",
+            "a": "crucifixion",
+            "b": "stoning",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Jesus was crucified at ______.",
+            "a": "Calvary",
+            "b": "Bethlehem",
+            "c": "Nazareth",
+            "d": "Jericho",
+            "correct": "a"
+        },
+        {
+            "question": "Jesus died for the ______ of mankind.",
+            "a": "sins",
+            "b": "wealth",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The resurrection of Jesus occurred on the ______ day.",
+            "a": "third",
+            "b": "first",
+            "c": "second",
+            "d": "fourth",
+            "correct": "a"
+        },
+        {
+            "question": "The resurrection is celebrated at ______.",
+            "a": "Easter",
+            "b": "Christmas",
+            "c": "Lent",
+            "d": "Advent",
+            "correct": "a"
+        },
+        {
+            "question": "The resurrection shows Jesus' victory over ______.",
+            "a": "death",
+            "b": "wealth",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The Great Commission commands believers to ______.",
+            "a": "make disciples of all nations",
+            "b": "stay home",
+            "c": "fight",
+            "d": "steal",
+            "correct": "a"
+        },
+        {
+            "question": "The Great Commission is found in ______.",
+            "a": "Matthew 28",
+            "b": "Genesis 1",
+            "c": "Exodus 20",
+            "d": "Psalms 23",
+            "correct": "a"
+        },
+        {
+            "question": "The Holy Spirit descended on the disciples at ______.",
+            "a": "Pentecost",
+            "b": "Easter",
+            "c": "Christmas",
+            "d": "Lent",
+            "correct": "a"
+        },
+        {
+            "question": "Pentecost is celebrated ______ days after Easter.",
+            "a": "50",
+            "b": "40",
+            "c": "30",
+            "d": "10",
+            "correct": "a"
+        },
+        {
+            "question": "The Holy Spirit gives ______.",
+            "a": "power and gifts",
+            "b": "only power",
+            "c": "only gifts",
+            "d": "nothing",
+            "correct": "a"
+        },
+        {
+            "question": "Paul's missionary journeys spread ______.",
+            "a": "Christianity",
+            "b": "Judaism",
+            "c": "Islam",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Paul was converted on the road to ______.",
+            "a": "Damascus",
+            "b": "Jerusalem",
+            "c": "Rome",
+            "d": "Athens",
+            "correct": "a"
+        },
+        {
+            "question": "Paul became known as ______.",
+            "a": "Paul",
+            "b": "Peter",
+            "c": "John",
+            "d": "Stephen",
+            "correct": "a"
+        },
+        {
+            "question": "Christian living in society involves ______.",
+            "a": "love and service",
+            "b": "fighting",
+            "c": "stealing",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Christians are called to be ______.",
+            "a": "salt and light",
+            "b": "rich",
+            "c": "powerful",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Persecution of early Christians was ______.",
+            "a": "severe",
+            "b": "mild",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "type": "theory",
+            "question": "Narrate the death and resurrection of Jesus Christ.",
+            "answer": ""
+        },
+        {
+            "type": "theory",
+            "question": "Explain the Great Commission.",
+            "answer": ""
+        },
+        {
+            "type": "theory",
+            "question": "List five lessons from the teachings of Jesus on prayer and faith.",
+            "answer": ""
+        },
+        {
+            "type": "caseStudy",
+            "question": "A student is being bullied in school and wants to retaliate.",
+            "answer": "(a) What teaching of Jesus applies? — Love your enemies / turn the other cheek / forgive others. (b) State two Christian responses. — Forgive the bully; report to a teacher rather than fight."
+        }
+    ],
+    "Nigerian History": [
+        {
+            "question": "The Nigerian independence movement fought for ______.",
+            "a": "independence",
+            "b": "colonial rule",
+            "c": "slavery",
+            "d": "war",
+            "correct": "a"
+        },
+        {
+            "question": "Nigeria gained independence in ______.",
+            "a": "1960",
+            "b": "1963",
+            "c": "1970",
+            "d": "1950",
+            "correct": "a"
+        },
+        {
+            "question": "The first Prime Minister of Nigeria was ______.",
+            "a": "Tafawa Balewa",
+            "b": "Nnamdi Azikiwe",
+            "c": "Obafemi Awolowo",
+            "d": "Ahmadu Bello",
+            "correct": "a"
+        },
+        {
+            "question": "The First Republic was from ______.",
+            "a": "1960–1966",
+            "b": "1970–1979",
+            "c": "1980–1990",
+            "d": "1999–2007",
+            "correct": "a"
+        },
+        {
+            "question": "Military rule in Nigeria began in ______.",
+            "a": "1966",
+            "b": "1960",
+            "c": "1963",
+            "d": "1979",
+            "correct": "a"
+        },
+        {
+            "question": "The first military coup in Nigeria was in ______.",
+            "a": "1966",
+            "b": "1970",
+            "c": "1975",
+            "d": "1980",
+            "correct": "a"
+        },
+        {
+            "question": "The Nigerian Civil War occurred in ______.",
+            "a": "1967–1970",
+            "b": "1960–1963",
+            "c": "1970–1979",
+            "d": "1990–1999",
+            "correct": "a"
+        },
+        {
+            "question": "The Nigerian Civil War was also called the ______ War.",
+            "a": "Biafra",
+            "b": "World",
+            "c": "Cold",
+            "d": "Gulf",
+            "correct": "a"
+        },
+        {
+            "question": "The civil war ended in ______.",
+            "a": "1970",
+            "b": "1967",
+            "c": "1960",
+            "d": "1979",
+            "correct": "a"
+        },
+        {
+            "question": "Post-civil war reconstruction involved ______.",
+            "a": "rebuilding infrastructure",
+            "b": "destruction",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Reconstruction was helped by ______.",
+            "a": "the \"3Rs\" policy",
+            "b": "war",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The \"3Rs\" stand for ______.",
+            "a": "Reconstruction, Rehabilitation and Reconciliation",
+            "b": "only Reconstruction",
+            "c": "only Rehabilitation",
+            "d": "only Reconciliation",
+            "correct": "a"
+        },
+        {
+            "question": "Nigeria returned to civilian rule in ______.",
+            "a": "1979",
+            "b": "1960",
+            "c": "1966",
+            "d": "1983",
+            "correct": "a"
+        },
+        {
+            "question": "The Second Republic was from ______.",
+            "a": "1979–1983",
+            "b": "1960–1966",
+            "c": "1999–2007",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Nigeria returned to democracy in ______.",
+            "a": "1999",
+            "b": "1989",
+            "c": "1993",
+            "d": "2003",
+            "correct": "a"
+        },
+        {
+            "question": "The Fourth Republic began in ______.",
+            "a": "1999",
+            "b": "1989",
+            "c": "1993",
+            "d": "2003",
+            "correct": "a"
+        },
+        {
+            "question": "Nigeria is a member of ______.",
+            "a": "AU, UN and ECOWAS",
+            "b": "NATO",
+            "c": "EU",
+            "d": "ASEAN",
+            "correct": "a"
+        },
+        {
+            "question": "ECOWAS stands for ______.",
+            "a": "Economic Community of West African States",
+            "b": "East Coast of West Africa",
+            "c": "Economic Control of West Africa",
+            "d": "European Community of West Africa",
+            "correct": "a"
+        },
+        {
+            "question": "The AU stands for ______.",
+            "a": "African Union",
+            "b": "American Union",
+            "c": "Asian Union",
+            "d": "Atlantic Union",
+            "correct": "a"
+        },
+        {
+            "question": "The UN stands for ______.",
+            "a": "United Nations",
+            "b": "United Nigeria",
+            "c": "Universal Nations",
+            "d": "Union of Nations",
+            "correct": "a"
+        },
+        {
+            "question": "The Nigerian independence movement fought for ______.",
+            "a": "independence",
+            "b": "colonial rule",
+            "c": "slavery",
+            "d": "war",
+            "correct": "a"
+        },
+        {
+            "question": "Nigeria gained independence in ______.",
+            "a": "1960",
+            "b": "1963",
+            "c": "1970",
+            "d": "1950",
+            "correct": "a"
+        },
+        {
+            "question": "The first Prime Minister of Nigeria was ______.",
+            "a": "Tafawa Balewa",
+            "b": "Nnamdi Azikiwe",
+            "c": "Obafemi Awolowo",
+            "d": "Ahmadu Bello",
+            "correct": "a"
+        },
+        {
+            "question": "The First Republic was from ______.",
+            "a": "1960–1966",
+            "b": "1970–1979",
+            "c": "1980–1990",
+            "d": "1999–2007",
+            "correct": "a"
+        },
+        {
+            "question": "Military rule in Nigeria began in ______.",
+            "a": "1966",
+            "b": "1960",
+            "c": "1963",
+            "d": "1979",
+            "correct": "a"
+        },
+        {
+            "question": "The first military coup in Nigeria was in ______.",
+            "a": "1966",
+            "b": "1970",
+            "c": "1975",
+            "d": "1980",
+            "correct": "a"
+        },
+        {
+            "question": "The Nigerian Civil War occurred in ______.",
+            "a": "1967–1970",
+            "b": "1960–1963",
+            "c": "1970–1979",
+            "d": "1990–1999",
+            "correct": "a"
+        },
+        {
+            "question": "The Nigerian Civil War was also called the ______ War.",
+            "a": "Biafra",
+            "b": "World",
+            "c": "Cold",
+            "d": "Gulf",
+            "correct": "a"
+        },
+        {
+            "question": "The civil war ended in ______.",
+            "a": "1970",
+            "b": "1967",
+            "c": "1960",
+            "d": "1979",
+            "correct": "a"
+        },
+        {
+            "question": "Post-civil war reconstruction involved ______.",
+            "a": "rebuilding infrastructure",
+            "b": "destruction",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Reconstruction was helped by ______.",
+            "a": "the \"3Rs\" policy",
+            "b": "war",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The \"3Rs\" stand for ______.",
+            "a": "Reconstruction, Rehabilitation and Reconciliation",
+            "b": "only Reconstruction",
+            "c": "only Rehabilitation",
+            "d": "only Reconciliation",
+            "correct": "a"
+        },
+        {
+            "question": "Nigeria returned to civilian rule in ______.",
+            "a": "1979",
+            "b": "1960",
+            "c": "1966",
+            "d": "1983",
+            "correct": "a"
+        },
+        {
+            "question": "The Second Republic was from ______.",
+            "a": "1979–1983",
+            "b": "1960–1966",
+            "c": "1999–2007",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Nigeria returned to democracy in ______.",
+            "a": "1999",
+            "b": "1989",
+            "c": "1993",
+            "d": "2003",
+            "correct": "a"
+        },
+        {
+            "question": "The Fourth Republic began in ______.",
+            "a": "1999",
+            "b": "1989",
+            "c": "1993",
+            "d": "2003",
+            "correct": "a"
+        },
+        {
+            "question": "Nigeria is a member of ______.",
+            "a": "AU, UN and ECOWAS",
+            "b": "NATO",
+            "c": "EU",
+            "d": "ASEAN",
+            "correct": "a"
+        },
+        {
+            "question": "ECOWAS stands for ______.",
+            "a": "Economic Community of West African States",
+            "b": "East Coast of West Africa",
+            "c": "Economic Control of West Africa",
+            "d": "European Community of West Africa",
+            "correct": "a"
+        },
+        {
+            "question": "The AU stands for ______.",
+            "a": "African Union",
+            "b": "American Union",
+            "c": "Asian Union",
+            "d": "Atlantic Union",
+            "correct": "a"
+        },
+        {
+            "question": "The UN stands for ______.",
+            "a": "United Nations",
+            "b": "United Nigeria",
+            "c": "Universal Nations",
+            "d": "Union of Nations",
+            "correct": "a"
+        },
+        {
+            "question": "The Nigerian independence movement fought for ______.",
+            "a": "independence",
+            "b": "colonial rule",
+            "c": "slavery",
+            "d": "war",
+            "correct": "a"
+        },
+        {
+            "question": "Nigeria gained independence in ______.",
+            "a": "1960",
+            "b": "1963",
+            "c": "1970",
+            "d": "1950",
+            "correct": "a"
+        },
+        {
+            "question": "The first Prime Minister of Nigeria was ______.",
+            "a": "Tafawa Balewa",
+            "b": "Nnamdi Azikiwe",
+            "c": "Obafemi Awolowo",
+            "d": "Ahmadu Bello",
+            "correct": "a"
+        },
+        {
+            "question": "The First Republic was from ______.",
+            "a": "1960–1966",
+            "b": "1970–1979",
+            "c": "1980–1990",
+            "d": "1999–2007",
+            "correct": "a"
+        },
+        {
+            "question": "Military rule in Nigeria began in ______.",
+            "a": "1966",
+            "b": "1960",
+            "c": "1963",
+            "d": "1979",
+            "correct": "a"
+        },
+        {
+            "question": "The first military coup in Nigeria was in ______.",
+            "a": "1966",
+            "b": "1970",
+            "c": "1975",
+            "d": "1980",
+            "correct": "a"
+        },
+        {
+            "type": "theory",
+            "question": "Discuss the Nigerian independence movement.",
+            "answer": ""
+        },
+        {
+            "type": "theory",
+            "question": "Explain the causes and effects of the Nigerian Civil War.",
+            "answer": ""
+        },
+        {
+            "type": "theory",
+            "question": "List five international organisations Nigeria belongs to and state one benefit of membership.",
+            "answer": ""
+        },
+        {
+            "type": "caseStudy",
+            "question": "Nigeria became a member of ECOWAS in 1975.",
+            "answer": "(a) What does ECOWAS stand for? — Economic Community of West African States. (b) State two benefits of membership. — Free movement of goods/people; regional trade and cooperation."
+        }
+    ],
+    "Commerce": [
+        {
+            "question": "A sole proprietorship is owned by ______ person(s).",
+            "a": "one",
+            "b": "two",
+            "c": "three",
+            "d": "four",
+            "correct": "a"
+        },
+        {
+            "question": "A sole proprietorship has ______ liability.",
+            "a": "unlimited",
+            "b": "limited",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "A partnership is owned by ______ persons.",
+            "a": "two or more",
+            "b": "one",
+            "c": "zero",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Types of partnership include ______.",
+            "a": "general and limited",
+            "b": "only general",
+            "c": "only limited",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A joint-stock company is owned by ______.",
+            "a": "shareholders",
+            "b": "one person",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Types of companies include ______.",
+            "a": "private and public",
+            "b": "only private",
+            "c": "only public",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A public enterprise is owned by ______.",
+            "a": "the government",
+            "b": "individuals",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Sources of business finance include ______.",
+            "a": "loans and shares",
+            "b": "only loans",
+            "c": "only shares",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Insurance provides ______.",
+            "a": "protection against risk",
+            "b": "food",
+            "c": "clothes",
+            "d": "cars",
+            "correct": "a"
+        },
+        {
+            "question": "Principles of insurance include ______.",
+            "a": "indemnity and insurable interest",
+            "b": "only indemnity",
+            "c": "only insurable interest",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "The money market deals in ______.",
+            "a": "short-term funds",
+            "b": "long-term funds",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The capital market deals in ______.",
+            "a": "long-term funds",
+            "b": "short-term funds",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The stock exchange is a market for ______.",
+            "a": "shares and stocks",
+            "b": "food",
+            "c": "clothes",
+            "d": "cars",
+            "correct": "a"
+        },
+        {
+            "question": "Globalization is the ______ of economies.",
+            "a": "integration",
+            "b": "separation",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Globalization affects commerce by ______.",
+            "a": "increasing trade",
+            "b": "reducing trade",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "A sole proprietorship is owned by ______ person(s).",
+            "a": "one",
+            "b": "two",
+            "c": "three",
+            "d": "four",
+            "correct": "a"
+        },
+        {
+            "question": "A sole proprietorship has ______ liability.",
+            "a": "unlimited",
+            "b": "limited",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "A partnership is owned by ______ persons.",
+            "a": "two or more",
+            "b": "one",
+            "c": "zero",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Types of partnership include ______.",
+            "a": "general and limited",
+            "b": "only general",
+            "c": "only limited",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A joint-stock company is owned by ______.",
+            "a": "shareholders",
+            "b": "one person",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Types of companies include ______.",
+            "a": "private and public",
+            "b": "only private",
+            "c": "only public",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A public enterprise is owned by ______.",
+            "a": "the government",
+            "b": "individuals",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Sources of business finance include ______.",
+            "a": "loans and shares",
+            "b": "only loans",
+            "c": "only shares",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Insurance provides ______.",
+            "a": "protection against risk",
+            "b": "food",
+            "c": "clothes",
+            "d": "cars",
+            "correct": "a"
+        },
+        {
+            "question": "Principles of insurance include ______.",
+            "a": "indemnity and insurable interest",
+            "b": "only indemnity",
+            "c": "only insurable interest",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "The money market deals in ______.",
+            "a": "short-term funds",
+            "b": "long-term funds",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The capital market deals in ______.",
+            "a": "long-term funds",
+            "b": "short-term funds",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The stock exchange is a market for ______.",
+            "a": "shares and stocks",
+            "b": "food",
+            "c": "clothes",
+            "d": "cars",
+            "correct": "a"
+        },
+        {
+            "question": "Globalization is the ______ of economies.",
+            "a": "integration",
+            "b": "separation",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Globalization affects commerce by ______.",
+            "a": "increasing trade",
+            "b": "reducing trade",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "A sole proprietorship is owned by ______ person(s).",
+            "a": "one",
+            "b": "two",
+            "c": "three",
+            "d": "four",
+            "correct": "a"
+        },
+        {
+            "question": "A sole proprietorship has ______ liability.",
+            "a": "unlimited",
+            "b": "limited",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "A partnership is owned by ______ persons.",
+            "a": "two or more",
+            "b": "one",
+            "c": "zero",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Types of partnership include ______.",
+            "a": "general and limited",
+            "b": "only general",
+            "c": "only limited",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A joint-stock company is owned by ______.",
+            "a": "shareholders",
+            "b": "one person",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Types of companies include ______.",
+            "a": "private and public",
+            "b": "only private",
+            "c": "only public",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A public enterprise is owned by ______.",
+            "a": "the government",
+            "b": "individuals",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Sources of business finance include ______.",
+            "a": "loans and shares",
+            "b": "only loans",
+            "c": "only shares",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Insurance provides ______.",
+            "a": "protection against risk",
+            "b": "food",
+            "c": "clothes",
+            "d": "cars",
+            "correct": "a"
+        },
+        {
+            "question": "Principles of insurance include ______.",
+            "a": "indemnity and insurable interest",
+            "b": "only indemnity",
+            "c": "only insurable interest",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "The money market deals in ______.",
+            "a": "short-term funds",
+            "b": "long-term funds",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The capital market deals in ______.",
+            "a": "long-term funds",
+            "b": "short-term funds",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The stock exchange is a market for ______.",
+            "a": "shares and stocks",
+            "b": "food",
+            "c": "clothes",
+            "d": "cars",
+            "correct": "a"
+        },
+        {
+            "question": "Globalization is the ______ of economies.",
+            "a": "integration",
+            "b": "separation",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Globalization affects commerce by ______.",
+            "a": "increasing trade",
+            "b": "reducing trade",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "A sole proprietorship is owned by ______ person(s).",
+            "a": "one",
+            "b": "two",
+            "c": "three",
+            "d": "four",
+            "correct": "a"
+        },
+        {
+            "type": "theory",
+            "question": "Differentiate between a sole proprietorship and a partnership.",
+            "answer": ""
+        },
+        {
+            "type": "theory",
+            "question": "Explain the difference between the money market and the capital market.",
+            "answer": ""
+        },
+        {
+            "type": "theory",
+            "question": "State five sources of business finance.",
+            "answer": ""
+        },
+        {
+            "type": "caseStudy",
+            "question": "A young entrepreneur wants to start a small business selling snacks.",
+            "answer": "(a) What form of business ownership is best? — Sole proprietorship. (b) State two sources of capital. — Personal savings; loan from family/bank."
+        }
+    ],
+    "Marketing": [
+        {
+            "question": "Marketing is the ______ of goods and services to consumers.",
+            "a": "distribution and promotion",
+            "b": "production only",
+            "c": "consumption only",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "The nature of marketing includes ______.",
+            "a": "product, price, place and promotion",
+            "b": "only product",
+            "c": "only price",
+            "d": "only place",
+            "correct": "a"
+        },
+        {
+            "question": "Product refers to ______.",
+            "a": "goods or services offered for sale",
+            "b": "only goods",
+            "c": "only services",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Price is the ______ of a product.",
+            "a": "amount charged",
+            "b": "colour",
+            "c": "size",
+            "d": "shape",
+            "correct": "a"
+        },
+        {
+            "question": "Place refers to ______.",
+            "a": "where the product is sold",
+            "b": "the colour",
+            "c": "the size",
+            "d": "the shape",
+            "correct": "a"
+        },
+        {
+            "question": "Promotion refers to ______.",
+            "a": "activities to increase sales",
+            "b": "reducing price only",
+            "c": "none",
+            "d": "only advertising",
+            "correct": "a"
+        },
+        {
+            "question": "Consumer behaviour is the study of ______.",
+            "a": "how consumers buy",
+            "b": "only what consumers buy",
+            "c": "only when they buy",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Market research helps to ______.",
+            "a": "understand consumers",
+            "b": "fight",
+            "c": "steal",
+            "d": "litter",
+            "correct": "a"
+        },
+        {
+            "question": "Branding is the ______ of a product.",
+            "a": "name or symbol",
+            "b": "colour only",
+            "c": "size only",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Packaging protects ______.",
+            "a": "products",
+            "b": "only consumers",
+            "c": "only sellers",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Digital marketing uses ______.",
+            "a": "the internet",
+            "b": "only TV",
+            "c": "only radio",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Emerging trends in marketing include ______.",
+            "a": "digital marketing",
+            "b": "only traditional marketing",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Marketing is the ______ of goods and services to consumers.",
+            "a": "distribution and promotion",
+            "b": "production only",
+            "c": "consumption only",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "The nature of marketing includes ______.",
+            "a": "product, price, place and promotion",
+            "b": "only product",
+            "c": "only price",
+            "d": "only place",
+            "correct": "a"
+        },
+        {
+            "question": "Product refers to ______.",
+            "a": "goods or services offered for sale",
+            "b": "only goods",
+            "c": "only services",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Price is the ______ of a product.",
+            "a": "amount charged",
+            "b": "colour",
+            "c": "size",
+            "d": "shape",
+            "correct": "a"
+        },
+        {
+            "question": "Place refers to ______.",
+            "a": "where the product is sold",
+            "b": "the colour",
+            "c": "the size",
+            "d": "the shape",
+            "correct": "a"
+        },
+        {
+            "question": "Promotion refers to ______.",
+            "a": "activities to increase sales",
+            "b": "reducing price only",
+            "c": "none",
+            "d": "only advertising",
+            "correct": "a"
+        },
+        {
+            "question": "Consumer behaviour is the study of ______.",
+            "a": "how consumers buy",
+            "b": "only what consumers buy",
+            "c": "only when they buy",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Market research helps to ______.",
+            "a": "understand consumers",
+            "b": "fight",
+            "c": "steal",
+            "d": "litter",
+            "correct": "a"
+        },
+        {
+            "question": "Branding is the ______ of a product.",
+            "a": "name or symbol",
+            "b": "colour only",
+            "c": "size only",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Packaging protects ______.",
+            "a": "products",
+            "b": "only consumers",
+            "c": "only sellers",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Digital marketing uses ______.",
+            "a": "the internet",
+            "b": "only TV",
+            "c": "only radio",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Emerging trends in marketing include ______.",
+            "a": "digital marketing",
+            "b": "only traditional marketing",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Marketing is the ______ of goods and services to consumers.",
+            "a": "distribution and promotion",
+            "b": "production only",
+            "c": "consumption only",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "The nature of marketing includes ______.",
+            "a": "product, price, place and promotion",
+            "b": "only product",
+            "c": "only price",
+            "d": "only place",
+            "correct": "a"
+        },
+        {
+            "question": "Product refers to ______.",
+            "a": "goods or services offered for sale",
+            "b": "only goods",
+            "c": "only services",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Price is the ______ of a product.",
+            "a": "amount charged",
+            "b": "colour",
+            "c": "size",
+            "d": "shape",
+            "correct": "a"
+        },
+        {
+            "question": "Place refers to ______.",
+            "a": "where the product is sold",
+            "b": "the colour",
+            "c": "the size",
+            "d": "the shape",
+            "correct": "a"
+        },
+        {
+            "question": "Promotion refers to ______.",
+            "a": "activities to increase sales",
+            "b": "reducing price only",
+            "c": "none",
+            "d": "only advertising",
+            "correct": "a"
+        },
+        {
+            "question": "Consumer behaviour is the study of ______.",
+            "a": "how consumers buy",
+            "b": "only what consumers buy",
+            "c": "only when they buy",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Market research helps to ______.",
+            "a": "understand consumers",
+            "b": "fight",
+            "c": "steal",
+            "d": "litter",
+            "correct": "a"
+        },
+        {
+            "question": "Branding is the ______ of a product.",
+            "a": "name or symbol",
+            "b": "colour only",
+            "c": "size only",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Packaging protects ______.",
+            "a": "products",
+            "b": "only consumers",
+            "c": "only sellers",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Digital marketing uses ______.",
+            "a": "the internet",
+            "b": "only TV",
+            "c": "only radio",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Emerging trends in marketing include ______.",
+            "a": "digital marketing",
+            "b": "only traditional marketing",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Marketing is the ______ of goods and services to consumers.",
+            "a": "distribution and promotion",
+            "b": "production only",
+            "c": "consumption only",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "The nature of marketing includes ______.",
+            "a": "product, price, place and promotion",
+            "b": "only product",
+            "c": "only price",
+            "d": "only place",
+            "correct": "a"
+        },
+        {
+            "question": "Product refers to ______.",
+            "a": "goods or services offered for sale",
+            "b": "only goods",
+            "c": "only services",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Price is the ______ of a product.",
+            "a": "amount charged",
+            "b": "colour",
+            "c": "size",
+            "d": "shape",
+            "correct": "a"
+        },
+        {
+            "question": "Place refers to ______.",
+            "a": "where the product is sold",
+            "b": "the colour",
+            "c": "the size",
+            "d": "the shape",
+            "correct": "a"
+        },
+        {
+            "question": "Promotion refers to ______.",
+            "a": "activities to increase sales",
+            "b": "reducing price only",
+            "c": "none",
+            "d": "only advertising",
+            "correct": "a"
+        },
+        {
+            "question": "Consumer behaviour is the study of ______.",
+            "a": "how consumers buy",
+            "b": "only what consumers buy",
+            "c": "only when they buy",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Market research helps to ______.",
+            "a": "understand consumers",
+            "b": "fight",
+            "c": "steal",
+            "d": "litter",
+            "correct": "a"
+        },
+        {
+            "question": "Branding is the ______ of a product.",
+            "a": "name or symbol",
+            "b": "colour only",
+            "c": "size only",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Packaging protects ______.",
+            "a": "products",
+            "b": "only consumers",
+            "c": "only sellers",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "type": "theory",
+            "question": "Define marketing and state its nature.",
+            "answer": ""
+        },
+        {
+            "type": "theory",
+            "question": "Explain the difference between branding and packaging.",
+            "answer": ""
+        },
+        {
+            "type": "theory",
+            "question": "State five emerging trends in marketing.",
+            "answer": ""
+        },
+        {
+            "type": "caseStudy",
+            "question": "A company wants to launch a new soft drink in Nigeria.",
+            "answer": "(a) List the four Ps. — Product, price, place, promotion. (b) State two ways to promote the drink. — Radio/TV advertising; sales promotions/discounts."
+        }
+    ],
+    "Geography": [
+        {
+            "question": "World population distribution is ______.",
+            "a": "even",
+            "b": "uneven",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Factors affecting population distribution include ______.",
+            "a": "only climate",
+            "b": "climate and relief",
+            "c": "only relief",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Population theories include ______.",
+            "a": "only Malthusian",
+            "b": "Malthusian theory",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "The Malthusian theory states that population grows ______.",
+            "a": "arithmetically",
+            "b": "geometrically",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Settlement geography studies ______.",
+            "a": "only rural settlements",
+            "b": "types of settlements",
+            "c": "only urban settlements",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Types of settlements include ______.",
+            "a": "only rural",
+            "b": "rural and urban",
+            "c": "only urban",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Urbanization is the ______ of urban areas.",
+            "a": "decline",
+            "b": "growth",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Causes of urbanization include ______.",
+            "a": "only migration",
+            "b": "rural-urban migration",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Effects of urbanization include ______.",
+            "a": "only overcrowding",
+            "b": "overcrowding and pollution",
+            "c": "only pollution",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Transport and communication are ______.",
+            "a": "not important",
+            "b": "important for development",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Modes of transport include ______.",
+            "a": "only road",
+            "b": "road, rail and air",
+            "c": "only rail",
+            "d": "only air",
+            "correct": "b"
+        },
+        {
+            "question": "Manufacturing industries are ______ industries.",
+            "a": "primary",
+            "b": "secondary",
+            "c": "tertiary",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Types of industries include ______.",
+            "a": "only primary",
+            "b": "primary, secondary and tertiary",
+            "c": "only secondary",
+            "d": "only tertiary",
+            "correct": "b"
+        },
+        {
+            "question": "Agriculture is important for ______.",
+            "a": "only food",
+            "b": "food and employment",
+            "c": "only employment",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Types of agriculture include ______.",
+            "a": "only subsistence",
+            "b": "subsistence and commercial",
+            "c": "only commercial",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Trade is the ______ of goods and services.",
+            "a": "production",
+            "b": "exchange",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Types of trade include ______.",
+            "a": "only domestic",
+            "b": "domestic and international",
+            "c": "only international",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Environmental management involves ______.",
+            "a": "destroying the environment",
+            "b": "protecting the environment",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Environmental problems include ______.",
+            "a": "only pollution",
+            "b": "pollution and deforestation",
+            "c": "only deforestation",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "World population distribution is ______.",
+            "a": "even",
+            "b": "uneven",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Factors affecting population distribution include ______.",
+            "a": "only climate",
+            "b": "climate and relief",
+            "c": "only relief",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Population theories include ______.",
+            "a": "only Malthusian",
+            "b": "Malthusian theory",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "The Malthusian theory states that population grows ______.",
+            "a": "arithmetically",
+            "b": "geometrically",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Settlement geography studies ______.",
+            "a": "only rural settlements",
+            "b": "types of settlements",
+            "c": "only urban settlements",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Types of settlements include ______.",
+            "a": "only rural",
+            "b": "rural and urban",
+            "c": "only urban",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Urbanization is the ______ of urban areas.",
+            "a": "decline",
+            "b": "growth",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Causes of urbanization include ______.",
+            "a": "only migration",
+            "b": "rural-urban migration",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Effects of urbanization include ______.",
+            "a": "only overcrowding",
+            "b": "overcrowding and pollution",
+            "c": "only pollution",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Transport and communication are ______.",
+            "a": "not important",
+            "b": "important for development",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Modes of transport include ______.",
+            "a": "only road",
+            "b": "road, rail and air",
+            "c": "only rail",
+            "d": "only air",
+            "correct": "b"
+        },
+        {
+            "question": "Manufacturing industries are ______ industries.",
+            "a": "primary",
+            "b": "secondary",
+            "c": "tertiary",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Types of industries include ______.",
+            "a": "only primary",
+            "b": "primary, secondary and tertiary",
+            "c": "only secondary",
+            "d": "only tertiary",
+            "correct": "b"
+        },
+        {
+            "question": "Agriculture is important for ______.",
+            "a": "only food",
+            "b": "food and employment",
+            "c": "only employment",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Types of agriculture include ______.",
+            "a": "only subsistence",
+            "b": "subsistence and commercial",
+            "c": "only commercial",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Trade is the ______ of goods and services.",
+            "a": "production",
+            "b": "exchange",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Types of trade include ______.",
+            "a": "only domestic",
+            "b": "domestic and international",
+            "c": "only international",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Environmental management involves ______.",
+            "a": "destroying the environment",
+            "b": "protecting the environment",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Environmental problems include ______.",
+            "a": "only pollution",
+            "b": "pollution and deforestation",
+            "c": "only deforestation",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "World population distribution is ______.",
+            "a": "even",
+            "b": "uneven",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Factors affecting population distribution include ______.",
+            "a": "only climate",
+            "b": "climate and relief",
+            "c": "only relief",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Population theories include ______.",
+            "a": "only Malthusian",
+            "b": "Malthusian theory",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "The Malthusian theory states that population grows ______.",
+            "a": "arithmetically",
+            "b": "geometrically",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Settlement geography studies ______.",
+            "a": "only rural settlements",
+            "b": "types of settlements",
+            "c": "only urban settlements",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Types of settlements include ______.",
+            "a": "only rural",
+            "b": "rural and urban",
+            "c": "only urban",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Urbanization is the ______ of urban areas.",
+            "a": "decline",
+            "b": "growth",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Causes of urbanization include ______.",
+            "a": "only migration",
+            "b": "rural-urban migration",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "type": "theory",
+            "question": "Explain the Malthusian theory of population.",
+            "answer": ""
+        },
+        {
+            "type": "theory",
+            "question": "State five causes of urbanization.",
+            "answer": ""
+        },
+        {
+            "type": "theory",
+            "question": "Explain the importance of transport and communication.",
+            "answer": ""
+        },
+        {
+            "type": "caseStudy",
+            "question": "A city experiences rapid population growth, leading to overcrowding and poor sanitation.",
+            "answer": "(a) What process is described? — Urbanization. (b) Suggest two solutions. — Urban planning; provision of social amenities."
+        }
+    ],
     "Digital Technologies": [
-      {
-        "type": "theory",
-        "question": "Define a computer network. (b) Explain the following with examples: LAN, MAN, WAN and PAN.",
-        "answer": ""
-      },
-      {
-        "type": "theory",
-        "question": "What is e-commerce? (b) Explain the following: B2B, B2C and C2C.",
-        "answer": ""
-      },
-      {
-        "type": "theory",
-        "question": "Mention three emerging technologies you know.",
-        "answer": ""
-      }
+        {
+            "question": "A computer network is a ______ of computers.",
+            "a": "single",
+            "b": "connection",
+            "c": "type",
+            "d": "game",
+            "correct": "b"
+        },
+        {
+            "question": "LAN stands for ______.",
+            "a": "Large Area Network",
+            "b": "Local Area Network",
+            "c": "Long Area Network",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "WAN stands for ______.",
+            "a": "World Area Network",
+            "b": "Wide Area Network",
+            "c": "none",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "MAN stands for ______.",
+            "a": "Main Area Network",
+            "b": "Metropolitan Area Network",
+            "c": "none",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Network devices include ______.",
+            "a": "only routers",
+            "b": "routers, switches and hubs",
+            "c": "only switches",
+            "d": "only hubs",
+            "correct": "b"
+        },
+        {
+            "question": "The internet is a ______ network.",
+            "a": "local",
+            "b": "global",
+            "c": "none",
+            "d": "only private",
+            "correct": "b"
+        },
+        {
+            "question": "Internet technologies include ______.",
+            "a": "only email",
+            "b": "email and web browsers",
+            "c": "only web browsers",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "E-commerce is the ______ of goods and services online.",
+            "a": "only buying",
+            "b": "buying and selling",
+            "c": "only selling",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Examples of e-commerce platforms include ______.",
+            "a": "only Jumia",
+            "b": "Jumia and Amazon",
+            "c": "only Amazon",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Cyber security protects against ______.",
+            "a": "food",
+            "b": "cyber threats",
+            "c": "clothes",
+            "d": "cars",
+            "correct": "b"
+        },
+        {
+            "question": "Cyber threats include ______.",
+            "a": "only viruses",
+            "b": "viruses and hacking",
+            "c": "only hacking",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Cyber security solutions include ______.",
+            "a": "only antivirus",
+            "b": "antivirus and firewalls",
+            "c": "only firewalls",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "A database is an organised collection of ______.",
+            "a": "food",
+            "b": "data",
+            "c": "clothes",
+            "d": "cars",
+            "correct": "b"
+        },
+        {
+            "question": "A database management system is ______.",
+            "a": "hardware",
+            "b": "software for managing databases",
+            "c": "none",
+            "d": "only a table",
+            "correct": "b"
+        },
+        {
+            "question": "A database table consists of ______.",
+            "a": "only rows",
+            "b": "rows and columns",
+            "c": "only columns",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "A record in a database is a ______.",
+            "a": "column of data",
+            "b": "row of data",
+            "c": "table",
+            "d": "file",
+            "correct": "b"
+        },
+        {
+            "question": "A field in a database is a ______.",
+            "a": "row of data",
+            "b": "column of data",
+            "c": "table",
+            "d": "file",
+            "correct": "b"
+        },
+        {
+            "question": "Computer programming is the process of writing ______.",
+            "a": "only games",
+            "b": "instructions for computers",
+            "c": "only websites",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "A program is a set of ______.",
+            "a": "data",
+            "b": "instructions",
+            "c": "files",
+            "d": "folders",
+            "correct": "b"
+        },
+        {
+            "question": "Programming languages include ______.",
+            "a": "only Python",
+            "b": "Python, Java and C++",
+            "c": "only Java",
+            "d": "only C++",
+            "correct": "b"
+        },
+        {
+            "question": "An algorithm is a ______ of steps.",
+            "a": "single",
+            "b": "sequence",
+            "c": "none",
+            "d": "only loop",
+            "correct": "b"
+        },
+        {
+            "question": "Web design uses ______.",
+            "a": "only HTML",
+            "b": "HTML and CSS",
+            "c": "only CSS",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "HTML stands for ______.",
+            "a": "High Text Markup Language",
+            "b": "HyperText Markup Language",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "CSS stands for ______.",
+            "a": "Computer Style Sheets",
+            "b": "Cascading Style Sheets",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Emerging technologies include ______.",
+            "a": "only AI",
+            "b": "AI and blockchain",
+            "c": "only blockchain",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "AI stands for ______.",
+            "a": "Automatic Intelligence",
+            "b": "Artificial Intelligence",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Blockchain is used in ______.",
+            "a": "only banking",
+            "b": "cryptocurrency",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Binary uses ______ digits.",
+            "a": "ten",
+            "b": "two",
+            "c": "sixteen",
+            "d": "eight",
+            "correct": "b"
+        },
+        {
+            "question": "Decimal uses ______ digits.",
+            "a": "two",
+            "b": "ten",
+            "c": "sixteen",
+            "d": "eight",
+            "correct": "b"
+        },
+        {
+            "question": "Hexadecimal uses ______ digits.",
+            "a": "two",
+            "b": "sixteen",
+            "c": "ten",
+            "d": "eight",
+            "correct": "b"
+        },
+        {
+            "question": "A logic gate is a ______ circuit.",
+            "a": "analogue",
+            "b": "digital",
+            "c": "none",
+            "d": "only electrical",
+            "correct": "b"
+        },
+        {
+            "question": "The AND gate outputs 1 when ______.",
+            "a": "any input is 1",
+            "b": "all inputs are 1",
+            "c": "no input is 1",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "The OR gate outputs 1 when ______.",
+            "a": "all inputs are 1",
+            "b": "any input is 1",
+            "c": "no input is 1",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "The NOT gate ______ the input.",
+            "a": "copies",
+            "b": "inverts",
+            "c": "none",
+            "d": "doubles",
+            "correct": "b"
+        },
+        {
+            "question": "A truth table shows ______.",
+            "a": "only inputs",
+            "b": "all possible inputs and outputs",
+            "c": "only outputs",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "A router is used to ______.",
+            "a": "print",
+            "b": "connect networks",
+            "c": "type",
+            "d": "scan",
+            "correct": "b"
+        },
+        {
+            "question": "A firewall is used to ______.",
+            "a": "print",
+            "b": "block unauthorized access",
+            "c": "type",
+            "d": "scan",
+            "correct": "b"
+        },
+        {
+            "question": "Antivirus software protects against ______.",
+            "a": "typing",
+            "b": "viruses",
+            "c": "printing",
+            "d": "drawing",
+            "correct": "b"
+        },
+        {
+            "question": "A password should be ______.",
+            "a": "shared",
+            "b": "secret",
+            "c": "public",
+            "d": "simple",
+            "correct": "b"
+        },
+        {
+            "question": "Cyberbullying is ______.",
+            "a": "playing online",
+            "b": "bullying online",
+            "c": "typing",
+            "d": "printing",
+            "correct": "b"
+        },
+        {
+            "question": "Safe online practice includes ______.",
+            "a": "sharing personal details",
+            "b": "never sharing passwords",
+            "c": "meeting strangers",
+            "d": "clicking all links",
+            "correct": "b"
+        },
+        {
+            "question": "Spreadsheet formulas begin with ______.",
+            "a": "+",
+            "b": "=",
+            "c": "–",
+            "d": "*",
+            "correct": "b"
+        },
+        {
+            "question": "The SUM function is used to ______.",
+            "a": "subtract",
+            "b": "add numbers",
+            "c": "multiply",
+            "d": "divide",
+            "correct": "b"
+        },
+        {
+            "question": "The AVERAGE function calculates the ______.",
+            "a": "sum",
+            "b": "mean",
+            "c": "product",
+            "d": "difference",
+            "correct": "b"
+        },
+        {
+            "question": "A database table consists of ______.",
+            "a": "only rows",
+            "b": "rows and columns",
+            "c": "only columns",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Digital technology helps in ______.",
+            "a": "fighting",
+            "b": "communication and work",
+            "c": "stealing",
+            "d": "littering",
+            "correct": "b"
+        },
+        {
+            "type": "caseStudy",
+            "question": "You were asked to create a detailed proposal or project on education improvement in Nigeria.",
+            "answer": "(a) What type of software will you use? — Word processing software (e.g. Microsoft Word). (b) Mention your step-by-step process from starting until saving the document."
+        }
     ]
-  }
+}
 };
 Object.keys(sssQuestionBank).forEach(function (className) {
     questionBank[className] = Object.assign(questionBank[className] || {}, sssQuestionBank[className]);
