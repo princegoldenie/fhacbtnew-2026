@@ -129,7 +129,23 @@ let list = [];
 
 
 
-if(selectedClass.startsWith("JSS")){
+if(selectedClass === "JSS 3"){
+
+list = [
+"English Studies",
+"Mathematics",
+"Intermediate Science",
+"PHE",
+"Digital Technology",
+"CRS",
+"Nigerian History",
+"SCS",
+"CCA",
+"Business Studies"
+];
+
+}
+else if(selectedClass.startsWith("JSS")){
 
 list = juniorSubjects;
 
