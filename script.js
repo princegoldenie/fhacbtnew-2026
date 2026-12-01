@@ -100,7 +100,7 @@ let studentAnswers = [];
 
 let timer;
 
-let timeLeft = 45 * 60; // 45 Minutes
+let timeLeft = 20 * 60; // 20-minute objective section
 
 let examFinished = false;
 
@@ -332,7 +332,8 @@ function loadExam() {
     currentQuestion = 0;
     studentAnswers = new Array(examQuestions.length).fill("");
     examFinished = false;
-    timeLeft = 45 * 60;
+    timeLeft = 20 * 60;
+    localStorage.setItem("examPhase", "objective");
     prepareQuestions();
     createNumbers();
     showQuestion();
@@ -800,6 +801,83 @@ function loadResult() {
         correct.textContent = (localStorage.getItem("correctAnswers") || "0") +
             " correct out of " + (localStorage.getItem("questionCount") || "0") + " questions";
     }
+    const continueButton = document.getElementById("continueTheoryBtn");
+    if (continueButton) continueButton.style.display = "inline-block";
+}
+
+function continueToTheory() {
+    localStorage.setItem("examPhase", "theory");
+    window.location.href = "theory.html";
+}
+
+function loadTheory() {
+    const bank = (typeof questionBank !== "undefined" &&
+        questionBank[localStorage.getItem("class")] &&
+        questionBank[localStorage.getItem("class")][localStorage.getItem("subject")]) || [];
+
+    const theoryQuestions = bank.filter(function (q) {
+        return q && (q.type === "theory" || q.type === "caseStudy");
+    });
+
+    const list = document.getElementById("theoryQuestions");
+    const empty = document.getElementById("theoryEmpty");
+    if (!list) return;
+
+    if (!theoryQuestions.length) {
+        if (empty) empty.style.display = "block";
+    } else {
+        list.innerHTML = theoryQuestions.map(function (q, index) {
+            const heading = q.type === "caseStudy" ? "Case Study" : "Theory Question";
+            return '<article class="theory-question"><h3>' + heading + ' ' + (index + 1) +
+                '</h3><p>' + escapeHTML(q.question || "") + '</p></article>';
+        }).join("");
+    }
+
+    const name = document.getElementById("theoryStudentName");
+    const className = document.getElementById("theoryStudentClass");
+    const subject = document.getElementById("theoryStudentSubject");
+    if (name) name.textContent = localStorage.getItem("name") || "";
+    if (className) className.textContent = localStorage.getItem("class") || "";
+    if (subject) subject.textContent = localStorage.getItem("subject") || "";
+
+    if (localStorage.getItem("theoryFinished") === "true") {
+        showTheoryFinished();
+        return;
+    }
+    startTheoryTimer();
+}
+
+function startTheoryTimer() {
+    clearInterval(timer);
+    let endTime = Number(localStorage.getItem("theoryEndTime"));
+    if (!endTime || !Number.isFinite(endTime)) {
+        endTime = Date.now() + 30 * 60 * 1000;
+        localStorage.setItem("theoryEndTime", String(endTime));
+    }
+
+    function tick() {
+        const remaining = Math.max(0, Math.ceil((endTime - Date.now()) / 1000));
+        const minutes = Math.floor(remaining / 60);
+        const seconds = remaining % 60;
+        const display = document.getElementById("theoryTimer");
+        if (display) display.textContent = minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
+        if (remaining <= 0) finishTheory();
+    }
+    tick();
+    timer = setInterval(tick, 1000);
+}
+
+function finishTheory() {
+    clearInterval(timer);
+    localStorage.setItem("theoryFinished", "true");
+    showTheoryFinished();
+}
+
+function showTheoryFinished() {
+    const content = document.getElementById("theoryContent");
+    const completed = document.getElementById("theoryCompleted");
+    if (content) content.style.display = "none";
+    if (completed) completed.style.display = "block";
 }
 
 
