@@ -265,7 +265,24 @@ localStorage.setItem("subject",subject);
 ["theoryEndTime", "theoryFinished", "score", "total", "percentage", "correctAnswers", "questionCount", "status"].forEach(function (key) {
     localStorage.removeItem(key);
 });
-localStorage.setItem("examPhase", "objective");
+
+// Some classes/subjects may currently have theory questions only.
+// Send those students directly to the theory page instead of blocking them
+// with the objective-only exam screen.
+const selectedBank = (typeof questionBank !== "undefined" &&
+    questionBank[studentClass] && questionBank[studentClass][subject]) || [];
+const hasObjective = selectedBank.some(function (q) {
+    return q && !q.type && q.a !== undefined && q.b !== undefined &&
+        q.c !== undefined && q.d !== undefined && q.correct !== undefined;
+});
+const hasWritten = selectedBank.some(function (q) {
+    return q && (q.type === "theory" || q.type === "caseStudy");
+});
+const theoryOnly = !hasObjective && hasWritten;
+localStorage.setItem("examPhase", theoryOnly ? "theory" : "objective");
+if (theoryOnly) {
+    localStorage.setItem("theoryEndTime", String(Date.now() + 30 * 60 * 1000));
+}
 
 
 
@@ -286,7 +303,7 @@ success.style.display="block";
 
 setTimeout(function(){
 
-window.location.href="exam.html";
+window.location.href=theoryOnly ? "theory.html" : "exam.html";
 
 },800);
 
