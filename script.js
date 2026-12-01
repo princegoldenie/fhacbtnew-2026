@@ -377,7 +377,7 @@ function loadExam() {
     // never receives the same objective question twice in one attempt.
     const seenPrompts = new Set();
     const uniqueObjectiveQuestions = objectiveQuestions.filter(function (q) {
-        const prompt = String(q.question || "").replace(/\\s+/g, " ").trim().toLowerCase();
+        const prompt = String(q.question || "").replace(/\s+/g, " ").trim().toLowerCase();
         if (!prompt || seenPrompts.has(prompt)) return false;
         seenPrompts.add(prompt);
         return true;
