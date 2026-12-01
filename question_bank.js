@@ -26379,7 +26379,7 @@ const questionBank = {
       },
       {
         "type": "theory",
-        "question": "47. (1 mark) Write a formal letter to the Chairman of your Local Government Area requesting improved water supply in your community. Marking guide: Address (¼), Salutation (¼), Body (¼), Closing (¼).",
+        "question": "Write a letter to the Principal of First Harvard Academy as the Head Boy/Head Girl of your school, on behalf of the students. Request that the school provide stable electricity, preferably solar power. Give reasons why it is important and explain how it can effectively increase students' productivity.",
         "answer": ""
       },
       {
