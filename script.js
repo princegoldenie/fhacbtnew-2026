@@ -473,10 +473,10 @@ function showQuestion() {
     if (q.passage) {
         html += `<section class="comprehension-passage">
             <h3>COMPREHENSION PASSAGE</h3>
-            <p>${escapeHTML(q.passage)}</p>
+            <p>${escapeHTML(formatStudentMath(q.passage))}</p>
         </section>`;
     }
-    html += `<h3 class="question-text">${escapeHTML(q.question || "")}</h3>`;
+    html += `<h3 class="question-text">${escapeHTML(formatStudentMath(q.question || ""))}</h3>`;
 
     q.options.forEach(function (option) {
         const checked = studentAnswers[currentQuestion] === option.letter ? "checked" : "";
@@ -484,13 +484,22 @@ function showQuestion() {
             <input type="radio" name="answer" value="${option.letter}" ${checked}
                 onclick="saveAnswer('${option.letter}')">
             <b>${option.letter.toUpperCase()}.</b>
-            <span>${escapeHTML(String(option.text))}</span>
+            <span>${escapeHTML(formatStudentMath(option.text))}</span>
         </label>`;
     });
 
     box.innerHTML = html;
     updateNumbers();
     updateNavigation();
+}
+
+function formatStudentMath(value) {
+    // Convert common LaTeX fraction commands into plain text students can read.
+    // Examples: \frac{1}{2} -> 1/2, \dfrac{3}{4} -> 3/4.
+    return String(value == null ? "" : value)
+        .replace(/\\(?:dfrac|tfrac|frac)\s*\{\s*([^{}]+?)\s*\}\s*\{\s*([^{}]+?)\s*\}/g, "$1/$2")
+        .replace(/\\(?:left|right)\b/g, "")
+        .replace(/\s+/g, " ");
 }
 
 function escapeHTML(value) {
@@ -878,14 +887,14 @@ function loadTheory() {
                 : "Theory Question " + (++theoryNumber);
             const marks = isCase ? 4 : 3;
             const questionText = cleanTheoryText(q.question);
-            let body = '<p class="theory-prompt">' + escapeHTML(questionText) + '</p>';
+            let body = '<p class="theory-prompt">' + escapeHTML(formatStudentMath(questionText)) + '</p>';
 
             if (isCase) {
                 const subQuestions = extractCaseStudyQuestions(q.answer);
                 if (subQuestions.length) {
                     body += '<ol class="case-study-parts">' + subQuestions.map(function (part) {
                         return '<li><strong>(' + part.label.toLowerCase() + ')</strong> ' +
-                            escapeHTML(part.text) + '</li>';
+                            escapeHTML(formatStudentMath(part.text)) + '</li>';
                     }).join("") + '</ol>';
                 } else {
                     body += '<p class="case-study-missing">The case-study questions for this item have not yet been added. Please inform your teacher.</p>';
