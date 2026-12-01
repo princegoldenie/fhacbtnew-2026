@@ -30,7 +30,7 @@ After saving environment variables, redeploy the latest deployment so the server
 5. Add these script properties:
    - `API_TOKEN` = exactly the same value as Vercel's `GOOGLE_SHEETS_API_TOKEN`.
    - `SPREADSHEET_ID` = the ID from the Google Sheets URL (the text between `/d/` and `/edit`).
-   - `RESULTS_SHEET_NAME` = the name of the existing results tab, or `Results` if you want the script to create/use a tab with that name.
+   - `RESULTS_SHEET_NAME` = `Results` to create a dedicated results tab (recommended). Do not point this at an existing tab unless its first row uses the expected headers: Timestamp, Name, Class, Subject, Score, Total, Percentage, Status.
 6. Save the project.
 7. Choose **Deploy → New deployment → Web app**.
 8. Set **Execute as** to your account and **Who has access** to **Anyone**. The token check in the script protects the data actions.
