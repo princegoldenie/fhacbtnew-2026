@@ -279,6 +279,14 @@ return;
 
 
 
+// Confirm that this class/subject has a question bank before starting.
+const selectedBank = (typeof questionBank !== "undefined" &&
+    questionBank[studentClass] && questionBank[studentClass][subject]) || [];
+if (!Array.isArray(selectedBank) || selectedBank.length === 0) {
+    alert("Questions for this class and subject have not been added yet. Please select another subject or contact the administrator.");
+    return;
+}
+
 // Save Details
 
 localStorage.setItem("name",name);
@@ -295,8 +303,6 @@ localStorage.setItem("subject",subject);
 // Some classes/subjects may currently have theory questions only.
 // Send those students directly to the theory page instead of blocking them
 // with the objective-only exam screen.
-const selectedBank = (typeof questionBank !== "undefined" &&
-    questionBank[studentClass] && questionBank[studentClass][subject]) || [];
 const hasObjective = selectedBank.some(function (q) {
     return q && !q.type && q.a !== undefined && q.b !== undefined &&
         q.c !== undefined && q.d !== undefined && q.correct !== undefined;
@@ -811,6 +817,7 @@ function finishExam() {
     const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxUiGptkqLbzW6G40RknBsYzUqlmAGroxvmyGSDTkEIdYby8AHaWl0RBud0PXM5O8Is/exec";
     fetch(WEB_APP_URL, {
         method: "POST",
+        keepalive: true,
         body: JSON.stringify({
             name: localStorage.getItem("name"),
             class: localStorage.getItem("class"),
@@ -888,28 +895,28 @@ function cleanTheoryText(value) {
 // Case-study prompts are stored before "— Answer:" in the answer field.
 // Extract only the prompts; never expose the answer key or marking notes.
 function extractCaseStudyQuestions(answerText) {
-    // Each case-study part begins with a bullet and a letter label.
-    // The answer key follows "Answer:" and must never be shown to students.
+    // Supports both bullet-form marking guides ("· (a) ...") and plain
+    // labels ("(a) ... (b) ..."). Only the prompt before the answer is shown.
     const source = String(answerText || "")
-        .replace(/<\s*PAGE[^>]*>/gi, " ")
-        .replace(/\s+/g, " ")
+        .replace(/<\\s*PAGE[^>]*>/gi, " ")
+        .replace(/\\s+/g, " ")
         .trim();
 
     const parts = [];
-    source.split(/[·•]/).forEach(function (chunk) {
-        const match = chunk.match(/^\s*\(([a-h])\)\s*([\s\S]*?)\s*$/i);
-        if (!match) return;
+    const pattern = /(?:^|[·•]\\s*|\\s+)\\(([a-h])\\)\\s*([\\s\\S]*?)(?=(?:\\s*[·•]\\s*|\\s+)\\([a-h]\\)\\s*|$)/gi;
+    let match;
 
-        let prompt = match[2].split(/\s*(?:(?:—|–|-)\s*)?Answer\s*:/i)[0];
-        prompt = prompt
-            .replace(/\(\s*[\d½¼⅓⅕¾]+\s*marks?\s*\)/gi, "")
-            .replace(/\s+/g, " ")
+    while ((match = pattern.exec(source)) !== null) {
+        let prompt = match[2]
+            .split(/\\s*(?:—|–)\\s*(?:Answer\\s*:\\s*)?/i)[0]
+            .replace(/\\(\\s*[\\d½¼⅓⅕¾]+\\s*marks?\\s*\\)/gi, "")
+            .replace(/\\s+/g, " ")
             .trim();
 
-        if (prompt && !/\bAnswer\s*:/i.test(prompt)) {
+        if (prompt && !/^Answer\\s*:/i.test(prompt)) {
             parts.push({ label: match[1].toUpperCase(), text: prompt });
         }
-    });
+    }
     return parts;
 }
 
@@ -950,7 +957,7 @@ function loadTheory() {
                         return '<li><strong>(' + part.label.toLowerCase() + ')</strong> ' +
                             escapeHTML(formatStudentMath(part.text)) + '</li>';
                     }).join("") + '</ol>';
-                } else {
+                } else if (!/\\([a-h]\\)/i.test(questionText)) {
                     body += '<p class="case-study-missing">The case-study questions for this item have not yet been added. Please inform your teacher.</p>';
                 }
             }
