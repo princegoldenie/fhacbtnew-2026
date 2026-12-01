@@ -153,6 +153,32 @@ list = juniorSubjects;
 
 }
 
+else if(selectedClass === "SS 3"){
+
+// SSS 3 shared subjects use one common paper for Art and Science.
+// Mathematics, English Language, CHS and Digital Technologies are NOT split by stream.
+list = [
+"Physics",
+"Commerce",
+"Government",
+"Chemistry",
+"Accounting",
+"Literature",
+"Digital Technologies",
+"CHS",
+"CRS",
+"Biology",
+"Economics",
+"Marketing",
+"Agriculture",
+"Mathematics",
+"Further Maths",
+"English Language",
+"Nigerian History",
+"Geography"
+];
+
+}
 else if(selectedClass.startsWith("SS")){
 
 list = seniorSubjects;
