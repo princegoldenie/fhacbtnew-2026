@@ -100,7 +100,7 @@ let studentAnswers = [];
 
 let timer;
 
-let timeLeft = 2400; // 40 Minutes
+let timeLeft = 45 * 60; // 45 Minutes
 
 let examFinished = false;
 
@@ -273,100 +273,55 @@ window.location.href="exam.html";
 // LOAD EXAM
 // =======================================================
 
-function loadExam(){
+function loadExam() {
+    const nameBox = document.getElementById("studentName");
+    const classBox = document.getElementById("studentClass");
+    const subjectBox = document.getElementById("studentSubject");
+    if (nameBox) nameBox.textContent = localStorage.getItem("name") || "";
+    if (classBox) classBox.textContent = localStorage.getItem("class") || "";
+    if (subjectBox) subjectBox.textContent = localStorage.getItem("subject") || "";
 
+    const studentClass = localStorage.getItem("class");
+    const subject = localStorage.getItem("subject");
+    let bank = [];
 
-document.getElementById("studentName").textContent =
-localStorage.getItem("name") || "";
+    if (typeof questionBank !== "undefined" && questionBank[studentClass] && questionBank[studentClass][subject]) {
+        bank = questionBank[studentClass][subject];
+    }
 
+    if (!Array.isArray(bank) || bank.length === 0) {
+        alert("No questions have been added for this subject yet.");
+        window.location.href = "index.html";
+        return;
+    }
 
-document.getElementById("studentClass").textContent =
-localStorage.getItem("class") || "";
+    const objectiveQuestions = bank.filter(function (q) {
+        return q && !q.type && q.a !== undefined && q.b !== undefined &&
+            q.c !== undefined && q.d !== undefined && q.correct !== undefined;
+    });
 
+    for (let i = objectiveQuestions.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [objectiveQuestions[i], objectiveQuestions[j]] = [objectiveQuestions[j], objectiveQuestions[i]];
+    }
 
-document.getElementById("studentSubject").textContent =
-localStorage.getItem("subject") || "";
+    // Select up to 46 objectives; use all available if the bank has fewer.
+    examQuestions = objectiveQuestions.slice(0, 46);
+    if (examQuestions.length === 0) {
+        alert("No objective questions are available for this subject.");
+        window.location.href = "index.html";
+        return;
+    }
 
-
-
-let studentClass =
-localStorage.getItem("class");
-
-
-let subject =
-localStorage.getItem("subject");
-
-
-
-// Get questions from Question Bank
-
-let bank = [];
-
-if (
-    questionBank[studentClass] &&
-    questionBank[studentClass][subject]
-) {
-    bank = questionBank[studentClass][subject];
+    currentQuestion = 0;
+    studentAnswers = new Array(examQuestions.length).fill("");
+    examFinished = false;
+    timeLeft = 45 * 60;
+    prepareQuestions();
+    createNumbers();
+    showQuestion();
+    startTimer();
 }
-
-console.log(studentClass);
-console.log(subject);
-console.log(bank);
-
-
-
-// No Question Found
-
-if(bank.length===0){
-
-alert(
-"No questions have been added for this subject yet."
-);
-
-window.location.href="index.html";
-
-return;
-
-}
-
-
-
-// Shuffle Questions
-
-bank.sort(function(){
-
-return Math.random()-0.5;
-
-});
-
-
-
-// Pick Maximum 50 Questions
-
-examQuestions =
-bank.slice(0,Math.min(50,bank.length));
-
-
-
-// Reset Answers
-
-studentAnswers =
-new Array(examQuestions.length).fill("");
-
-
-
-// Prepare Exam
-
-prepareQuestions();
-
-createNumbers();
-
-showQuestion();
-
-startTimer();
-
-}
-
 
 
 // =======================================================
@@ -374,50 +329,20 @@ startTimer();
 // Shuffle Options Once Only
 // =======================================================
 
-function prepareQuestions(){
-
-
-examQuestions.forEach(function(q){
-
-
-q.options=[
-
-{
-letter:"a",
-text:q.a
-},
-
-{
-letter:"b",
-text:q.b
-},
-
-{
-letter:"c",
-text:q.c
-},
-
-{
-letter:"d",
-text:q.d
+function prepareQuestions() {
+    examQuestions.forEach(function (q) {
+        q.options = [
+            { letter: "a", text: q.a },
+            { letter: "b", text: q.b },
+            { letter: "c", text: q.c },
+            { letter: "d", text: q.d }
+        ];
+        for (let i = q.options.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [q.options[i], q.options[j]] = [q.options[j], q.options[i]];
+        }
+    });
 }
-
-];
-
-
-
-q.options.sort(function(){
-
-return Math.random()-0.5;
-
-});
-
-
-});
-
-
-}
-
 
 
 // =======================================================
@@ -520,70 +445,42 @@ btn.classList.add("answered");
 // DISPLAY QUESTION
 // =======================================================
 
-function showQuestion(){
+function showQuestion() {
+    if (!examQuestions.length) return;
+    const q = examQuestions[currentQuestion];
+    if (!q) return;
+    const box = document.getElementById("questionBox");
+    if (!box) return;
 
-if(examQuestions.length===0){
-return;}
-let q = examQuestions[currentQuestion];
-if(!q){
-return;
+    let html = `<h2 class="question-count">Question ${currentQuestion + 1} of ${examQuestions.length}</h2>`;
+    if (q.passage) {
+        html += `<section class="comprehension-passage">
+            <h3>COMPREHENSION PASSAGE</h3>
+            <p>${escapeHTML(q.passage)}</p>
+        </section>`;
+    }
+    html += `<h3 class="question-text">${escapeHTML(q.question || "")}</h3>`;
+
+    q.options.forEach(function (option) {
+        const checked = studentAnswers[currentQuestion] === option.letter ? "checked" : "";
+        html += `<label class="option">
+            <input type="radio" name="answer" value="${option.letter}" ${checked}
+                onclick="saveAnswer('${option.letter}')">
+            <b>${option.letter.toUpperCase()}.</b>
+            <span>${escapeHTML(String(option.text))}</span>
+        </label>`;
+    });
+
+    box.innerHTML = html;
+    updateNumbers();
+    updateNavigation();
 }
 
-let box = document.getElementById("questionBox");
-
-let html = "";
-
-html += "<h2>Question "
-+(currentQuestion+1)
-+" of "
-+examQuestions.length+
-"</h2>";
-
-html += "<h3>"+q.question+"</h3>";
-
-
-
-q.options.forEach(function(option){
-
-let checked="";
-
-if(studentAnswers[currentQuestion]===option.letter){
-
-checked="checked";
-
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, function (character) {
+        return {"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"}[character];
+    });
 }
-
-html += `
-
-<label class="option">
-
-<input
-type="radio"
-name="answer"
-value="${option.letter}"
-${checked}
-onclick="saveAnswer('${option.letter}')">
-
-<b>${option.letter.toUpperCase()}.</b>
-
-${option.text}
-
-</label>
-
-`;
-
-});
-
-
-box.innerHTML = html;
-
-updateNumbers();
-
-updateNavigation();
-
-}
-
-
 
 
 // =======================================================
@@ -811,197 +708,83 @@ finishExam();
 // FINISH EXAM
 // =======================================================
 
-function finishExam(){
+function finishExam() {
+    if (examFinished) return;
+    examFinished = true;
+    clearInterval(timer);
 
-if(examFinished){
+    let correctAnswers = 0;
+    examQuestions.forEach(function (q, index) {
+        if (studentAnswers[index] === q.correct) correctAnswers++;
+    });
 
-return;
+    const questionCount = examQuestions.length;
+    const score = questionCount ? Math.round((correctAnswers / questionCount) * 4000) / 100 : 0;
+    const total = 40;
+    const percentage = Math.round((score / total) * 100);
+    const status = "OBJECTIVE SCORE ONLY";
 
+    localStorage.setItem("score", score.toFixed(2).replace(/\.00$/, ""));
+    localStorage.setItem("total", total);
+    localStorage.setItem("percentage", percentage);
+    localStorage.setItem("status", status);
+    localStorage.setItem("correctAnswers", correctAnswers);
+    localStorage.setItem("questionCount", questionCount);
+
+    const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxUiGptkqLbzW6G40RknBsYzUqlmAGroxvmyGSDTkEIdYby8AHaWl0RBud0PXM5O8Is/exec";
+    fetch(WEB_APP_URL, {
+        method: "POST",
+        body: JSON.stringify({
+            name: localStorage.getItem("name"),
+            class: localStorage.getItem("class"),
+            subject: localStorage.getItem("subject"),
+            score: localStorage.getItem("score"),
+            total: total,
+            percentage: percentage,
+            status: status
+        })
+    }).catch(function (error) {
+        console.log("Google Sheets submission error:", error);
+    });
+
+    saveResult();
+    window.location.href = "result.html";
 }
-
-examFinished = true;
-
-clearInterval(timer);
-
-let score = 0;
-
-
-
-examQuestions.forEach(function(q,index){
-
-let answer = studentAnswers[index];
-
-if(answer===q.correct){
-
-score++;
-
-}
-
-});
-
-
-
-let percentage =
-Math.round((score/examQuestions.length)*100);
-
-
-
-let status =
-percentage>=50 ? "PASS" : "FAIL";
-
-
-
-// Save for Result Page
-
-localStorage.setItem("score",score);
-
-localStorage.setItem("total",examQuestions.length);
-
-localStorage.setItem("percentage",percentage);
-
-localStorage.setItem("status",status);
-
-
-
-// Ready for Google Sheet later
-
-
-
-const WEB_APP_URL =
-"https://script.google.com/macros/s/AKfycbxUiGptkqLbzW6g40RknBsYzUqlmAGroxvmyGSDTkEIdYby8AHaWl0RBud0PXM5O8Is/exec";
-
-fetch(WEB_APP_URL,{
-
-method:"POST",
-
-body:JSON.stringify({
-
-name:localStorage.getItem("name"),
-
-class:localStorage.getItem("class"),
-
-subject:localStorage.getItem("subject"),
-
-score:score,
-
-total:examQuestions.length,
-
-percentage:percentage,
-
-status:status
-
-})
-
-})
-.catch(function(error){
-
-console.log(error);
-
-});
-
-saveResult();
-window.location.href="result.html"
-; }
-
-
-
 
 
 // =======================================================
 // RESULT PAGE
 // =======================================================
 
-function loadResult(){
+function loadResult() {
+    const fields = {
+        resultName: localStorage.getItem("name") || "",
+        resultClass: localStorage.getItem("class") || "",
+        resultSubject: localStorage.getItem("subject") || "",
+        resultScore: (localStorage.getItem("score") || "0") + " / 40",
+        resultPercentage: (localStorage.getItem("percentage") || "0") + "%",
+        resultStatus: "OBJECTIVE SCORE ONLY"
+    };
 
-let name =
-localStorage.getItem("name");
+    Object.keys(fields).forEach(function (id) {
+        const element = document.getElementById(id);
+        if (element) element.textContent = fields[id];
+    });
 
-let studentClass =
-localStorage.getItem("class");
+    const status = document.getElementById("resultStatus");
+    if (status) status.style.color = "#8b6414";
 
-let subject =
-localStorage.getItem("subject");
+    const message = document.getElementById("resultMessage");
+    if (message) {
+        message.textContent = "This is your computer-marked objective score out of 40. The remaining 10 marks for theory and case-study work are marked separately by your teacher on paper.";
+    }
 
-let score =
-localStorage.getItem("score");
-
-let total =
-localStorage.getItem("total");
-
-let percentage =
-localStorage.getItem("percentage");
-
-let status =
-localStorage.getItem("status");
-
-
-
-if(document.getElementById("resultName")){
-
-document.getElementById("resultName").textContent=name;
-
+    const correct = document.getElementById("resultCorrect");
+    if (correct) {
+        correct.textContent = (localStorage.getItem("correctAnswers") || "0") +
+            " correct out of " + (localStorage.getItem("questionCount") || "0") + " questions";
+    }
 }
-
-
-
-if(document.getElementById("resultClass")){
-
-document.getElementById("resultClass").textContent=studentClass;
-
-}
-
-
-
-if(document.getElementById("resultSubject")){
-
-document.getElementById("resultSubject").textContent=subject;
-
-}
-
-
-
-if(document.getElementById("resultScore")){
-
-document.getElementById("resultScore").textContent=
-
-score+" / "+total;
-
-}
-
-
-
-if(document.getElementById("resultPercentage")){
-
-document.getElementById("resultPercentage").textContent=
-
-percentage+"%";
-
-}
-
-
-
-if(document.getElementById("resultStatus")){
-
-document.getElementById("resultStatus").textContent=status;
-
-
-
-if(status==="PASS"){
-
-document.getElementById("resultStatus").style.color="green";
-
-}else{
-
-document.getElementById("resultStatus").style.color="red";
-
-}
-
-}
-
-}
-
-
-
 
 
 // =======================================================
