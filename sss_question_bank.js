@@ -14736,6 +14736,400 @@ sssQuestionBank["SS 3"]["CHS"] = [
   }
 ];
 
+
+// SSS 3 Government — 46 unique objectives, 3 theory and 1 case study.
+const ss3Government = [
+    {
+        "question": "Federalism is a system where power is shared between ______.",
+        "a": "central and regional governments",
+        "b": "only central",
+        "c": "only regional",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Nigeria operates a ______ system.",
+        "a": "both",
+        "b": "federal",
+        "c": "unitary",
+        "d": "none",
+        "correct": "b"
+    },
+    {
+        "question": "Problems of Nigerian federalism include ______.",
+        "a": "only revenue allocation",
+        "b": "none",
+        "c": "ethnic rivalry and revenue allocation",
+        "d": "only ethnic rivalry",
+        "correct": "c"
+    },
+    {
+        "question": "Separation of powers divides government into ______.",
+        "a": "only legislature",
+        "b": "only executive",
+        "c": "only judiciary",
+        "d": "legislature, executive and judiciary",
+        "correct": "d"
+    },
+    {
+        "question": "The legislature makes ______.",
+        "a": "laws",
+        "b": "food",
+        "c": "clothes",
+        "d": "cars",
+        "correct": "a"
+    },
+    {
+        "question": "The executive implements ______.",
+        "a": "cars",
+        "b": "laws",
+        "c": "food",
+        "d": "clothes",
+        "correct": "b"
+    },
+    {
+        "question": "The judiciary interprets ______.",
+        "a": "clothes",
+        "b": "cars",
+        "c": "laws",
+        "d": "food",
+        "correct": "c"
+    },
+    {
+        "question": "The functions of the legislature include ______.",
+        "a": "only law-making",
+        "b": "only oversight",
+        "c": "none",
+        "d": "law-making and oversight",
+        "correct": "d"
+    },
+    {
+        "question": "The powers of the executive include ______.",
+        "a": "implementing laws",
+        "b": "only making laws",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Limitations of the executive include ______.",
+        "a": "none",
+        "b": "checks by the legislature and judiciary",
+        "c": "only checks by the legislature",
+        "d": "only checks by the judiciary",
+        "correct": "b"
+    },
+    {
+        "question": "Judicial independence means ______.",
+        "a": "none",
+        "b": "both",
+        "c": "freedom from interference",
+        "d": "interference",
+        "correct": "c"
+    },
+    {
+        "question": "Political parties are groups that ______.",
+        "a": "sell goods",
+        "b": "farm",
+        "c": "cook",
+        "d": "seek political power",
+        "correct": "d"
+    },
+    {
+        "question": "Political parties are formed to ______.",
+        "a": "contest elections",
+        "b": "fight",
+        "c": "steal",
+        "d": "litter",
+        "correct": "a"
+    },
+    {
+        "question": "Functions of political parties include ______.",
+        "a": "none",
+        "b": "mobilising voters and educating citizens",
+        "c": "only mobilising",
+        "d": "only educating",
+        "correct": "b"
+    },
+    {
+        "question": "Electoral processes include ______.",
+        "a": "only voting",
+        "b": "none",
+        "c": "registration and voting",
+        "d": "only registration",
+        "correct": "c"
+    },
+    {
+        "question": "Electoral challenges in Nigeria include ______.",
+        "a": "only rigging",
+        "b": "only violence",
+        "c": "none",
+        "d": "rigging and violence",
+        "correct": "d"
+    },
+    {
+        "question": "Pressure groups are groups that ______.",
+        "a": "influence government policies",
+        "b": "seek power directly",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Types of pressure groups include ______.",
+        "a": "none",
+        "b": "professional and trade unions",
+        "c": "only professional",
+        "d": "only trade unions",
+        "correct": "b"
+    },
+    {
+        "question": "A major feature of a federal constitution is the ______.",
+        "a": "control by one traditional ruler",
+        "b": "absence of courts",
+        "c": "division of powers among levels of government",
+        "d": "abolition of state governments",
+        "correct": "c"
+    },
+    {
+        "question": "The 1999 Constitution provides for ______ levels of government in Nigeria.",
+        "a": "two",
+        "b": "four",
+        "c": "five",
+        "d": "three",
+        "correct": "d"
+    },
+    {
+        "question": "The three levels of government in Nigeria are federal, state and ______.",
+        "a": "local",
+        "b": "traditional",
+        "c": "continental",
+        "d": "district",
+        "correct": "a"
+    },
+    {
+        "question": "A written constitution helps federalism by ______.",
+        "a": "abolishing elections",
+        "b": "clearly stating the powers of each level",
+        "c": "giving all powers to one minister",
+        "d": "removing the judiciary",
+        "correct": "b"
+    },
+    {
+        "question": "The principle of checks and balances is intended to ______.",
+        "a": "stop law-making",
+        "b": "remove the constitution",
+        "c": "prevent abuse of power",
+        "d": "make one arm supreme",
+        "correct": "c"
+    },
+    {
+        "question": "The National Assembly consists of the Senate and the ______.",
+        "a": "Supreme Court",
+        "b": "Federal Executive Council",
+        "c": "Council of State",
+        "d": "House of Representatives",
+        "correct": "d"
+    },
+    {
+        "question": "The upper chamber of Nigeria's National Assembly is the ______.",
+        "a": "Senate",
+        "b": "House of Representatives",
+        "c": "Federal High Court",
+        "d": "State House of Assembly",
+        "correct": "a"
+    },
+    {
+        "question": "A bill becomes law after it is passed by the legislature and receives ______.",
+        "a": "approval of a pressure group",
+        "b": "presidential assent",
+        "c": "police approval",
+        "d": "party approval",
+        "correct": "b"
+    },
+    {
+        "question": "The head of the executive arm at the federal level is the ______.",
+        "a": "Senate President",
+        "b": "Speaker",
+        "c": "President",
+        "d": "Chief Justice",
+        "correct": "c"
+    },
+    {
+        "question": "The head of the judiciary in Nigeria is the ______.",
+        "a": "President of the Senate",
+        "b": "Attorney-General of a state",
+        "c": "Inspector-General of Police",
+        "d": "Chief Justice of Nigeria",
+        "correct": "d"
+    },
+    {
+        "question": "The power of a court to declare an action unconstitutional is part of ______.",
+        "a": "judicial review",
+        "b": "party congress",
+        "c": "public opinion",
+        "d": "electoral registration",
+        "correct": "a"
+    },
+    {
+        "question": "A judge is expected to decide cases according to ______.",
+        "a": "party membership",
+        "b": "the law and evidence",
+        "c": "instructions from politicians",
+        "d": "personal wealth",
+        "correct": "b"
+    },
+    {
+        "question": "One condition necessary for judicial independence is ______.",
+        "a": "removal without due process",
+        "b": "political interference",
+        "c": "security of tenure for judges",
+        "d": "control of judges by party leaders",
+        "correct": "c"
+    },
+    {
+        "question": "A political party usually presents candidates for ______.",
+        "a": "court trials",
+        "b": "trade negotiations",
+        "c": "school examinations",
+        "d": "elections",
+        "correct": "d"
+    },
+    {
+        "question": "The document stating a political party's aims and policies is its ______.",
+        "a": "manifesto",
+        "b": "constitution of a court",
+        "c": "budget receipt",
+        "d": "voters' card",
+        "correct": "a"
+    },
+    {
+        "question": "A party's manifesto helps voters to ______.",
+        "a": "conduct a census",
+        "b": "understand its proposed programmes",
+        "c": "register births",
+        "d": "appoint judges",
+        "correct": "b"
+    },
+    {
+        "question": "A two-party system is one in which ______.",
+        "a": "no political party exists",
+        "b": "all candidates are independent",
+        "c": "two major parties dominate political competition",
+        "d": "only one party is legal",
+        "correct": "c"
+    },
+    {
+        "question": "A multi-party system allows ______.",
+        "a": "only the ruling party to exist",
+        "b": "the army to appoint legislators",
+        "c": "elections to be suspended",
+        "d": "several political parties to compete",
+        "correct": "d"
+    },
+    {
+        "question": "The body responsible for conducting federal elections in Nigeria is ______.",
+        "a": "INEC",
+        "b": "EFCC",
+        "c": "NJC",
+        "d": "NDLEA",
+        "correct": "a"
+    },
+    {
+        "question": "A voter must generally be registered and meet the legal ______ to vote.",
+        "a": "income requirement",
+        "b": "age requirement",
+        "c": "height requirement",
+        "d": "employment requirement",
+        "correct": "b"
+    },
+    {
+        "question": "The secret ballot is used to ______.",
+        "a": "prevent voters from choosing",
+        "b": "announce results before voting",
+        "c": "protect the privacy of a voter's choice",
+        "d": "allow officials to see every vote",
+        "correct": "c"
+    },
+    {
+        "question": "An election is credible when it is ______.",
+        "a": "controlled by one candidate",
+        "b": "conducted without voters",
+        "c": "decided by force",
+        "d": "free, fair and transparent",
+        "correct": "d"
+    },
+    {
+        "question": "Vote buying is harmful because it ______.",
+        "a": "undermines free electoral choice",
+        "b": "strengthens accountability",
+        "c": "guarantees fair competition",
+        "d": "improves voter education",
+        "correct": "a"
+    },
+    {
+        "question": "An election petition is a legal challenge to ______.",
+        "a": "a party manifesto",
+        "b": "the conduct or outcome of an election",
+        "c": "the school calendar",
+        "d": "a trade union meeting",
+        "correct": "b"
+    },
+    {
+        "question": "A pressure group differs from a political party because it mainly seeks to ______.",
+        "a": "conduct general elections",
+        "b": "appoint cabinet ministers",
+        "c": "influence public policy rather than win governmental power",
+        "d": "form the national government",
+        "correct": "c"
+    },
+    {
+        "question": "A pressure group may use a public demonstration to ______.",
+        "a": "replace the constitution",
+        "b": "appoint a president",
+        "c": "cancel the courts",
+        "d": "draw attention to an issue",
+        "correct": "d"
+    },
+    {
+        "question": "An example of a professional pressure group in Nigeria is the ______.",
+        "a": "Nigerian Bar Association",
+        "b": "Independent National Electoral Commission",
+        "c": "Federal Executive Council",
+        "d": "National Assembly",
+        "correct": "a"
+    },
+    {
+        "question": "Trade unions mainly protect the ______ of workers.",
+        "a": "electoral boundaries",
+        "b": "rights and welfare",
+        "c": "political offices",
+        "d": "court judgments",
+        "correct": "b"
+    },
+    {
+        "type": "theory",
+        "question": "Define federalism and state two features of Nigerian federalism.",
+        "answer": "Federalism is a system where power is shared between central and regional governments (½); features — written constitution and division of powers (½)."
+    },
+    {
+        "type": "theory",
+        "question": "Explain separation of powers.",
+        "answer": "Division of government into legislature (makes laws), executive (implements laws) and judiciary (interprets laws) — ⅓ each."
+    },
+    {
+        "type": "theory",
+        "question": "State five functions of political parties.",
+        "answer": "Contest elections, mobilise voters, educate citizens, aggregate interests, and check government (1 mark for any five)."
+    },
+    {
+        "type": "caseStudy",
+        "question": "A country holds elections, but the ruling party refuses to accept defeat and uses the army to stay in power. (a) Is this democracy? Explain. (b) State two features of democracy that were violated.",
+        "answer": "(a) No; democracy requires free and fair elections and acceptance of results. (b) Free and fair elections; rule of law/majority rule."
+    }
+];
+sssQuestionBank["SS 3"]["Government"] = ss3Government;
+
 Object.keys(sssQuestionBank).forEach(function (className) {
     questionBank[className] = Object.assign(questionBank[className] || {}, sssQuestionBank[className]);
 });
