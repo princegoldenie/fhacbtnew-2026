@@ -210,12 +210,23 @@ list = primary4to6Subjects;
 }
 
 
-// Only show SSS 3 subjects that have a real question bank assigned.
-// This prevents students selecting a subject whose paper has not yet been added.
-if (selectedClass === "SS 3") {
-    const availableSeniorBanks = (typeof questionBank !== "undefined" && questionBank["SS 3"]) || {};
-    list = list.filter(function (subject) {
+// For every senior class, show only subjects with an actual question bank.
+// This keeps the dropdown aligned with the papers loaded from question_bank.js
+// and sss_question_bank.js (including imported SS 1 Government and Physics papers).
+if (selectedClass.startsWith("SS")) {
+    const availableSeniorBanks = (typeof questionBank !== "undefined" && questionBank[selectedClass]) || {};
+    const availableSubjects = Object.keys(availableSeniorBanks).filter(function (subject) {
         return Array.isArray(availableSeniorBanks[subject]) && availableSeniorBanks[subject].length > 0;
+    });
+
+    // Keep the intended subject order while excluding subjects without papers.
+    list = seniorSubjects.filter(function (subject) {
+        return availableSubjects.includes(subject);
+    });
+
+    // Include any valid bank subject not already in the standard senior list.
+    availableSubjects.forEach(function (subject) {
+        if (!list.includes(subject)) list.push(subject);
     });
 }
 
