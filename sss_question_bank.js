@@ -352,17 +352,20 @@ const sssQuestionBank = {
                 "answer": "· (a) Identify two errors. (½ mark) — Answer: \"Me\" should be \"I\" (subject); \"is\" should be \"are\" (plural subject). · (b) Rewrite correctly. (½ mark) — Answer: \"My friend and I are going to school tomorrow.\""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Write a letter to the Principal of First Harvard Academy as the Head Boy/Head Girl, on behalf of the students, requesting stable electricity, preferably solar power. Give reasons why it is important and explain how it can effectively increase students' productivity.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "What are synonyms and antonyms?",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "What is comprehension?",
                 "answer": ""
             }
@@ -737,17 +740,20 @@ const sssQuestionBank = {
                 "correct": "b"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Evaluate: (a) \\log_{10} 1000 (b) 2^5 \\div 2^2.",
                 "answer": "(a) 3 (½); (b) 2^3=8 (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Solve: (a) x^2 - 5x + 6 = 0 (b) 2x + 3y = 12 and x = 3, find y.",
                 "answer": "(a) (x-2)(x-3)=0 \\Rightarrow x=2 or 3 (½); (b) 6+3y=12 \\Rightarrow y=2 (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "If A=\\{1,2,3,4\\} and B=\\{3,4,5\\}, find (a) A \\cup B (b) A \\cap B.",
                 "answer": "(a) \\{1,2,3,4,5\\} (½); (b) \\{3,4\\} (½)."
             },
@@ -1127,17 +1133,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define citizenship and state three qualities of a good citizen.",
                 "answer": "Citizenship is legal membership of a country (½); qualities — honesty, discipline, patriotism (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five national symbols and state the importance of any two.",
                 "answer": "Flag, anthem, coat of arms, pledge, currency (½); any two explained (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the difference between human rights and responsibilities.",
                 "answer": "Human rights are basic entitlements (½); responsibilities are duties owed to society (½)."
             },
@@ -1517,17 +1526,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five characteristics of living things and explain any two.",
                 "answer": "Movement, respiration, growth, reproduction, excretion (½); any two explained (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List three parts of a plant cell and state one function of each.",
                 "answer": "Cell wall (support), nucleus (controls activities), chloroplast (photosynthesis) — ⅓ each."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the difference between xylem and phloem.",
                 "answer": "Xylem transports water and minerals upward (½); phloem transports food (½)."
             },
@@ -1907,17 +1919,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Differentiate between an element, a compound and a mixture, giving one example of each.",
                 "answer": "Element — one type of atom (oxygen) (⅓); compound — elements chemically combined (water) (⅓); mixture — substances not chemically combined (air) (⅓)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Differentiate between physical and chemical changes, giving two examples of each.",
                 "answer": "Physical — reversible, no new substance (melting ice, dissolving salt) (½); chemical — irreversible, new substance (burning wood, rusting iron) (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Describe the structure of the atom.",
                 "answer": "Central nucleus containing protons and neutrons, with electrons orbiting in shells (1 mark)."
             },
@@ -2297,17 +2312,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Differentiate between scalar and vector quantities, giving two examples of each.",
                 "answer": "Scalar — magnitude only (mass, speed) (½); vector — magnitude and direction (force, velocity) (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "State Newton's three laws of motion.",
                 "answer": "(i) Law of inertia (½); (ii) F=ma (¼); (iii) action and reaction equal and opposite (¼)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the three methods of heat transfer with one example each.",
                 "answer": "Conduction (metal spoon), convection (boiling water), radiation (sunlight) — ⅓ each."
             },
@@ -2687,17 +2705,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define agriculture and state three importance of agriculture.",
                 "answer": "Agriculture is the practice of farming (½); importance — food, employment, raw materials (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five farm tools and state one use of each.",
                 "answer": "Hoe (digging), cutlass (clearing), rake (gathering), sickle (harvesting), watering can (watering) — ⅕ each."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the difference between sandy, clayey and loamy soil.",
                 "answer": "Sandy — drains quickly, poor water retention (⅓); clayey — holds water, heavy (⅓); loamy — best for farming, balanced (⅓)."
             },
@@ -3077,17 +3098,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define geography and state its two branches.",
                 "answer": "Geography is the study of the earth and its features (½); branches — physical and human geography (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the difference between rotation and revolution of the earth.",
                 "answer": "Rotation — earth spins on its axis (causes day and night) (½); revolution — earth moves around the sun (causes seasons) (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List the three types of rocks and state how each is formed.",
                 "answer": "Igneous (cooled magma), sedimentary (sediments), metamorphic (heat and pressure) — ⅓ each."
             },
@@ -3467,17 +3491,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define history and state three sources of Nigerian history.",
                 "answer": "History is the study of the past (½); sources — oral tradition, written records, archaeology (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Write short notes on the Nok culture.",
                 "answer": "Early Nigerian culture around 500 BC–AD 200, known for terracotta figures and early iron working, named after Nok village (1 mark)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Discuss the Trans-Saharan trade and its effects on West Africa.",
                 "answer": "Trade across the Sahara in gold, salt and slaves (½); effects — spread of Islam, growth of cities, cultural exchange (½)."
             },
@@ -3857,17 +3884,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define constitution and state two types.",
                 "answer": "A constitution is a body of rules guiding a country (½); types — written and unwritten (or rigid and flexible) (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the features of democracy.",
                 "answer": "Free elections, rule of law, majority rule, protection of human rights (1 mark for any four)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "State five functions of political parties.",
                 "answer": "Contest elections, mobilise voters, educate citizens, aggregate interests, check government (1 mark for any five)."
             },
@@ -4247,17 +4277,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Narrate the story of creation in five sentences.",
                 "answer": "God created light, sky, land, plants, sun/moon/stars, animals and man in six days and rested on the seventh (1 mark for accurate 5-sentence summary)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five of the Ten Commandments and explain any two.",
                 "answer": "Any five commandments (½); explanation of any two (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Write five lessons from the life of Joseph.",
                 "answer": "Forgiveness, faith in God, patience, humility, resisting temptation (1 mark for any five)."
             },
@@ -4637,17 +4670,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define literature and state its three forms.",
                 "answer": "Literature is the artistic expression of ideas (½); forms — prose, drama, poetry (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five elements of prose and explain any two.",
                 "answer": "Plot, character, setting, theme, style (½); any two explained (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the difference between a simile and a metaphor.",
                 "answer": "Simile uses \"like\" or \"as\" (½); metaphor makes a direct comparison without \"like/as\" (½)."
             },
@@ -5027,17 +5063,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define marketing and state its scope.",
                 "answer": "Marketing is the distribution and promotion of goods/services to consumers (½); scope — product, price, place, promotion (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five functions of marketing.",
                 "answer": "Buying, selling, transporting, storing, promoting (1 mark for any five)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the four Ps of the marketing mix.",
                 "answer": "Product (goods/services), price (amount charged), place (distribution), promotion (awareness) — ¼ each."
             },
@@ -5422,17 +5461,20 @@ const sssQuestionBank = {
                 "answer": "· (a) Formula to add scores in cells A1 to A5 (½ mark) — Answer: =SUM(A1:A5) · (b) Formula to find the average (½ mark) — Answer: =AVERAGE(A1:A5)"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the following: (a) Data (b) Information (c) Computer (d) Hardware (e) Software.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain and illustrate the data cycle process with a diagram.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Differentiate between hardware and software, giving examples of each.",
                 "answer": ""
             }
@@ -5790,17 +5832,20 @@ const sssQuestionBank = {
                 "answer": "· (a) Identify two errors. (½ mark) — Answer: \"Me\" should be \"I\"; \"is\" should be \"are\". · (b) Rewrite correctly. (½ mark) — Answer: \"My friend and I are going to school tomorrow.\""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Mention ten idioms and give their meanings. (b) What does comprehension mean? Differentiate between comprehension for specific details and comprehension for general idea.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the meaning of the following: argumentative, narrative, expository, descriptive, informal writing and formal writing.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Write a formal letter to your principal requesting permission to organise a debate competition as the Students' Union President.",
                 "answer": ""
             }
@@ -6156,17 +6201,20 @@ const sssQuestionBank = {
                 "answer": "· (a) What offence has been committed? (½ mark) — Answer: Corruption/embezzlement of public funds. · (b) State two effects on the community. (½ mark) — Answer: Poor roads; poverty/ underdevelopment."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the term \"Constitution\". (b) Is a Constitution important in a country? Discuss and give your reasons.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Differentiate between a rigid Constitution and a flexible Constitution.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the concept of law and order. (b) What are fundamental human rights? List them.",
                 "answer": ""
             }
@@ -6541,17 +6589,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five characteristics of living things and explain any two.",
                 "answer": "Movement, respiration, growth, reproduction, excretion (½); any two explained (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List three parts of a plant cell and state one function of each.",
                 "answer": "Cell wall (support), nucleus (controls activities), chloroplast (photosynthesis) — ⅓ each."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the difference between xylem and phloem.",
                 "answer": "Xylem transports water and minerals upward (½); phloem transports food (½)."
             },
@@ -6931,17 +6982,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "State Boyle's law and Charles' law.",
                 "answer": "Boyle's law — pressure is inversely proportional to volume at constant temperature (½); Charles' law — volume is directly proportional to temperature at constant pressure (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Differentiate between ionic and covalent bonding.",
                 "answer": "Ionic — transfer of electrons between metals and non-metals (½); covalent — sharing of electrons between non-metals (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List three types of solutions and give one example of each.",
                 "answer": "Solid (alloy), liquid (salt solution), gaseous (air) — ⅓ each."
             },
@@ -7321,17 +7375,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define agricultural mechanization and state three examples of farm machines.",
                 "answer": "Mechanization is the use of machines in farming (½); examples — tractor, harvester, plough (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five crop pests and state one control method for each.",
                 "answer": "Insects (insecticides), rodents (traps), birds (scarecrows), weeds (herbicides), nematodes (crop rotation) — ⅕ each."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the difference between pasture and forage crops.",
                 "answer": "Pasture — grass for grazing (½); forage — crops grown for livestock feed (½)."
             },
@@ -7711,17 +7768,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Differentiate y = 3x^2 + 2x + 1.",
                 "answer": "\\frac{dy}{dx} = 6x + 2 (1 mark)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Integrate \\int (2x + 3) \\, dx.",
                 "answer": "x^2 + 3x + c (1 mark)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "State three trigonometric identities.",
                 "answer": "\\sin^2\\theta + \\cos^2\\theta = 1; 1 + \\tan^2\\theta = \\sec^2\\theta; 1 + \\cot^2\\theta = \\csc^2\\theta (⅓ each)."
             },
@@ -8101,17 +8161,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List the three layers of the earth's internal structure.",
                 "answer": "Crust, mantle, core (1 mark)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the three types of rocks and how each is formed.",
                 "answer": "Igneous (cooled magma), sedimentary (sediments), metamorphic (heat and pressure) — ⅓ each."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "State the two seasons in Nigeria and their months.",
                 "answer": "Rainy season (April–October); dry season (November–March) — ½ each."
             },
@@ -8491,17 +8554,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the principles of indirect rule.",
                 "answer": "Ruling through traditional rulers and native courts under British supervision (1 mark)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "State five factors for the growth of nationalism in Nigeria.",
                 "answer": "Education, discrimination, press, trade unions, exposure to world affairs (1 mark for any five)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five nationalist leaders and state one contribution of each.",
                 "answer": "Azikiwe (press), Awolowo (Action Group), Bello (NPC), Balewa (first PM), Macaulay (NNDP) — ⅕ each."
             },
@@ -8881,17 +8947,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Narrate the division of Israel under Rehoboam and Jeroboam.",
                 "answer": "After Solomon, Rehoboam's harshness caused the northern tribes under Jeroboam to break away, forming Israel (North) and Judah (South) (1 mark)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Describe Elijah's contest with the prophets of Baal on Mount Carmel.",
                 "answer": "Elijah challenged 450 prophets of Baal; God answered with fire, proving He is the true God (1 mark)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five prophets and state one message of each.",
                 "answer": "Elijah (turn to God), Elisha (God's power), Isaiah (repentance), Jeremiah (judgment), Amos (justice) — ⅕ each."
             },
@@ -9271,17 +9340,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define literature and state its three forms.",
                 "answer": "Literature is the artistic expression of ideas (½); forms — prose, drama, poetry (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five elements of prose and explain any two.",
                 "answer": "Plot, character, setting, theme, style (½); any two explained (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the difference between a simile and a metaphor.",
                 "answer": "Simile uses \"like\" or \"as\" (½); metaphor makes a direct comparison without \"like/as\" (½)."
             },
@@ -9661,17 +9733,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define marketing and state its scope.",
                 "answer": "Marketing is the distribution and promotion of goods/services to consumers (½); scope — product, price, place, promotion (½)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five functions of marketing.",
                 "answer": "Buying, selling, transporting, storing, promoting (1 mark for any five)."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the four Ps of the marketing mix.",
                 "answer": "Product (goods/services), price (amount charged), place (distribution), promotion (awareness) — ¼ each."
             },
@@ -10027,22 +10102,26 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Convert the following decimal numbers to binary and vice versa: (a) 45₁₀ (b) 1101₂ (c) 100₁₀ (d) 10110₂.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "What is a spreadsheet? Mention three spreadsheet packages you know.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define a computer network. List and explain the types of networks.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "What is the Internet? List and explain five uses of the Internet.",
                 "answer": ""
             }
@@ -10243,17 +10322,20 @@ const sssQuestionBank = {
                 "correct": "b"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Narrate the death and resurrection of Jesus Christ.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the Great Commission.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five lessons from the teachings of Jesus on prayer and faith.",
                 "answer": ""
             },
@@ -10601,17 +10683,20 @@ const sssQuestionBank = {
                 "correct": "c"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Discuss the Nigerian independence movement.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the causes and effects of the Nigerian Civil War.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five international organisations Nigeria belongs to and state one benefit of membership.",
                 "answer": ""
             },
@@ -10951,17 +11036,20 @@ const sssQuestionBank = {
                 "correct": "d"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Differentiate between a sole proprietorship and a partnership.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the difference between the money market and the capital market.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "State five sources of business finance.",
                 "answer": ""
             },
@@ -11317,17 +11405,20 @@ const sssQuestionBank = {
                 "correct": "d"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define marketing and state its nature.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the difference between branding and packaging.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "State five emerging trends in marketing.",
                 "answer": ""
             },
@@ -11763,17 +11854,20 @@ const sssQuestionBank = {
                 "correct": "b"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the Malthusian theory of population.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "State five causes of urbanization.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the importance of transport and communication.",
                 "answer": ""
             },
@@ -12369,17 +12463,20 @@ const sssQuestionBank = {
                 "correct": "c"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "State three evidence of evolution.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain energy flow in an ecosystem.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "List five causes of pollution and state one control measure.",
                 "answer": ""
             },
@@ -12759,17 +12856,20 @@ const sssQuestionBank = {
                 "correct": "d"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Differentiate between alkanes, alkenes and alkynes.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "State three uses of ethanol.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Describe the test for unsaturation using bromine water.",
                 "answer": ""
             },
@@ -13149,17 +13249,20 @@ const sssQuestionBank = {
                 "correct": "a"
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "State three properties of waves.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Differentiate between alpha, beta and gamma radiation.",
                 "answer": ""
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Explain the photoelectric effect.",
                 "answer": ""
             },
@@ -13536,15 +13639,18 @@ const sssQuestionBank = {
                 "answer": "(a) What type of software will you use? — Word processing software (e.g. Microsoft Word). (b) Mention your step-by-step process from starting until saving the document."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Define computer network and explain the following network types with examples: (a) LAN (b) MAN (c) WAN (d) PAN."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "What is e-commerce? Explain the following types: (a) B2B (b) B2C (c) C2C."
             },
             {
-                "type": "theory",
+                {
+                  "type": "theory",
                 "question": "Mention three emerging technologies you know."
             },
             {
@@ -13557,6 +13663,8 @@ const sssQuestionBank = {
             }
         ]
     }
+};
+
 // SS2 and SS3 Mathematics: shared examination paper and marking-key answers.
 const ss2ss3Mathematics = [
   {
@@ -13927,17 +14035,20 @@ const ss2ss3Mathematics = [
     "d": "2500",
     "correct": "b"
   },
-"type": "theory",
+{
+  "type": "theory",
     "question": "Using logarithm tables, evaluate 45.6 × 0.0732 × 8.14, giving your answer correct to 3 significant figures.",
     "answer": ""
   },
   {
-    "type": "theory",
+    {
+      "type": "theory",
     "question": "In triangle XYZ, XY = 8 cm, XZ = 5 cm and ∠YXZ = 132°. Using the cosine rule, calculate the length of YZ, correct to 3 significant figures.",
     "answer": ""
   },
   {
-    "type": "theory",
+    {
+      "type": "theory",
     "question": "Solve the equation 3^(2x) − 12(3^x) + 27 = 0.",
     "answer": ""
   },
@@ -14320,17 +14431,20 @@ const ss2ss3Physics = [
     "d": "Kilogram",
     "correct": "a"
   },
-"type": "theory",
+{
+  "type": "theory",
     "question": "(a) State Archimedes' principle. (2 marks) (b) A body weighs 18 N in air and 13 N when completely immersed in water. Calculate the upthrust acting on the body. (3 marks)",
     "answer": "Archimedes' principle: A body wholly or partially immersed in a fluid experiences an upthrust equal to the weight of the fluid displaced. Upthrust = weight in air − apparent weight = 18 − 13 = 5 N."
   },
   {
-    "type": "theory",
+    {
+      "type": "theory",
     "question": "A stone of volume 0.004 m³ is completely immersed in water. Calculate the upthrust acting on it. (Density of water = 1,000 kg/m³; g = 10 m/s².)",
     "answer": "U = ρVg = 1,000 × 0.004 × 10 = 40 N."
   },
   {
-    "type": "theory",
+    {
+      "type": "theory",
     "question": "A wooden block floats on water and displaces 0.006 m³ of water. Calculate the weight of the block. (Density of water = 1,000 kg/m³; g = 10 m/s².)",
     "answer": "By the law of flotation, weight of block = weight of displaced water. W = ρVg = 1,000 × 0.006 × 10 = 60 N."
   },
@@ -14343,7 +14457,6 @@ const ss2ss3Physics = [
 sssQuestionBank["SS 2"]["Physics"] = ss2ss3Physics;
 sssQuestionBank["SS 3"]["Physics"] = ss2ss3Physics;
 
-};
 // SSS 3 Citizenship & Heritage Studies (common paper for Art and Science)
 sssQuestionBank["SS 3"]["CHS"] = [
   {
@@ -14707,15 +14820,18 @@ sssQuestionBank["SS 3"]["CHS"] = [
     "correct": "d"
   },
   {
-    "type": "theory",
+    {
+      "type": "theory",
     "question": "Define fundamental human rights and list five examples."
   },
   {
-    "type": "theory",
+    {
+      "type": "theory",
     "question": "Explain three causes of corruption in Nigeria."
   },
   {
-    "type": "theory",
+    {
+      "type": "theory",
     "question": "State five duties of a citizen."
   },
   {
