@@ -214,7 +214,22 @@ list = primary4to6Subjects;
 // This keeps the dropdown aligned with the papers loaded from question_bank.js
 // and sss_question_bank.js (including imported SS 1 Government and Physics papers).
 if (selectedClass.startsWith("SS")) {
-    const availableSeniorBanks = (typeof questionBank !== "undefined" && questionBank[selectedClass]) || {};
+    // Merge imported senior papers here as a safeguard before building the dropdown.
+    // This ensures subjects such as SS 1 Commerce are available even if the main
+    // question-bank merge has not populated questionBank yet.
+    const importedSeniorBanks = (typeof sssQuestionBank !== "undefined" && sssQuestionBank[selectedClass]) || {};
+    if (typeof questionBank !== "undefined") {
+        questionBank[selectedClass] = Object.assign(
+            questionBank[selectedClass] || {},
+            importedSeniorBanks
+        );
+    }
+
+    const availableSeniorBanks = Object.assign(
+        {},
+        (typeof questionBank !== "undefined" && questionBank[selectedClass]) || {},
+        importedSeniorBanks
+    );
     const availableSubjects = Object.keys(availableSeniorBanks).filter(function (subject) {
         return Array.isArray(availableSeniorBanks[subject]) && availableSeniorBanks[subject].length > 0;
     });
