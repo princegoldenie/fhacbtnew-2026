@@ -5224,37 +5224,37 @@ const sssQuestionBank = {
                 "d": "none",
                 "correct": "a"
             },
-            {
-                "question": "A spreadsheet is used for ______.",
-                "a": "calculations and data analysis",
-                "b": "drawing",
-                "c": "typing letters",
-                "d": "gaming",
+                        {
+                "question": "Raw facts and figures are called ______.",
+                "a": "data",
+                "b": "information",
+                "c": "software",
+                "d": "hardware",
                 "correct": "a"
             },
-            {
-                "question": "A formula in a spreadsheet begins with ______.",
-                "a": "=",
-                "b": "+",
-                "c": "–",
-                "d": "*",
-                "correct": "a"
+                        {
+                "question": "A computer is an electronic device that accepts data, processes it and produces ______.",
+                "a": "noise",
+                "b": "information",
+                "c": "paper",
+                "d": "electricity",
+                "correct": "b"
             },
-            {
-                "question": "The SUM function is used to ______.",
-                "a": "add numbers",
-                "b": "subtract",
-                "c": "multiply",
-                "d": "divide",
-                "correct": "a"
+                        {
+                "question": "Which of these is a component of a computer system?",
+                "a": "Furniture only",
+                "b": "Food",
+                "c": "Hardware",
+                "d": "Clothing",
+                "correct": "c"
             },
-            {
-                "question": "The AVERAGE function calculates the ______.",
-                "a": "mean",
-                "b": "sum",
-                "c": "product",
-                "d": "difference",
-                "correct": "a"
+                        {
+                "question": "Which statement about computer devices and software is correct?",
+                "a": "A keyboard is an output device",
+                "b": "A monitor is an input device",
+                "c": "A printer is system software",
+                "d": "A keyboard is an input device",
+                "correct": "d"
             },
             {
                 "question": "A database is an organised collection of ______.",
