@@ -5233,28 +5233,28 @@ const sssQuestionBank = {
                 "correct": "a"
             },
                         {
-                "question": "A computer is an electronic device that accepts data, processes it and produces ______.",
-                "a": "noise",
-                "b": "information",
-                "c": "paper",
-                "d": "electricity",
+                "question": "A computer system is made up of hardware, software and ______.",
+                "a": "food",
+                "b": "peopleware",
+                "c": "water",
+                "d": "furniture",
                 "correct": "b"
             },
                         {
-                "question": "Which of these is a component of a computer system?",
-                "a": "Furniture only",
-                "b": "Food",
-                "c": "Hardware",
-                "d": "Clothing",
+                "question": "Which pair contains an input device and an output device, in that order?",
+                "a": "Monitor and keyboard",
+                "b": "Printer and mouse",
+                "c": "Keyboard and monitor",
+                "d": "Speaker and scanner",
                 "correct": "c"
             },
                         {
-                "question": "Which statement about computer devices and software is correct?",
-                "a": "A keyboard is an output device",
-                "b": "A monitor is an input device",
-                "c": "A printer is system software",
-                "d": "A keyboard is an input device",
-                "correct": "d"
+                "question": "Which of these is an example of application software?",
+                "a": "Microsoft Word",
+                "b": "A keyboard",
+                "c": "A monitor",
+                "d": "A mouse",
+                "correct": "a"
             },
             {
                 "question": "A database is an organised collection of ______.",
