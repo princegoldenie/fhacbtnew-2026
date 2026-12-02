@@ -13983,6 +13983,432 @@ const ss2ss3Mathematics = [
 sssQuestionBank["SS 2"]["Mathematics"] = ss2ss3Mathematics;
 sssQuestionBank["SS 3"]["Mathematics"] = ss2ss3Mathematics;
 
+// SS2 and SS3 Physics: shared examination paper and marking-scheme answers.
+const ss2ss3Physics = [
+  {
+    "question": "Which of the following best describes a fluid?",
+    "a": "A substance that can flow",
+    "b": "A substance that cannot change shape",
+    "c": "A solid object",
+    "d": "A substance with a fixed shape",
+    "correct": "a"
+  },
+  {
+    "question": "Which of these is an example of a liquid?",
+    "a": "Air",
+    "b": "Water",
+    "c": "Oxygen",
+    "d": "Carbon dioxide",
+    "correct": "b"
+  },
+  {
+    "question": "Which of the following is a gas?",
+    "a": "Kerosene",
+    "b": "Milk",
+    "c": "Oxygen",
+    "d": "Mercury",
+    "correct": "c"
+  },
+  {
+    "question": "A major difference between liquids and gases is that liquids:",
+    "a": "Have a fixed volume",
+    "b": "Have no mass",
+    "c": "Cannot flow",
+    "d": "Have no volume",
+    "correct": "a"
+  },
+  {
+    "question": "Gases differ from liquids because gases:",
+    "a": "Have a fixed shape",
+    "b": "Fill the container completely",
+    "c": "Cannot be compressed",
+    "d": "Always have a fixed volume",
+    "correct": "b"
+  },
+  {
+    "question": "Pressure is defined as:",
+    "a": "Force × area",
+    "b": "Force per unit area",
+    "c": "Mass per unit volume",
+    "d": "Work done per unit time",
+    "correct": "b"
+  },
+  {
+    "question": "The SI unit of pressure is the:",
+    "a": "Newton",
+    "b": "Joule",
+    "c": "Pascal",
+    "d": "Watt",
+    "correct": "c"
+  },
+  {
+    "question": "The SI unit of force is the:",
+    "a": "Pascal",
+    "b": "Newton",
+    "c": "Kilogram",
+    "d": "Metre",
+    "correct": "b"
+  },
+  {
+    "question": "Pressure is calculated using the formula:",
+    "a": "P = F/A",
+    "b": "P = FA",
+    "c": "P = m/V",
+    "d": "P = Fg",
+    "correct": "a"
+  },
+  {
+    "question": "If the same force acts on a smaller area, the pressure:",
+    "a": "Decreases",
+    "b": "Increases",
+    "c": "Remains zero",
+    "d": "Does not change",
+    "correct": "b"
+  },
+  {
+    "question": "Which of the following affects pressure in a liquid?",
+    "a": "Depth",
+    "b": "Colour",
+    "c": "Shape of the container only",
+    "d": "Smell",
+    "correct": "a"
+  },
+  {
+    "question": "The pressure in a liquid increases as:",
+    "a": "Depth increases",
+    "b": "Depth decreases",
+    "c": "Temperature becomes zero",
+    "d": "The container becomes wider",
+    "correct": "a"
+  },
+  {
+    "question": "Pressure at a point in a liquid depends on its:",
+    "a": "Density and depth",
+    "b": "Colour and mass",
+    "c": "Shape and size only",
+    "d": "Surface area only",
+    "correct": "a"
+  },
+  {
+    "question": "The formula for pressure due to a liquid column is:",
+    "a": "P = ρgh",
+    "b": "P = mg",
+    "c": "P = F × A",
+    "d": "P = V/t",
+    "correct": "a"
+  },
+  {
+    "question": "In the formula P = ρgh, the symbol ρ represents:",
+    "a": "Pressure",
+    "b": "Density",
+    "c": "Depth",
+    "d": "Force",
+    "correct": "b"
+  },
+  {
+    "question": "In the formula P = ρgh, h represents:",
+    "a": "Height or depth of the liquid",
+    "b": "Mass of the liquid",
+    "c": "Area of the base",
+    "d": "Volume of the liquid",
+    "correct": "a"
+  },
+  {
+    "question": "The density of pure water is approximately:",
+    "a": "100 kg/m³",
+    "b": "500 kg/m³",
+    "c": "1,000 kg/m³",
+    "d": "10,000 kg/m³",
+    "correct": "c"
+  },
+  {
+    "question": "Calculate the pressure produced by a force of 20 N acting on an area of 4 m².",
+    "a": "5 Pa",
+    "b": "16 Pa",
+    "c": "24 Pa",
+    "d": "80 Pa",
+    "correct": "a"
+  },
+  {
+    "question": "A force of 60 N acts on an area of 3 m². Find the pressure.",
+    "a": "15 Pa",
+    "b": "20 Pa",
+    "c": "30 Pa",
+    "d": "180 Pa",
+    "correct": "b"
+  },
+  {
+    "question": "Calculate the pressure at a depth of 2 m in water. (ρ = 1,000 kg/m³, g = 10 m/s²)",
+    "a": "2,000 Pa",
+    "b": "5,000 Pa",
+    "c": "20,000 Pa",
+    "d": "200,000 Pa",
+    "correct": "c"
+  },
+  {
+    "question": "At the same depth, a liquid with greater density produces:",
+    "a": "Lower pressure",
+    "b": "Greater pressure",
+    "c": "No pressure",
+    "d": "The same pressure in every case",
+    "correct": "b"
+  },
+  {
+    "question": "Atmospheric pressure is caused mainly by:",
+    "a": "The weight of air",
+    "b": "The weight of water only",
+    "c": "The movement of rocks",
+    "d": "The heat of the Sun",
+    "correct": "a"
+  },
+  {
+    "question": "A device used to measure atmospheric pressure is a:",
+    "a": "Thermometer",
+    "b": "Barometer",
+    "c": "Hydrometer",
+    "d": "Ammeter",
+    "correct": "b"
+  },
+  {
+    "question": "Which statement about pressure in a liquid is correct?",
+    "a": "It acts only downwards",
+    "b": "It acts in all directions",
+    "c": "It acts only upwards",
+    "d": "It acts only at the surface",
+    "correct": "b"
+  },
+  {
+    "question": "The pressure at the same depth in the same liquid is:",
+    "a": "The same",
+    "b": "Always different",
+    "c": "Zero",
+    "d": "Dependent only on container shape",
+    "correct": "a"
+  },
+  {
+    "question": "Archimedes' principle states that a body wholly or partially immersed in a fluid experiences an upthrust equal to the:",
+    "a": "Weight of the body",
+    "b": "Weight of the fluid displaced",
+    "c": "Volume of the body",
+    "d": "Mass of the container",
+    "correct": "b"
+  },
+  {
+    "question": "Upthrust is also known as:",
+    "a": "Friction",
+    "b": "Buoyant force",
+    "c": "Gravitational force",
+    "d": "Magnetic force",
+    "correct": "b"
+  },
+  {
+    "question": "The formula for upthrust is:",
+    "a": "U = ρVg",
+    "b": "U = m/V",
+    "c": "U = F/A",
+    "d": "U = ρgh",
+    "correct": "a"
+  },
+  {
+    "question": "A body displaces 0.03 m³ of water. Calculate the upthrust. (ρ = 1,000 kg/m³, g = 10 m/s²)",
+    "a": "30 N",
+    "b": "100 N",
+    "c": "300 N",
+    "d": "3,000 N",
+    "correct": "c"
+  },
+  {
+    "question": "An object weighs 15 N in air and 12 N when immersed in water. Find the upthrust.",
+    "a": "3 N",
+    "b": "12 N",
+    "c": "15 N",
+    "d": "27 N",
+    "correct": "a"
+  },
+  {
+    "question": "A body immersed in a liquid appears to weigh less because of:",
+    "a": "Friction",
+    "b": "Upthrust",
+    "c": "Air resistance",
+    "d": "Magnetism",
+    "correct": "b"
+  },
+  {
+    "question": "The apparent loss in weight of a body immersed in a fluid is equal to its:",
+    "a": "Mass",
+    "b": "Upthrust",
+    "c": "Volume",
+    "d": "Density",
+    "correct": "b"
+  },
+  {
+    "question": "The law of flotation states that a floating body displaces a fluid whose weight is:",
+    "a": "Less than its own weight",
+    "b": "Equal to its own weight",
+    "c": "Greater than its own weight",
+    "d": "Always zero",
+    "correct": "b"
+  },
+  {
+    "question": "A body will float in a liquid when its average density is:",
+    "a": "Greater than the liquid density",
+    "b": "Less than the liquid density",
+    "c": "Always zero",
+    "d": "Equal to air density only",
+    "correct": "b"
+  },
+  {
+    "question": "A ship floats on water because:",
+    "a": "It has no weight",
+    "b": "It displaces water equal to its weight",
+    "c": "Water has no pressure",
+    "d": "Its material is lighter than air",
+    "correct": "b"
+  },
+  {
+    "question": "Which of these is an example of a hydraulic machine?",
+    "a": "Hydraulic press",
+    "b": "Bicycle bell",
+    "c": "Thermometer",
+    "d": "Pendulum",
+    "correct": "a"
+  },
+  {
+    "question": "Pascal's principle states that pressure applied to an enclosed fluid is:",
+    "a": "Lost immediately",
+    "b": "Transmitted equally in all directions",
+    "c": "Transmitted only downwards",
+    "d": "Changed into heat only",
+    "correct": "b"
+  },
+  {
+    "question": "The formula used in a hydraulic press is:",
+    "a": "F₁/A₁ = F₂/A₂",
+    "b": "F₁A₁ = F₂/A₂",
+    "c": "F = ma",
+    "d": "P = ρgh",
+    "correct": "a"
+  },
+  {
+    "question": "A hydraulic press works based on:",
+    "a": "Archimedes' principle",
+    "b": "Pascal's principle",
+    "c": "The law of flotation",
+    "d": "The law of reflection",
+    "correct": "b"
+  },
+  {
+    "question": "If a hydraulic system has equal pressure in both pistons, then:",
+    "a": "F₁/A₁ = F₂/A₂",
+    "b": "F₁ = A₁ + A₂",
+    "c": "F₁ = F₂ + A₁",
+    "d": "A₁ = F₁F₂",
+    "correct": "a"
+  },
+  {
+    "question": "A machine is a device that makes work:",
+    "a": "Easier to do",
+    "b": "Disappear",
+    "c": "Impossible",
+    "d": "Always faster",
+    "correct": "a"
+  },
+  {
+    "question": "Which of these is a simple machine?",
+    "a": "Pulley",
+    "b": "Battery",
+    "c": "Bulb",
+    "d": "Thermometer",
+    "correct": "a"
+  },
+  {
+    "question": "Work is done when a force:",
+    "a": "Acts without movement",
+    "b": "Moves an object through a distance",
+    "c": "Is balanced by another force",
+    "d": "Changes colour",
+    "correct": "b"
+  },
+  {
+    "question": "The SI unit of work is the:",
+    "a": "Watt",
+    "b": "Joule",
+    "c": "Pascal",
+    "d": "Newton",
+    "correct": "b"
+  },
+  {
+    "question": "Energy is defined as the ability to:",
+    "a": "Occupy space",
+    "b": "Do work",
+    "c": "Measure pressure",
+    "d": "Produce mass",
+    "correct": "b"
+  },
+  {
+    "question": "The SI unit of energy is the:",
+    "a": "Joule",
+    "b": "Pascal",
+    "c": "Metre",
+    "d": "Kilogram",
+    "correct": "a"
+  },
+  {
+    "question": "Which of the following is a form of energy?",
+    "a": "Kinetic energy",
+    "b": "Pressure",
+    "c": "Density",
+    "d": "Upthrust",
+    "correct": "a"
+  },
+  {
+    "question": "A body at rest at a height above the ground possesses:",
+    "a": "Chemical pressure",
+    "b": "Gravitational potential energy",
+    "c": "Only sound energy",
+    "d": "No energy",
+    "correct": "b"
+  },
+  {
+    "question": "A moving object possesses:",
+    "a": "Kinetic energy",
+    "b": "Only potential energy",
+    "c": "No energy",
+    "d": "Atmospheric pressure",
+    "correct": "a"
+  },
+  {
+    "question": "Which of the following is a correct unit for density?",
+    "a": "kg/m³",
+    "b": "N/m²",
+    "c": "J/s",
+    "d": "m/s²",
+    "correct": "a"
+  },
+  {
+    "type": "theory",
+    "question": "(a) State Archimedes' principle. (2 marks) (b) A body weighs 18 N in air and 13 N when completely immersed in water. Calculate the upthrust acting on the body. (3 marks)",
+    "answer": "Archimedes' principle: A body wholly or partially immersed in a fluid experiences an upthrust equal to the weight of the fluid displaced. Upthrust = weight in air − apparent weight = 18 − 13 = 5 N."
+  },
+  {
+    "type": "theory",
+    "question": "A stone of volume 0.004 m³ is completely immersed in water. Calculate the upthrust acting on it. (Density of water = 1,000 kg/m³; g = 10 m/s².)",
+    "answer": "U = ρVg = 1,000 × 0.004 × 10 = 40 N."
+  },
+  {
+    "type": "theory",
+    "question": "A wooden block floats on water and displaces 0.006 m³ of water. Calculate the weight of the block. (Density of water = 1,000 kg/m³; g = 10 m/s².)",
+    "answer": "By the law of flotation, weight of block = weight of displaced water. W = ρVg = 1,000 × 0.006 × 10 = 60 N."
+  },
+  {
+    "type": "caseStudy",
+    "question": "A student carries out an experiment using a solid object of volume 0.002 m³. The object is suspended from a spring balance and lowered completely into a liquid of density 800 kg/m³. Its weight in air is 30 N. Take g = 10 m/s². (a) Calculate the upthrust on the object. (2 marks) (b) Calculate the apparent weight of the object in the liquid. (2 marks) (c) State the principle used in the calculation. (1 mark)",
+    "answer": "(a) U = ρVg = 800 × 0.002 × 10 = 16 N. (b) Apparent weight = weight in air − upthrust = 30 − 16 = 14 N. (c) Archimedes' principle."
+  }
+];
+sssQuestionBank["SS 2"]["Physics"] = ss2ss3Physics;
+sssQuestionBank["SS 3"]["Physics"] = ss2ss3Physics;
+
 };
 // SSS 3 Citizenship & Heritage Studies (common paper for Art and Science)
 sssQuestionBank["SS 3"]["CHS"] = [
