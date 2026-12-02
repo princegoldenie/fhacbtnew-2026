@@ -13557,6 +13557,432 @@ const sssQuestionBank = {
             }
         ]
     }
+// SS2 and SS3 Mathematics: shared examination paper and marking-key answers.
+const ss2ss3Mathematics = [
+  {
+    "question": "Convert 1101₂ to a number in base ten.",
+    "a": "11",
+    "b": "13",
+    "c": "14",
+    "d": "15",
+    "correct": "b"
+  },
+  {
+    "question": "Express 10110₂ as a number in base ten.",
+    "a": "20",
+    "b": "24",
+    "c": "22",
+    "d": "26",
+    "correct": "c"
+  },
+  {
+    "question": "Convert 25₁₀ to a number in base two.",
+    "a": "10011₂",
+    "b": "11010₂",
+    "c": "10101₂",
+    "d": "11001₂",
+    "correct": "d"
+  },
+  {
+    "question": "Convert 47₁₀ to a number in base eight.",
+    "a": "75₈",
+    "b": "57₈",
+    "c": "67₈",
+    "d": "56₈",
+    "correct": "b"
+  },
+  {
+    "question": "Express 134₅ as a number in base ten.",
+    "a": "44",
+    "b": "34",
+    "c": "48",
+    "d": "54",
+    "correct": "a"
+  },
+  {
+    "question": "Convert 52₁₀ to a number in base five.",
+    "a": "220₅",
+    "b": "212₅",
+    "c": "202₅",
+    "d": "102₅",
+    "correct": "c"
+  },
+  {
+    "question": "Express 213₄ as a number in base ten.",
+    "a": "33",
+    "b": "39",
+    "c": "41",
+    "d": "45",
+    "correct": "b"
+  },
+  {
+    "question": "Convert 36₁₀ to a number in base three.",
+    "a": "1010₃",
+    "b": "1101₃",
+    "c": "1100₃",
+    "d": "1001₃",
+    "correct": "c"
+  },
+  {
+    "question": "Convert 1011₂ to a number in base eight.",
+    "a": "13₈",
+    "b": "11₈",
+    "c": "14₈",
+    "d": "31₈",
+    "correct": "a"
+  },
+  {
+    "question": "Convert 24₈ to a number in base two.",
+    "a": "10010₂",
+    "b": "11000₂",
+    "c": "10100₂",
+    "d": "10110₂",
+    "correct": "c"
+  },
+  {
+    "question": "Convert 63₈ to a number in base five.",
+    "a": "211₅",
+    "b": "201₅",
+    "c": "102₅",
+    "d": "210₅",
+    "correct": "b"
+  },
+  {
+    "question": "Convert 0.625₁₀ to a number in base two.",
+    "a": "0.110₂",
+    "b": "0.011₂",
+    "c": "0.100₂",
+    "d": "0.101₂",
+    "correct": "d"
+  },
+  {
+    "question": "Evaluate 111₂ + 101₂, leaving your answer in base two.",
+    "a": "1000₂",
+    "b": "1010₂",
+    "c": "1100₂",
+    "d": "1110₂",
+    "correct": "c"
+  },
+  {
+    "question": "If A = {2, 4, 6, 8, 10}, how many elements are in A?",
+    "a": "4",
+    "b": "5",
+    "c": "6",
+    "d": "10",
+    "correct": "b"
+  },
+  {
+    "question": "If S = {x : x is an even number, 0 < x < 12}, list the elements of S.",
+    "a": "{2, 4, 6, 8, 10}",
+    "b": "{2, 4, 6, 8, 10, 12}",
+    "c": "{0, 2, 4, 6, 8, 10}",
+    "d": "{1, 3, 5, 7, 9, 11}",
+    "correct": "a"
+  },
+  {
+    "question": "If P = {1, 2, 3, 4} and Q = {3, 4, 5, 6}, find P ∩ Q.",
+    "a": "{3, 4}",
+    "b": "{1, 2}",
+    "c": "{5, 6}",
+    "d": "{1, 2, 3, 4, 5, 6}",
+    "correct": "a"
+  },
+  {
+    "question": "If X = {1, 3, 5} and Y = {3, 5, 7, 9}, find X ∪ Y.",
+    "a": "{3, 5}",
+    "b": "{1, 3, 5, 7, 9}",
+    "c": "{7, 9}",
+    "d": "{3, 5, 7, 9}",
+    "correct": "b"
+  },
+  {
+    "question": "How many subsets does the set {a, b} have?",
+    "a": "2",
+    "b": "3",
+    "c": "8",
+    "d": "4",
+    "correct": "d"
+  },
+  {
+    "question": "The two shorter sides of a right-angled triangle are 6 cm and 8 cm. Find the length of the hypotenuse.",
+    "a": "7 cm",
+    "b": "10 cm",
+    "c": "12 cm",
+    "d": "14 cm",
+    "correct": "b"
+  },
+  {
+    "question": "The hypotenuse of a right-angled triangle is 13 cm and one of the other sides is 5 cm. Find the third side.",
+    "a": "8 cm",
+    "b": "10 cm",
+    "c": "12 cm",
+    "d": "18 cm",
+    "correct": "c"
+  },
+  {
+    "question": "A ladder 17 m long leans against a vertical wall. Its foot is 8 m from the wall. How high up the wall does it reach?",
+    "a": "15 m",
+    "b": "9 m",
+    "c": "12 m",
+    "d": "25 m",
+    "correct": "a"
+  },
+  {
+    "question": "A rectangle is 12 cm long and 5 cm wide. Find the length of its diagonal.",
+    "a": "7 cm",
+    "b": "11 cm",
+    "c": "17 cm",
+    "d": "13 cm",
+    "correct": "d"
+  },
+  {
+    "question": "A right-angled triangle has two shorter sides of 2 cm and 3 cm. Find the length of its hypotenuse.",
+    "a": "√13 cm",
+    "b": "√5 cm",
+    "c": "5 cm",
+    "d": "13 cm",
+    "correct": "a"
+  },
+  {
+    "question": "The hypotenuse of a right-angled triangle is 25 cm and one of the other sides is 24 cm. Find the third side.",
+    "a": "1 cm",
+    "b": "17 cm",
+    "c": "7 cm",
+    "d": "49 cm",
+    "correct": "c"
+  },
+  {
+    "question": "A man walks 9 km due north and then 12 km due east. How far is he from his starting point?",
+    "a": "3 km",
+    "b": "18 km",
+    "c": "21 km",
+    "d": "15 km",
+    "correct": "d"
+  },
+  {
+    "question": "In triangle ABC, ∠B = 90° and ∠A = 35°. Find ∠C.",
+    "a": "55°",
+    "b": "35°",
+    "c": "45°",
+    "d": "65°",
+    "correct": "a"
+  },
+  {
+    "question": "If sin θ = 1/2, find the acute angle θ.",
+    "a": "30°",
+    "b": "45°",
+    "c": "60°",
+    "d": "90°",
+    "correct": "a"
+  },
+  {
+    "question": "If tan θ = 1, find the acute angle θ.",
+    "a": "30°",
+    "b": "60°",
+    "c": "45°",
+    "d": "90°",
+    "correct": "c"
+  },
+  {
+    "question": "In a right-angled triangle, the hypotenuse is 10 cm and one of the acute angles is 30°. Find the side opposite this angle.",
+    "a": "5 cm",
+    "b": "5√3 cm",
+    "c": "10 cm",
+    "d": "15 cm",
+    "correct": "a"
+  },
+  {
+    "question": "In a right-angled triangle, the side adjacent to an acute angle θ is 12 cm and the hypotenuse is 24 cm. Find θ.",
+    "a": "30°",
+    "b": "45°",
+    "c": "90°",
+    "d": "60°",
+    "correct": "d"
+  },
+  {
+    "question": "In triangle PQR, ∠Q = 90°, PQ = 3 cm and QR = 4 cm. Find tan ∠P.",
+    "a": "3/4",
+    "b": "4/3",
+    "c": "3/5",
+    "d": "4/5",
+    "correct": "b"
+  },
+  {
+    "question": "The angle of elevation of the top of a tower from a point 20 m from its foot, on level ground, is 45°. Find the height of the tower.",
+    "a": "10 m",
+    "b": "20 m",
+    "c": "20√2 m",
+    "d": "40 m",
+    "correct": "b"
+  },
+  {
+    "question": "A ladder 10 m long makes an angle of 60° with the ground. How high up the wall does it reach?",
+    "a": "5 m",
+    "b": "10√3 m",
+    "c": "20 m",
+    "d": "5√3 m",
+    "correct": "d"
+  },
+  {
+    "question": "If tan θ = 3/4, where θ is acute, find cos θ.",
+    "a": "3/5",
+    "b": "3/4",
+    "c": "4/5",
+    "d": "5/4",
+    "correct": "c"
+  },
+  {
+    "question": "In triangle ABC, ∠B = 90° and ∠A is twice ∠C. Find ∠C.",
+    "a": "20°",
+    "b": "45°",
+    "c": "60°",
+    "d": "30°",
+    "correct": "d"
+  },
+  {
+    "question": "Solve 2ˣ = 8.",
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "6",
+    "correct": "b"
+  },
+  {
+    "question": "Solve 3ˣ + 2 = 27.",
+    "a": "2",
+    "b": "3",
+    "c": "5",
+    "d": "1",
+    "correct": "d"
+  },
+  {
+    "question": "Solve 2⁽ˣ⁻¹⁾ = 16.",
+    "a": "3",
+    "b": "5",
+    "c": "4",
+    "d": "8",
+    "correct": "b"
+  },
+  {
+    "question": "Solve 4ˣ = 2⁽ˣ⁺³⁾.",
+    "a": "1",
+    "b": "2",
+    "c": "6",
+    "d": "3",
+    "correct": "d"
+  },
+  {
+    "question": "Solve 2³ˣ = 64.",
+    "a": "3",
+    "b": "4",
+    "c": "2",
+    "d": "6",
+    "correct": "c"
+  },
+  {
+    "question": "What is the characteristic of log₁₀ 4560?",
+    "a": "2",
+    "b": "4",
+    "c": "0",
+    "d": "3",
+    "correct": "d"
+  },
+  {
+    "question": "What is the characteristic of log₁₀ 0.0083?",
+    "a": "−2",
+    "b": "2",
+    "c": "−3",
+    "d": "3",
+    "correct": "c"
+  },
+  {
+    "question": "Given that log 2 = 0.3010 and log 3 = 0.4771, find log 6.",
+    "a": "0.1761",
+    "b": "0.1436",
+    "c": "0.7781",
+    "d": "0.8031",
+    "correct": "c"
+  },
+  {
+    "question": "Using logarithm tables, evaluate 25 × 40.",
+    "a": "1000",
+    "b": "65",
+    "c": "100",
+    "d": "10000",
+    "correct": "a"
+  },
+  {
+    "question": "Given that log 2 = 0.3010, find log 5.",
+    "a": "0.6990",
+    "b": "0.1505",
+    "c": "0.3010",
+    "d": "1.3010",
+    "correct": "a"
+  },
+  {
+    "question": "If log₁₀ x = 2.3979, find x.",
+    "a": "25",
+    "b": "250",
+    "c": "2.5",
+    "d": "2500",
+    "correct": "b"
+  },
+  {
+    "question": "In triangle ABC, a = 6 cm, ∠A = 30° and ∠B = 45°. Find b.",
+    "a": "6√2 cm",
+    "b": "3√2 cm",
+    "c": "6√3 cm",
+    "d": "12 cm",
+    "correct": "a"
+  },
+  {
+    "question": "Which of the following is the sine rule for triangle ABC?",
+    "a": "a/cos A = b/cos B",
+    "b": "a sin A = b sin B",
+    "c": "sin A/b = sin B/c",
+    "d": "a/sin A = b/sin B",
+    "correct": "d"
+  },
+  {
+    "question": "In triangle ABC, ∠A = 30°, ∠C = 90° and a = 7 cm. Find c.",
+    "a": "3.5 cm",
+    "b": "14 cm",
+    "c": "7√3 cm",
+    "d": "21 cm",
+    "correct": "b"
+  },
+  {
+    "question": "In triangle ABC, a = 2√2 cm, b = 4 cm and ∠A = 45°. Find ∠B.",
+    "a": "90°",
+    "b": "30°",
+    "c": "45°",
+    "d": "60°",
+    "correct": "a"
+  },
+  {
+    "type": "theory",
+    "question": "Using logarithm tables, evaluate 45.6 × 0.0732 × 8.14, giving your answer correct to 3 significant figures.",
+    "answer": ""
+  },
+  {
+    "type": "theory",
+    "question": "In triangle XYZ, XY = 8 cm, XZ = 5 cm and ∠YXZ = 132°. Using the cosine rule, calculate the length of YZ, correct to 3 significant figures.",
+    "answer": ""
+  },
+  {
+    "type": "theory",
+    "question": "Solve the equation 3^(2x) − 12(3^x) + 27 = 0.",
+    "answer": ""
+  },
+  {
+    "type": "caseStudy",
+    "question": "You are a site engineer at a school building project. A vertical pole stands on level ground and is 12 m tall. You stand at a point on the ground 16 m from the foot of the pole and fix a rope from where you stand to the top of the pole. Calculate the length of the rope, find the angle the rope makes with the ground to the nearest degree, and express the length of the rope in base two.",
+    "answer": ""
+  }
+];
+sssQuestionBank["SS 2"]["Mathematics"] = ss2ss3Mathematics;
+sssQuestionBank["SS 3"]["Mathematics"] = ss2ss3Mathematics;
+
 };
 // SSS 3 Citizenship & Heritage Studies (common paper for Art and Science)
 sssQuestionBank["SS 3"]["CHS"] = [
