@@ -15130,6 +15130,400 @@ const ss3Government = [
 ];
 sssQuestionBank["SS 3"]["Government"] = ss3Government;
 
+
+// SS 1 Commerce: questions based on the supplied Weeks 1–9 scheme of work.
+const ss1Commerce = [
+    {
+        "question": "Commerce is mainly concerned with the activities involved in the ______ of goods and services.",
+        "a": "production and exchange",
+        "b": "teaching and learning",
+        "c": "making of laws",
+        "d": "settling of disputes",
+        "correct": "a"
+    },
+    {
+        "question": "Which of the following best describes commerce?",
+        "a": "The study of plants and animals",
+        "b": "All activities that help the distribution and exchange of goods and services",
+        "c": "The construction of roads only",
+        "d": "The extraction of minerals only",
+        "correct": "b"
+    },
+    {
+        "question": "One major importance of commerce is that it ______.",
+        "a": "stops people from working",
+        "b": "prevents specialisation",
+        "c": "makes goods and services available to consumers",
+        "d": "eliminates the need for transport",
+        "correct": "c"
+    },
+    {
+        "question": "Commerce helps to create employment through ______.",
+        "a": "only farming activities",
+        "b": "only government offices",
+        "c": "the abolition of markets",
+        "d": "trading, banking, transport and other services",
+        "correct": "d"
+    },
+    {
+        "question": "The person who buys goods for personal use is a ______.",
+        "a": "consumer",
+        "b": "producer",
+        "c": "wholesaler",
+        "d": "retailer",
+        "correct": "a"
+    },
+    {
+        "question": "An occupation is a person's ______.",
+        "a": "holiday activity",
+        "b": "regular job or means of earning a living",
+        "c": "favourite subject",
+        "d": "place of birth",
+        "correct": "b"
+    },
+    {
+        "question": "Which of these is an industrial occupation?",
+        "a": "Retailing",
+        "b": "Banking",
+        "c": "Mining",
+        "d": "Insurance",
+        "correct": "c"
+    },
+    {
+        "question": "Which of these is a commercial occupation?",
+        "a": "Fishing",
+        "b": "Manufacturing",
+        "c": "Quarrying",
+        "d": "Wholesaling",
+        "correct": "d"
+    },
+    {
+        "question": "A person who changes raw materials into finished goods is engaged in ______.",
+        "a": "manufacturing",
+        "b": "retailing",
+        "c": "advertising",
+        "d": "banking",
+        "correct": "a"
+    },
+    {
+        "question": "Commercial occupations are mainly concerned with ______.",
+        "a": "extracting raw materials",
+        "b": "trade and services that assist trade",
+        "c": "planting crops only",
+        "d": "constructing houses only",
+        "correct": "b"
+    },
+    {
+        "question": "Production is the process of ______.",
+        "a": "buying goods for personal use",
+        "b": "storing money in a bank",
+        "c": "creating goods and services to satisfy human wants",
+        "d": "transporting passengers only",
+        "correct": "c"
+    },
+    {
+        "question": "Which of the following is an example of primary production?",
+        "a": "Teaching",
+        "b": "Banking",
+        "c": "Manufacturing furniture",
+        "d": "Fishing",
+        "correct": "d"
+    },
+    {
+        "question": "Manufacturing is classified as ______ production.",
+        "a": "secondary",
+        "b": "primary",
+        "c": "tertiary",
+        "d": "personal",
+        "correct": "a"
+    },
+    {
+        "question": "Tertiary production includes ______.",
+        "a": "growing crops",
+        "b": "providing services such as banking and transport",
+        "c": "extracting crude oil",
+        "d": "catching fish",
+        "correct": "b"
+    },
+    {
+        "question": "Which of these is a factor of production?",
+        "a": "Weather forecast",
+        "b": "Shop window",
+        "c": "Land",
+        "d": "Currency note",
+        "correct": "c"
+    },
+    {
+        "question": "The reward for the use of land as a factor of production is ______.",
+        "a": "wages",
+        "b": "interest",
+        "c": "profit",
+        "d": "rent",
+        "correct": "d"
+    },
+    {
+        "question": "The reward paid to labour is called ______.",
+        "a": "wages",
+        "b": "rent",
+        "c": "interest",
+        "d": "dividend",
+        "correct": "a"
+    },
+    {
+        "question": "Capital as a factor of production refers to ______.",
+        "a": "natural resources only",
+        "b": "man-made resources used to produce other goods and services",
+        "c": "the owner of a business only",
+        "d": "the money earned after sales",
+        "correct": "b"
+    },
+    {
+        "question": "The person who organises the other factors of production and bears business risks is the ______.",
+        "a": "consumer",
+        "b": "worker",
+        "c": "entrepreneur",
+        "d": "wholesaler",
+        "correct": "c"
+    },
+    {
+        "question": "Trade means the ______ of goods and services.",
+        "a": "production",
+        "b": "storage",
+        "c": "advertising",
+        "d": "buying and selling",
+        "correct": "d"
+    },
+    {
+        "question": "Trade carried out within the boundaries of one country is called ______ trade.",
+        "a": "home",
+        "b": "foreign",
+        "c": "entrepot",
+        "d": "international",
+        "correct": "a"
+    },
+    {
+        "question": "Trade between two or more countries is known as ______ trade.",
+        "a": "retail",
+        "b": "foreign",
+        "c": "home",
+        "d": "local",
+        "correct": "b"
+    },
+    {
+        "question": "A trader who buys goods in large quantities from producers and sells to retailers is a ______.",
+        "a": "consumer",
+        "b": "agent",
+        "c": "wholesaler",
+        "d": "hawker",
+        "correct": "c"
+    },
+    {
+        "question": "A retailer sells goods mainly to the ______.",
+        "a": "manufacturer",
+        "b": "government",
+        "c": "wholesaler",
+        "d": "final consumer",
+        "correct": "d"
+    },
+    {
+        "question": "An example of foreign trade is Nigeria selling cocoa to Ghana.",
+        "a": "True",
+        "b": "False",
+        "c": "Only when goods are free",
+        "d": "Only when both countries use the same currency",
+        "correct": "a"
+    },
+    {
+        "question": "Import trade involves ______.",
+        "a": "bringing goods into a country from another country",
+        "b": "sending locally made goods abroad",
+        "c": "selling goods within a village",
+        "d": "storing goods in a warehouse",
+        "correct": "a"
+    },
+    {
+        "question": "Export trade means ______.",
+        "a": "buying goods from local retailers",
+        "b": "sending goods from one country to another for sale",
+        "c": "bringing foreign goods into the country",
+        "d": "exchanging goods without payment",
+        "correct": "b"
+    },
+    {
+        "question": "Entrepot trade occurs when goods are ______.",
+        "a": "produced and consumed in one village",
+        "b": "sold directly by a farmer to a neighbour",
+        "c": "imported into a country and then re-exported",
+        "d": "given away as gifts",
+        "correct": "c"
+    },
+    {
+        "question": "An aid to trade is an activity that ______.",
+        "a": "replaces production",
+        "b": "stops exchange",
+        "c": "prevents consumers from buying",
+        "d": "makes buying and selling easier",
+        "correct": "d"
+    },
+    {
+        "question": "The movement of goods and people from one place to another is called ______.",
+        "a": "transport",
+        "b": "insurance",
+        "c": "warehousing",
+        "d": "advertising",
+        "correct": "a"
+    },
+    {
+        "question": "Which mode of transport is most suitable for carrying bulky goods over long distances by sea?",
+        "a": "Air",
+        "b": "Water",
+        "c": "Road",
+        "d": "Pipeline",
+        "correct": "b"
+    },
+    {
+        "question": "A major advantage of road transport is that it ______.",
+        "a": "is always the cheapest for every distance",
+        "b": "can only carry liquids",
+        "c": "provides door-to-door service",
+        "d": "does not require roads",
+        "correct": "c"
+    },
+    {
+        "question": "Air transport is especially useful for ______.",
+        "a": "very heavy minerals over short distances",
+        "b": "cheap movement of sand",
+        "c": "moving crude oil through pipes",
+        "d": "urgent and perishable goods over long distances",
+        "correct": "d"
+    },
+    {
+        "question": "Communication in commerce is the process of ______.",
+        "a": "sending and receiving information",
+        "b": "storing goods for future use",
+        "c": "sharing business risks",
+        "d": "moving goods by ship",
+        "correct": "a"
+    },
+    {
+        "question": "Which of these is a modern means of business communication?",
+        "a": "Cave drawing",
+        "b": "Email",
+        "c": "Smoke signal",
+        "d": "Town crier only",
+        "correct": "b"
+    },
+    {
+        "question": "A telephone helps business people to ______.",
+        "a": "manufacture goods",
+        "b": "insure buildings",
+        "c": "communicate quickly over a distance",
+        "d": "store products in bulk",
+        "correct": "c"
+    },
+    {
+        "question": "Warehousing is the activity of ______.",
+        "a": "selling goods to final consumers",
+        "b": "transporting goods by air",
+        "c": "insuring business property",
+        "d": "storing goods until they are needed",
+        "correct": "d"
+    },
+    {
+        "question": "A warehouse helps a trader by ______.",
+        "a": "keeping goods safely and making them available when required",
+        "b": "preventing goods from being sold",
+        "c": "increasing damage to goods",
+        "d": "stopping seasonal production",
+        "correct": "a"
+    },
+    {
+        "question": "A bonded warehouse is used mainly for goods ______.",
+        "a": "already consumed",
+        "b": "on which customs duties have not yet been paid",
+        "c": "that cannot be exported",
+        "d": "that are produced by hand",
+        "correct": "b"
+    },
+    {
+        "question": "Insurance is a contract that provides protection against ______.",
+        "a": "all business competition",
+        "b": "normal shopping expenses",
+        "c": "specified risks or losses",
+        "d": "the need to keep accounts",
+        "correct": "c"
+    },
+    {
+        "question": "The amount paid by an insured person to an insurance company is called ______.",
+        "a": "compensation",
+        "b": "claim",
+        "c": "indemnity",
+        "d": "premium",
+        "correct": "d"
+    },
+    {
+        "question": "The document that provides evidence of an insurance contract is the ______.",
+        "a": "insurance policy",
+        "b": "invoice",
+        "c": "delivery note",
+        "d": "receipt",
+        "correct": "a"
+    },
+    {
+        "question": "The principle of utmost good faith requires both parties to ______.",
+        "a": "hide important facts",
+        "b": "disclose all material facts honestly",
+        "c": "avoid signing documents",
+        "d": "pay claims without investigation",
+        "correct": "b"
+    },
+    {
+        "question": "A bank is a financial institution that accepts deposits and ______.",
+        "a": "manufactures goods",
+        "b": "conducts elections",
+        "c": "grants loans",
+        "d": "builds roads",
+        "correct": "c"
+    },
+    {
+        "question": "A current account is commonly used by businesses because it allows ______.",
+        "a": "only one deposit per year",
+        "b": "no withdrawals",
+        "c": "withdrawals only at year end",
+        "d": "frequent deposits and withdrawals",
+        "correct": "d"
+    },
+    {
+        "question": "A savings account is mainly designed to encourage people to ______.",
+        "a": "save money",
+        "b": "import goods",
+        "c": "insure vehicles",
+        "d": "transport products",
+        "correct": "a"
+    },
+    {
+        "type": "theory",
+        "question": "Define commerce and explain four reasons why commerce is important to individuals and the country.",
+        "answer": "Commerce is the sum of activities involved in the distribution and exchange of goods and services. Importance: creates employment; links producers and consumers; promotes specialisation; improves standard of living; generates income/revenue; encourages national and international trade (any four)."
+    },
+    {
+        "type": "theory",
+        "question": "Differentiate between industrial and commercial occupations. Give two examples of each.",
+        "answer": "Industrial occupations are concerned with extraction or processing/manufacture of goods (e.g. mining, farming, manufacturing, fishing). Commercial occupations are concerned with trade and services that assist trade (e.g. wholesaling, retailing, banking, transport, insurance)."
+    },
+    {
+        "type": "theory",
+        "question": "Explain four aids to trade and state one function of each.",
+        "answer": "Transport moves goods/people; communication transmits business information; warehousing stores and protects goods; insurance provides protection/compensation against specified risks; banking provides payment, deposit and credit services. (Any four well explained.)"
+    },
+    {
+        "type": "caseStudy",
+        "question": "A small business in Kaduna buys shoes from a factory in Aba. It stores some of the shoes in a warehouse and transports them by road to shops in Kano. The owner pays an insurance company to protect the stock against fire and uses a bank account to receive customers' payments. (a) Identify the type of trade taking place if both the factory and the business are in Nigeria. (b) Name two aids to trade used in the case. (c) State one benefit of warehousing. (d) Identify one banking service used by the business.",
+        "answer": "(a) Home/internal trade. (b) Any two: transport, warehousing, insurance, banking. (c) It stores and protects goods until they are needed/helps ensure regular supply. (d) Receiving/depositing customers' payments through a bank account."
+    }
+];
+sssQuestionBank["SS 1"]["Commerce"] = ss1Commerce;
+
 Object.keys(sssQuestionBank).forEach(function (className) {
     questionBank[className] = Object.assign(questionBank[className] || {}, sssQuestionBank[className]);
 });
