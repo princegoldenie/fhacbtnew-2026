@@ -13926,59 +13926,372 @@ const ss2ss3Mathematics = [
     "c": "2.5",
     "d": "2500",
     "correct": "b"
+  },  {
+    "type": "caseStudy",
+    "question": "You are a site engineer at a school building project. A vertical pole stands on level ground and is 12 m tall. You stand at a point on the ground 16 m from the foot of the pole and fix a rope from where you stand to the top of the pole.",
+    "answer": "(a) Calculate the length of the rope. (2 marks) — Answer: Using Pythagoras' theorem, length = √(12² + 16²) = √400 = 20 m. · (b) Find the angle the rope makes with the ground to the nearest degree. (2 marks) — Answer: tan θ = 12/16; θ = 36.87° ≈ 37°. · (c) Express the length of the rope in base two. (1 mark) — Answer: 20₁₀ = 10100₂."
   },
   {
-    "question": "In triangle ABC, a = 6 cm, ∠A = 30° and ∠B = 45°. Find b.",
-    "a": "6√2 cm",
-    "b": "3√2 cm",
-    "c": "6√3 cm",
-    "d": "12 cm",
-    "correct": "a"
+    "question": "Express 10110₂ as a number in base ten.",
+    "a": "20",
+    "b": "24",
+    "c": "22",
+    "d": "26",
+    "correct": "c"
   },
   {
-    "question": "Which of the following is the sine rule for triangle ABC?",
-    "a": "a/cos A = b/cos B",
-    "b": "a sin A = b sin B",
-    "c": "sin A/b = sin B/c",
-    "d": "a/sin A = b/sin B",
+    "question": "Convert 25₁₀ to a number in base two.",
+    "a": "10011₂",
+    "b": "11010₂",
+    "c": "10101₂",
+    "d": "11001₂",
     "correct": "d"
   },
   {
-    "question": "In triangle ABC, ∠A = 30°, ∠C = 90° and a = 7 cm. Find c.",
-    "a": "3.5 cm",
-    "b": "14 cm",
-    "c": "7√3 cm",
-    "d": "21 cm",
+    "question": "Convert 47₁₀ to a number in base eight.",
+    "a": "75₈",
+    "b": "57₈",
+    "c": "67₈",
+    "d": "56₈",
     "correct": "b"
   },
   {
-    "question": "In triangle ABC, a = 2√2 cm, b = 4 cm and ∠A = 45°. Find ∠B.",
-    "a": "90°",
-    "b": "30°",
-    "c": "45°",
-    "d": "60°",
+    "question": "Express 134₅ as a number in base ten.",
+    "a": "44",
+    "b": "34",
+    "c": "48",
+    "d": "54",
     "correct": "a"
   },
   {
-    "type": "theory",
-    "question": "Using logarithm tables, evaluate 45.6 × 0.0732 × 8.14, giving your answer correct to 3 significant figures.",
-    "answer": ""
+    "question": "Convert 52₁₀ to a number in base five.",
+    "a": "220₅",
+    "b": "212₅",
+    "c": "202₅",
+    "d": "102₅",
+    "correct": "c"
   },
   {
-    "type": "theory",
-    "question": "In triangle XYZ, XY = 8 cm, XZ = 5 cm and ∠YXZ = 132°. Using the cosine rule, calculate the length of YZ, correct to 3 significant figures.",
-    "answer": ""
+    "question": "Express 213₄ as a number in base ten.",
+    "a": "33",
+    "b": "39",
+    "c": "41",
+    "d": "45",
+    "correct": "b"
   },
   {
-    "type": "theory",
-    "question": "Solve the equation 3^(2x) − 12(3^x) + 27 = 0.",
-    "answer": ""
+    "question": "Convert 36₁₀ to a number in base three.",
+    "a": "1010₃",
+    "b": "1101₃",
+    "c": "1100₃",
+    "d": "1001₃",
+    "correct": "c"
   },
   {
-    "type": "caseStudy",
-    "question": "You are a site engineer at a school building project. A vertical pole stands on level ground and is 12 m tall. You stand at a point on the ground 16 m from the foot of the pole and fix a rope from where you stand to the top of the pole. Calculate the length of the rope, find the angle the rope makes with the ground to the nearest degree, and express the length of the rope in base two.",
-    "answer": ""
-  }
+    "question": "Convert 1011₂ to a number in base eight.",
+    "a": "13₈",
+    "b": "11₈",
+    "c": "14₈",
+    "d": "31₈",
+    "correct": "a"
+  },
+  {
+    "question": "Convert 24₈ to a number in base two.",
+    "a": "10010₂",
+    "b": "11000₂",
+    "c": "10100₂",
+    "d": "10110₂",
+    "correct": "c"
+  },
+  {
+    "question": "Convert 63₈ to a number in base five.",
+    "a": "211₅",
+    "b": "201₅",
+    "c": "102₅",
+    "d": "210₅",
+    "correct": "b"
+  },
+  {
+    "question": "Convert 0.625₁₀ to a number in base two.",
+    "a": "0.110₂",
+    "b": "0.011₂",
+    "c": "0.100₂",
+    "d": "0.101₂",
+    "correct": "d"
+  },
+  {
+    "question": "Evaluate 111₂ + 101₂, leaving your answer in base two.",
+    "a": "1000₂",
+    "b": "1010₂",
+    "c": "1100₂",
+    "d": "1110₂",
+    "correct": "c"
+  },
+  {
+    "question": "If A = {2, 4, 6, 8, 10}, how many elements are in A?",
+    "a": "4",
+    "b": "5",
+    "c": "6",
+    "d": "10",
+    "correct": "b"
+  },
+  {
+    "question": "If S = {x : x is an even number, 0 < x < 12}, list the elements of S.",
+    "a": "{2, 4, 6, 8, 10}",
+    "b": "{2, 4, 6, 8, 10, 12}",
+    "c": "{0, 2, 4, 6, 8, 10}",
+    "d": "{1, 3, 5, 7, 9, 11}",
+    "correct": "a"
+  },
+  {
+    "question": "If P = {1, 2, 3, 4} and Q = {3, 4, 5, 6}, find P ∩ Q.",
+    "a": "{3, 4}",
+    "b": "{1, 2}",
+    "c": "{5, 6}",
+    "d": "{1, 2, 3, 4, 5, 6}",
+    "correct": "a"
+  },
+  {
+    "question": "If X = {1, 3, 5} and Y = {3, 5, 7, 9}, find X ∪ Y.",
+    "a": "{3, 5}",
+    "b": "{1, 3, 5, 7, 9}",
+    "c": "{7, 9}",
+    "d": "{3, 5, 7, 9}",
+    "correct": "b"
+  },
+  {
+    "question": "How many subsets does the set {a, b} have?",
+    "a": "2",
+    "b": "3",
+    "c": "8",
+    "d": "4",
+    "correct": "d"
+  },
+  {
+    "question": "The two shorter sides of a right-angled triangle are 6 cm and 8 cm. Find the length of the hypotenuse.",
+    "a": "7 cm",
+    "b": "10 cm",
+    "c": "12 cm",
+    "d": "14 cm",
+    "correct": "b"
+  },
+  {
+    "question": "The hypotenuse of a right-angled triangle is 13 cm and one of the other sides is 5 cm. Find the third side.",
+    "a": "8 cm",
+    "b": "10 cm",
+    "c": "12 cm",
+    "d": "18 cm",
+    "correct": "c"
+  },
+  {
+    "question": "A ladder 17 m long leans against a vertical wall. Its foot is 8 m from the wall. How high up the wall does it reach?",
+    "a": "15 m",
+    "b": "9 m",
+    "c": "12 m",
+    "d": "25 m",
+    "correct": "a"
+  },
+  {
+    "question": "A rectangle is 12 cm long and 5 cm wide. Find the length of its diagonal.",
+    "a": "7 cm",
+    "b": "11 cm",
+    "c": "17 cm",
+    "d": "13 cm",
+    "correct": "d"
+  },
+  {
+    "question": "A right-angled triangle has two shorter sides of 2 cm and 3 cm. Find the length of its hypotenuse.",
+    "a": "√13 cm",
+    "b": "√5 cm",
+    "c": "5 cm",
+    "d": "13 cm",
+    "correct": "a"
+  },
+  {
+    "question": "The hypotenuse of a right-angled triangle is 25 cm and one of the other sides is 24 cm. Find the third side.",
+    "a": "1 cm",
+    "b": "17 cm",
+    "c": "7 cm",
+    "d": "49 cm",
+    "correct": "c"
+  },
+  {
+    "question": "A man walks 9 km due north and then 12 km due east. How far is he from his starting point?",
+    "a": "3 km",
+    "b": "18 km",
+    "c": "21 km",
+    "d": "15 km",
+    "correct": "d"
+  },
+  {
+    "question": "In triangle ABC, ∠B = 90° and ∠A = 35°. Find ∠C.",
+    "a": "55°",
+    "b": "35°",
+    "c": "45°",
+    "d": "65°",
+    "correct": "a"
+  },
+  {
+    "question": "If sin θ = 1/2, find the acute angle θ.",
+    "a": "30°",
+    "b": "45°",
+    "c": "60°",
+    "d": "90°",
+    "correct": "a"
+  },
+  {
+    "question": "If tan θ = 1, find the acute angle θ.",
+    "a": "30°",
+    "b": "60°",
+    "c": "45°",
+    "d": "90°",
+    "correct": "c"
+  },
+  {
+    "question": "In a right-angled triangle, the hypotenuse is 10 cm and one of the acute angles is 30°. Find the side opposite this angle.",
+    "a": "5 cm",
+    "b": "5√3 cm",
+    "c": "10 cm",
+    "d": "15 cm",
+    "correct": "a"
+  },
+  {
+    "question": "In a right-angled triangle, the side adjacent to an acute angle θ is 12 cm and the hypotenuse is 24 cm. Find θ.",
+    "a": "30°",
+    "b": "45°",
+    "c": "90°",
+    "d": "60°",
+    "correct": "d"
+  },
+  {
+    "question": "In triangle PQR, ∠Q = 90°, PQ = 3 cm and QR = 4 cm. Find tan ∠P.",
+    "a": "3/4",
+    "b": "4/3",
+    "c": "3/5",
+    "d": "4/5",
+    "correct": "b"
+  },
+  {
+    "question": "The angle of elevation of the top of a tower from a point 20 m from its foot, on level ground, is 45°. Find the height of the tower.",
+    "a": "10 m",
+    "b": "20 m",
+    "c": "20√2 m",
+    "d": "40 m",
+    "correct": "b"
+  },
+  {
+    "question": "A ladder 10 m long makes an angle of 60° with the ground. How high up the wall does it reach?",
+    "a": "5 m",
+    "b": "10√3 m",
+    "c": "20 m",
+    "d": "5√3 m",
+    "correct": "d"
+  },
+  {
+    "question": "If tan θ = 3/4, where θ is acute, find cos θ.",
+    "a": "3/5",
+    "b": "3/4",
+    "c": "4/5",
+    "d": "5/4",
+    "correct": "c"
+  },
+  {
+    "question": "In triangle ABC, ∠B = 90° and ∠A is twice ∠C. Find ∠C.",
+    "a": "20°",
+    "b": "45°",
+    "c": "60°",
+    "d": "30°",
+    "correct": "d"
+  },
+  {
+    "question": "Solve 2ˣ = 8.",
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "6",
+    "correct": "b"
+  },
+  {
+    "question": "Solve 3⁽ˣ⁺²⁾ = 27.",
+    "a": "2",
+    "b": "3",
+    "c": "5",
+    "d": "1",
+    "correct": "d"
+  },
+  {
+    "question": "Solve 2⁽ˣ⁻¹⁾ = 16.",
+    "a": "3",
+    "b": "5",
+    "c": "4",
+    "d": "8",
+    "correct": "b"
+  },
+  {
+    "question": "Solve 4ˣ = 2⁽ˣ⁺³⁾.",
+    "a": "1",
+    "b": "2",
+    "c": "6",
+    "d": "3",
+    "correct": "d"
+  },
+  {
+    "question": "Solve 2³ˣ = 64.",
+    "a": "3",
+    "b": "4",
+    "c": "2",
+    "d": "6",
+    "correct": "c"
+  },
+  {
+    "question": "What is the characteristic of log₁₀ 4560?",
+    "a": "2",
+    "b": "4",
+    "c": "0",
+    "d": "3",
+    "correct": "d"
+  },
+  {
+    "question": "What is the characteristic of log₁₀ 0.0083?",
+    "a": "−2",
+    "b": "2",
+    "c": "−3",
+    "d": "3",
+    "correct": "c"
+  },
+  {
+    "question": "Given that log 2 = 0.3010 and log 3 = 0.4771, find log 6.",
+    "a": "0.1761",
+    "b": "0.1436",
+    "c": "0.7781",
+    "d": "0.8031",
+    "correct": "c"
+  },
+  {
+    "question": "Using logarithm tables, evaluate 25 × 40.",
+    "a": "1000",
+    "b": "65",
+    "c": "100",
+    "d": "10000",
+    "correct": "a"
+  },
+  {
+    "question": "Given that log 2 = 0.3010, find log 5.",
+    "a": "0.6990",
+    "b": "0.1505",
+    "c": "0.3010",
+    "d": "1.3010",
+    "correct": "a"
+  },
+  {
+    "question": "If log₁₀ x = 2.3979, find x.",
+    "a": "25",
+    "b": "250",
+    "c": "2.5",
+    "d": "2500",
+    "correct": "b"
+  },
+
 ];
 sssQuestionBank["SS 2"]["Mathematics"] = ss2ss3Mathematics;
 sssQuestionBank["SS 3"]["Mathematics"] = ss2ss3Mathematics;
@@ -14352,59 +14665,372 @@ const ss2ss3Physics = [
     "c": "Metre",
     "d": "Kilogram",
     "correct": "a"
+  },  {
+    "type": "caseStudy",
+    "question": "A student carries out an experiment using a solid object of volume 0.002 m³. The object is suspended from a spring balance and lowered completely into a liquid of density 800 kg/m³. Its weight in air is 30 N. Take g = 10 m/s².",
+    "answer": "(a) Calculate the upthrust on the object. (2 marks) — Answer: U = ρVg = 800 × 0.002 × 10 = 16 N. · (b) Calculate the apparent weight of the object in the liquid. (2 marks) — Answer: Apparent weight = weight in air − upthrust = 30 − 16 = 14 N. · (c) State the principle used in the calculation. (1 mark) — Answer: Archimedes' principle."
   },
   {
-    "question": "Which of the following is a form of energy?",
-    "a": "Kinetic energy",
-    "b": "Pressure",
-    "c": "Density",
-    "d": "Upthrust",
-    "correct": "a"
-  },
-  {
-    "question": "A body at rest at a height above the ground possesses:",
-    "a": "Chemical pressure",
-    "b": "Gravitational potential energy",
-    "c": "Only sound energy",
-    "d": "No energy",
+    "question": "Which of these is an example of a liquid?",
+    "a": "Air",
+    "b": "Water",
+    "c": "Oxygen",
+    "d": "Carbon dioxide",
     "correct": "b"
   },
   {
-    "question": "A moving object possesses:",
-    "a": "Kinetic energy",
-    "b": "Only potential energy",
-    "c": "No energy",
-    "d": "Atmospheric pressure",
+    "question": "Which of the following is a gas?",
+    "a": "Kerosene",
+    "b": "Milk",
+    "c": "Oxygen",
+    "d": "Mercury",
+    "correct": "c"
+  },
+  {
+    "question": "A major difference between liquids and gases is that liquids:",
+    "a": "Have a fixed volume",
+    "b": "Have no mass",
+    "c": "Cannot flow",
+    "d": "Have no volume",
     "correct": "a"
   },
   {
-    "question": "Which of the following is a correct unit for density?",
-    "a": "kg/m³",
-    "b": "N/m²",
-    "c": "J/s",
-    "d": "m/s²",
+    "question": "Gases differ from liquids because gases:",
+    "a": "Have a fixed shape",
+    "b": "Fill the container completely",
+    "c": "Cannot be compressed",
+    "d": "Always have a fixed volume",
+    "correct": "b"
+  },
+  {
+    "question": "Pressure is defined as:",
+    "a": "Force × area",
+    "b": "Force per unit area",
+    "c": "Mass per unit volume",
+    "d": "Work done per unit time",
+    "correct": "b"
+  },
+  {
+    "question": "The SI unit of pressure is the:",
+    "a": "Newton",
+    "b": "Joule",
+    "c": "Pascal",
+    "d": "Watt",
+    "correct": "c"
+  },
+  {
+    "question": "The SI unit of force is the:",
+    "a": "Pascal",
+    "b": "Newton",
+    "c": "Kilogram",
+    "d": "Metre",
+    "correct": "b"
+  },
+  {
+    "question": "Pressure is calculated using the formula:",
+    "a": "P = F/A",
+    "b": "P = FA",
+    "c": "P = m/V",
+    "d": "P = Fg",
     "correct": "a"
   },
   {
-    "type": "theory",
-    "question": "(a) State Archimedes' principle. (2 marks) (b) A body weighs 18 N in air and 13 N when completely immersed in water. Calculate the upthrust acting on the body. (3 marks)",
-    "answer": "Archimedes' principle: A body wholly or partially immersed in a fluid experiences an upthrust equal to the weight of the fluid displaced. Upthrust = weight in air − apparent weight = 18 − 13 = 5 N."
+    "question": "If the same force acts on a smaller area, the pressure:",
+    "a": "Decreases",
+    "b": "Increases",
+    "c": "Remains zero",
+    "d": "Does not change",
+    "correct": "b"
   },
   {
-    "type": "theory",
-    "question": "A stone of volume 0.004 m³ is completely immersed in water. Calculate the upthrust acting on it. (Density of water = 1,000 kg/m³; g = 10 m/s².)",
-    "answer": "U = ρVg = 1,000 × 0.004 × 10 = 40 N."
+    "question": "Which of the following affects pressure in a liquid?",
+    "a": "Depth",
+    "b": "Colour",
+    "c": "Shape of the container only",
+    "d": "Smell",
+    "correct": "a"
   },
   {
-    "type": "theory",
-    "question": "A wooden block floats on water and displaces 0.006 m³ of water. Calculate the weight of the block. (Density of water = 1,000 kg/m³; g = 10 m/s².)",
-    "answer": "By the law of flotation, weight of block = weight of displaced water. W = ρVg = 1,000 × 0.006 × 10 = 60 N."
+    "question": "The pressure in a liquid increases as:",
+    "a": "Depth increases",
+    "b": "Depth decreases",
+    "c": "Temperature becomes zero",
+    "d": "The container becomes wider",
+    "correct": "a"
   },
   {
-    "type": "caseStudy",
-    "question": "A student carries out an experiment using a solid object of volume 0.002 m³. The object is suspended from a spring balance and lowered completely into a liquid of density 800 kg/m³. Its weight in air is 30 N. Take g = 10 m/s². (a) Calculate the upthrust on the object. (2 marks) (b) Calculate the apparent weight of the object in the liquid. (2 marks) (c) State the principle used in the calculation. (1 mark)",
-    "answer": "(a) U = ρVg = 800 × 0.002 × 10 = 16 N. (b) Apparent weight = weight in air − upthrust = 30 − 16 = 14 N. (c) Archimedes' principle."
-  }
+    "question": "Pressure at a point in a liquid depends on its:",
+    "a": "Density and depth",
+    "b": "Colour and mass",
+    "c": "Shape and size only",
+    "d": "Surface area only",
+    "correct": "a"
+  },
+  {
+    "question": "The formula for pressure due to a liquid column is:",
+    "a": "P = ρgh",
+    "b": "P = mg",
+    "c": "P = F × A",
+    "d": "P = V/t",
+    "correct": "a"
+  },
+  {
+    "question": "In the formula P = ρgh, the symbol ρ represents:",
+    "a": "Pressure",
+    "b": "Density",
+    "c": "Depth",
+    "d": "Force",
+    "correct": "b"
+  },
+  {
+    "question": "In the formula P = ρgh, h represents:",
+    "a": "Height or depth of the liquid",
+    "b": "Mass of the liquid",
+    "c": "Area of the base",
+    "d": "Volume of the liquid",
+    "correct": "a"
+  },
+  {
+    "question": "The density of pure water is approximately:",
+    "a": "100 kg/m³",
+    "b": "500 kg/m³",
+    "c": "1,000 kg/m³",
+    "d": "10,000 kg/m³",
+    "correct": "c"
+  },
+  {
+    "question": "Calculate the pressure produced by a force of 20 N acting on an area of 4 m².",
+    "a": "5 Pa",
+    "b": "16 Pa",
+    "c": "24 Pa",
+    "d": "80 Pa",
+    "correct": "a"
+  },
+  {
+    "question": "A force of 60 N acts on an area of 3 m². Find the pressure.",
+    "a": "15 Pa",
+    "b": "20 Pa",
+    "c": "30 Pa",
+    "d": "180 Pa",
+    "correct": "b"
+  },
+  {
+    "question": "Calculate the pressure at a depth of 2 m in water. (ρ = 1,000 kg/m³, g = 10 m/s²)",
+    "a": "2,000 Pa",
+    "b": "5,000 Pa",
+    "c": "20,000 Pa",
+    "d": "200,000 Pa",
+    "correct": "c"
+  },
+  {
+    "question": "At the same depth, a liquid with greater density produces:",
+    "a": "Lower pressure",
+    "b": "Greater pressure",
+    "c": "No pressure",
+    "d": "The same pressure in every case",
+    "correct": "b"
+  },
+  {
+    "question": "Atmospheric pressure is caused mainly by:",
+    "a": "The weight of air",
+    "b": "The weight of water only",
+    "c": "The movement of rocks",
+    "d": "The heat of the Sun",
+    "correct": "a"
+  },
+  {
+    "question": "A device used to measure atmospheric pressure is a:",
+    "a": "Thermometer",
+    "b": "Barometer",
+    "c": "Hydrometer",
+    "d": "Ammeter",
+    "correct": "b"
+  },
+  {
+    "question": "Which statement about pressure in a liquid is correct?",
+    "a": "It acts only downwards",
+    "b": "It acts in all directions",
+    "c": "It acts only upwards",
+    "d": "It acts only at the surface",
+    "correct": "b"
+  },
+  {
+    "question": "The pressure at the same depth in the same liquid is:",
+    "a": "The same",
+    "b": "Always different",
+    "c": "Zero",
+    "d": "Dependent only on container shape",
+    "correct": "a"
+  },
+  {
+    "question": "Archimedes' principle states that a body wholly or partially immersed in a fluid experiences an upthrust equal to the:",
+    "a": "Weight of the body",
+    "b": "Weight of the fluid displaced",
+    "c": "Volume of the body",
+    "d": "Mass of the container",
+    "correct": "b"
+  },
+  {
+    "question": "Upthrust is also known as:",
+    "a": "Friction",
+    "b": "Buoyant force",
+    "c": "Gravitational force",
+    "d": "Magnetic force",
+    "correct": "b"
+  },
+  {
+    "question": "The formula for upthrust is:",
+    "a": "U = ρVg",
+    "b": "U = m/V",
+    "c": "U = F/A",
+    "d": "U = ρgh",
+    "correct": "a"
+  },
+  {
+    "question": "A body displaces 0.03 m³ of water. Calculate the upthrust. (ρ = 1,000 kg/m³, g = 10 m/s²)",
+    "a": "30 N",
+    "b": "100 N",
+    "c": "300 N",
+    "d": "3,000 N",
+    "correct": "c"
+  },
+  {
+    "question": "An object weighs 15 N in air and 12 N when immersed in water. Find the upthrust.",
+    "a": "3 N",
+    "b": "12 N",
+    "c": "15 N",
+    "d": "27 N",
+    "correct": "a"
+  },
+  {
+    "question": "A body immersed in a liquid appears to weigh less because of:",
+    "a": "Friction",
+    "b": "Upthrust",
+    "c": "Air resistance",
+    "d": "Magnetism",
+    "correct": "b"
+  },
+  {
+    "question": "The apparent loss in weight of a body immersed in a fluid is equal to its:",
+    "a": "Mass",
+    "b": "Upthrust",
+    "c": "Volume",
+    "d": "Density",
+    "correct": "b"
+  },
+  {
+    "question": "The law of flotation states that a floating body displaces a fluid whose weight is:",
+    "a": "Less than its own weight",
+    "b": "Equal to its own weight",
+    "c": "Greater than its own weight",
+    "d": "Always zero",
+    "correct": "b"
+  },
+  {
+    "question": "A body will float in a liquid when its average density is:",
+    "a": "Greater than the liquid density",
+    "b": "Less than the liquid density",
+    "c": "Always zero",
+    "d": "Equal to air density only",
+    "correct": "b"
+  },
+  {
+    "question": "A ship floats on water because:",
+    "a": "It has no weight",
+    "b": "It displaces water equal to its weight",
+    "c": "Water has no pressure",
+    "d": "Its material is lighter than air",
+    "correct": "b"
+  },
+  {
+    "question": "Which of these is an example of a hydraulic machine?",
+    "a": "Hydraulic press",
+    "b": "Bicycle bell",
+    "c": "Thermometer",
+    "d": "Pendulum",
+    "correct": "a"
+  },
+  {
+    "question": "Pascal's principle states that pressure applied to an enclosed fluid is:",
+    "a": "Lost immediately",
+    "b": "Transmitted equally in all directions",
+    "c": "Transmitted only downwards",
+    "d": "Changed into heat only",
+    "correct": "b"
+  },
+  {
+    "question": "The formula used in a hydraulic press is:",
+    "a": "F₁/A₁ = F₂/A₂",
+    "b": "F₁A₁ = F₂/A₂",
+    "c": "F = ma",
+    "d": "P = ρgh",
+    "correct": "a"
+  },
+  {
+    "question": "A hydraulic press works based on:",
+    "a": "Archimedes' principle",
+    "b": "Pascal's principle",
+    "c": "The law of flotation",
+    "d": "The law of reflection",
+    "correct": "b"
+  },
+  {
+    "question": "If a hydraulic system has equal pressure in both pistons, then:",
+    "a": "F₁/A₁ = F₂/A₂",
+    "b": "F₁ = A₁ + A₂",
+    "c": "F₁ = F₂ + A₁",
+    "d": "A₁ = F₁F₂",
+    "correct": "a"
+  },
+  {
+    "question": "A machine is a device that makes work:",
+    "a": "Easier to do",
+    "b": "Disappear",
+    "c": "Impossible",
+    "d": "Always faster",
+    "correct": "a"
+  },
+  {
+    "question": "Which of these is a simple machine?",
+    "a": "Pulley",
+    "b": "Battery",
+    "c": "Bulb",
+    "d": "Thermometer",
+    "correct": "a"
+  },
+  {
+    "question": "Work is done when a force:",
+    "a": "Acts without movement",
+    "b": "Moves an object through a distance",
+    "c": "Is balanced by another force",
+    "d": "Changes colour",
+    "correct": "b"
+  },
+  {
+    "question": "The SI unit of work is the:",
+    "a": "Watt",
+    "b": "Joule",
+    "c": "Pascal",
+    "d": "Newton",
+    "correct": "b"
+  },
+  {
+    "question": "Energy is defined as the ability to:",
+    "a": "Occupy space",
+    "b": "Do work",
+    "c": "Measure pressure",
+    "d": "Produce mass",
+    "correct": "b"
+  },
+  {
+    "question": "The SI unit of energy is the:",
+    "a": "Joule",
+    "b": "Pascal",
+    "c": "Metre",
+    "d": "Kilogram",
+    "correct": "a"
+  },
+
 ];
 sssQuestionBank["SS 2"]["Physics"] = ss2ss3Physics;
 sssQuestionBank["SS 3"]["Physics"] = ss2ss3Physics;
