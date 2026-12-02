@@ -210,6 +210,16 @@ list = primary4to6Subjects;
 }
 
 
+// Only show SSS 3 subjects that have a real question bank assigned.
+// This prevents students selecting a subject whose paper has not yet been added.
+if (selectedClass === "SS 3") {
+    const availableSeniorBanks = (typeof questionBank !== "undefined" && questionBank["SS 3"]) || {};
+    list = list.filter(function (subject) {
+        return Array.isArray(availableSeniorBanks[subject]) && availableSeniorBanks[subject].length > 0;
+    });
+}
+
+
 
 list.forEach(function(subject){
 
