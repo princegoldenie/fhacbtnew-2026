@@ -13848,7 +13848,7 @@ const ss2ss3Mathematics = [
     "correct": "b"
   },
   {
-    "question": "Solve 3ˣ + 2 = 27.",
+    "question": "Solve 3⁽ˣ⁺²⁾ = 27.",
     "a": "2",
     "b": "3",
     "c": "5",
