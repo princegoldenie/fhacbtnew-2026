@@ -8122,395 +8122,395 @@ const sssQuestionBank = {
             }
         ],
         "Government": [
-            {
-                "question": "Colonial administration in Nigeria was by the ______.",
-                "a": "British",
-                "b": "French",
-                "c": "Portuguese",
-                "d": "Germans",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule is a system of ruling through ______.",
-                "a": "traditional rulers",
-                "b": "colonial officials only",
-                "c": "military",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule was introduced by ______.",
-                "a": "Lord Lugard",
-                "b": "Nnamdi Azikiwe",
-                "c": "Tafawa Balewa",
-                "d": "Obafemi Awolowo",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule worked well in ______ Nigeria.",
-                "a": "Northern",
-                "b": "Southern",
-                "c": "Eastern",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule faced challenges in ______ Nigeria.",
-                "a": "Southern",
-                "b": "Northern",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "The principles of indirect rule include ______.",
-                "a": "using traditional rulers and native courts",
-                "b": "only traditional rulers",
-                "c": "only native courts",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule in Northern Nigeria used ______.",
-                "a": "Emirs",
-                "b": "Obas",
-                "c": "Chiefs",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule in Western Nigeria used ______.",
-                "a": "Obas and chiefs",
-                "b": "Emirs",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule in Eastern Nigeria used ______.",
-                "a": "warrant chiefs",
-                "b": "Emirs",
-                "c": "Obas",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Nationalism is the desire for ______.",
-                "a": "independence",
-                "b": "colonial rule",
-                "c": "slavery",
-                "d": "war",
-                "correct": "a"
-            },
-            {
-                "question": "Factors for the growth of nationalism include ______.",
-                "a": "education and discrimination",
-                "b": "only education",
-                "c": "only discrimination",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Nationalist leaders included ______.",
-                "a": "Nnamdi Azikiwe and Obafemi Awolowo",
-                "b": "Lord Lugard",
-                "c": "Queen Victoria",
-                "d": "King George",
-                "correct": "a"
-            },
-            {
-                "question": "Nigeria gained independence in ______.",
-                "a": "1960",
-                "b": "1963",
-                "c": "1970",
-                "d": "1950",
-                "correct": "a"
-            },
-            {
-                "question": "The first President of Nigeria was ______.",
-                "a": "Nnamdi Azikiwe",
-                "b": "Tafawa Balewa",
-                "c": "Obafemi Awolowo",
-                "d": "Ahmadu Bello",
-                "correct": "a"
-            },
-            {
-                "question": "The first Prime Minister was ______.",
-                "a": "Tafawa Balewa",
-                "b": "Nnamdi Azikiwe",
-                "c": "Obafemi Awolowo",
-                "d": "Ahmadu Bello",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule was ______.",
-                "a": "cheap",
-                "b": "expensive",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule preserved ______.",
-                "a": "traditional institutions",
-                "b": "colonial institutions only",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule in Northern Nigeria was ______.",
-                "a": "successful",
-                "b": "unsuccessful",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule in Eastern Nigeria was ______.",
-                "a": "less successful",
-                "b": "successful",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Warrant chiefs were used in ______ Nigeria.",
-                "a": "Eastern",
-                "b": "Northern",
-                "c": "Western",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Nationalism grew due to ______.",
-                "a": "education and discrimination",
-                "b": "only education",
-                "c": "only discrimination",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Nationalist leaders fought for ______.",
-                "a": "independence",
-                "b": "colonial rule",
-                "c": "slavery",
-                "d": "war",
-                "correct": "a"
-            },
-            {
-                "question": "Nigeria became a republic in ______.",
-                "a": "1963",
-                "b": "1960",
-                "c": "1970",
-                "d": "1979",
-                "correct": "a"
-            },
-            {
-                "question": "The colonial governor who introduced indirect rule was ______.",
-                "a": "Lord Lugard",
-                "b": "Nnamdi Azikiwe",
-                "c": "Tafawa Balewa",
-                "d": "Obafemi Awolowo",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule used ______ courts.",
-                "a": "native",
-                "b": "colonial only",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule was ______.",
-                "a": "cheap",
-                "b": "expensive",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule preserved ______.",
-                "a": "traditional institutions",
-                "b": "colonial institutions only",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule in Northern Nigeria used ______.",
-                "a": "Emirs",
-                "b": "Obas",
-                "c": "Chiefs",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule in Western Nigeria used ______.",
-                "a": "Obas and chiefs",
-                "b": "Emirs",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule in Eastern Nigeria used ______.",
-                "a": "warrant chiefs",
-                "b": "Emirs",
-                "c": "Obas",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Nationalism is the desire for ______.",
-                "a": "independence",
-                "b": "colonial rule",
-                "c": "slavery",
-                "d": "war",
-                "correct": "a"
-            },
-            {
-                "question": "Factors for the growth of nationalism include ______.",
-                "a": "education and discrimination",
-                "b": "only education",
-                "c": "only discrimination",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Nationalist leaders included ______.",
-                "a": "Nnamdi Azikiwe and Obafemi Awolowo",
-                "b": "Lord Lugard",
-                "c": "Queen Victoria",
-                "d": "King George",
-                "correct": "a"
-            },
-            {
-                "question": "Nigeria gained independence in ______.",
-                "a": "1960",
-                "b": "1963",
-                "c": "1970",
-                "d": "1950",
-                "correct": "a"
-            },
-            {
-                "question": "The first President of Nigeria was ______.",
-                "a": "Nnamdi Azikiwe",
-                "b": "Tafawa Balewa",
-                "c": "Obafemi Awolowo",
-                "d": "Ahmadu Bello",
-                "correct": "a"
-            },
-            {
-                "question": "The first Prime Minister was ______.",
-                "a": "Tafawa Balewa",
-                "b": "Nnamdi Azikiwe",
-                "c": "Obafemi Awolowo",
-                "d": "Ahmadu Bello",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule was ______.",
-                "a": "cheap",
-                "b": "expensive",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule preserved ______.",
-                "a": "traditional institutions",
-                "b": "colonial institutions only",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule in Northern Nigeria was ______.",
-                "a": "successful",
-                "b": "unsuccessful",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule in Eastern Nigeria was ______.",
-                "a": "less successful",
-                "b": "successful",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Warrant chiefs were used in ______ Nigeria.",
-                "a": "Eastern",
-                "b": "Northern",
-                "c": "Western",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Nationalism grew due to ______.",
-                "a": "education and discrimination",
-                "b": "only education",
-                "c": "only discrimination",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Nationalist leaders fought for ______.",
-                "a": "independence",
-                "b": "colonial rule",
-                "c": "slavery",
-                "d": "war",
-                "correct": "a"
-            },
-            {
-                "question": "Nigeria became a republic in ______.",
-                "a": "1963",
-                "b": "1960",
-                "c": "1970",
-                "d": "1979",
-                "correct": "a"
-            },
-            {
-                "question": "The colonial governor who introduced indirect rule was ______.",
-                "a": "Lord Lugard",
-                "b": "Nnamdi Azikiwe",
-                "c": "Tafawa Balewa",
-                "d": "Obafemi Awolowo",
-                "correct": "a"
-            },
-            {
-                "question": "Indirect rule used ______ courts.",
-                "a": "native",
-                "b": "colonial only",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "type": "theory",
-                "question": "Explain the principles of indirect rule.",
-                "answer": "Ruling through traditional rulers and native courts under British supervision (1 mark)."
-            },
-            {
-                "type": "theory",
-                "question": "State five factors for the growth of nationalism in Nigeria.",
-                "answer": "Education, discrimination, press, trade unions, exposure to world affairs (1 mark for any five)."
-            },
-            {
-                "type": "theory",
-                "question": "List five nationalist leaders and state one contribution of each.",
-                "answer": "Azikiwe (press), Awolowo (Action Group), Bello (NPC), Balewa (first PM), Macaulay (NNDP) — ⅕ each."
-            },
-            {
-                "type": "caseStudy",
-                "question": "A student reads that indirect rule worked better in Northern Nigeria than in Eastern Nigeria.",
-                "answer": "· (a) Why did indirect rule work better in the North? (½ mark) — Answer: The North had strong traditional institutions (Emirs) and a centralised system. · (b) Why did it face challenges in the East? (½ mark) — Answer: The East was largely acephalous (no centralised traditional rulers), so warrant chiefs were imposed."
-            }
-        ],
+        {
+            "question": "Colonial administration in Nigeria was by the ______.",
+            "a": "British",
+            "b": "French",
+            "c": "Portuguese",
+            "d": "Germans",
+            "correct": "a"
+        },
+        {
+            "question": "Indirect rule is a system of ruling through ______.",
+            "a": "traditional rulers",
+            "b": "colonial officials only",
+            "c": "military",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Indirect rule was introduced by ______.",
+            "a": "Lord Lugard",
+            "b": "Nnamdi Azikiwe",
+            "c": "Tafawa Balewa",
+            "d": "Obafemi Awolowo",
+            "correct": "a"
+        },
+        {
+            "question": "Indirect rule worked well in ______ Nigeria.",
+            "a": "Northern",
+            "b": "Southern",
+            "c": "Eastern",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Indirect rule faced challenges in ______ Nigeria.",
+            "a": "Southern",
+            "b": "Northern",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The principles of indirect rule include ______.",
+            "a": "using traditional rulers and native courts",
+            "b": "only traditional rulers",
+            "c": "only native courts",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Indirect rule in Northern Nigeria used ______.",
+            "a": "Emirs",
+            "b": "Obas",
+            "c": "Chiefs",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Indirect rule in Western Nigeria used ______.",
+            "a": "Obas and chiefs",
+            "b": "Emirs",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Indirect rule in Eastern Nigeria used ______.",
+            "a": "warrant chiefs",
+            "b": "Emirs",
+            "c": "Obas",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Nationalism is the desire for ______.",
+            "a": "independence",
+            "b": "colonial rule",
+            "c": "slavery",
+            "d": "war",
+            "correct": "a"
+        },
+        {
+            "question": "Factors for the growth of nationalism include ______.",
+            "a": "education and discrimination",
+            "b": "only education",
+            "c": "only discrimination",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Nationalist leaders included ______.",
+            "a": "Nnamdi Azikiwe and Obafemi Awolowo",
+            "b": "Lord Lugard",
+            "c": "Queen Victoria",
+            "d": "King George",
+            "correct": "a"
+        },
+        {
+            "question": "Nigeria gained independence in ______.",
+            "a": "1960",
+            "b": "1963",
+            "c": "1970",
+            "d": "1950",
+            "correct": "a"
+        },
+        {
+            "question": "The first President of Nigeria was ______.",
+            "a": "Nnamdi Azikiwe",
+            "b": "Tafawa Balewa",
+            "c": "Obafemi Awolowo",
+            "d": "Ahmadu Bello",
+            "correct": "a"
+        },
+        {
+            "question": "The first Prime Minister was ______.",
+            "a": "Tafawa Balewa",
+            "b": "Nnamdi Azikiwe",
+            "c": "Obafemi Awolowo",
+            "d": "Ahmadu Bello",
+            "correct": "a"
+        },
+        {
+            "question": "Indirect rule was ______.",
+            "a": "cheap",
+            "b": "expensive",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Indirect rule preserved ______.",
+            "a": "traditional institutions",
+            "b": "colonial institutions only",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Indirect rule in Northern Nigeria was ______.",
+            "a": "successful",
+            "b": "unsuccessful",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Indirect rule in Eastern Nigeria was ______.",
+            "a": "less successful",
+            "b": "successful",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "Warrant chiefs were used in ______ Nigeria.",
+            "a": "Eastern",
+            "b": "Northern",
+            "c": "Western",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Nationalism grew due to ______.",
+            "a": "education and discrimination",
+            "b": "only education",
+            "c": "only discrimination",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Nationalist leaders fought for ______.",
+            "a": "independence",
+            "b": "colonial rule",
+            "c": "slavery",
+            "d": "war",
+            "correct": "a"
+        },
+        {
+            "question": "Nigeria became a republic in ______.",
+            "a": "1963",
+            "b": "1960",
+            "c": "1970",
+            "d": "1979",
+            "correct": "a"
+        },
+        {
+            "question": "The colonial governor who introduced indirect rule was ______.",
+            "a": "Lord Lugard",
+            "b": "Nnamdi Azikiwe",
+            "c": "Tafawa Balewa",
+            "d": "Obafemi Awolowo",
+            "correct": "a"
+        },
+        {
+            "question": "Indirect rule used ______ courts.",
+            "a": "native",
+            "b": "colonial only",
+            "c": "none",
+            "d": "both",
+            "correct": "a"
+        },
+        {
+            "question": "The amalgamation of the Northern and Southern Protectorates took place in:",
+            "a": "1900",
+            "b": "1914",
+            "c": "1922",
+            "d": "1960",
+            "correct": "b"
+        },
+        {
+            "question": "The governor-general associated with the 1914 amalgamation was:",
+            "a": "Lord Lugard",
+            "b": "Sir Hugh Clifford",
+            "c": "Arthur Richards",
+            "d": "John Macpherson",
+            "correct": "a"
+        },
+        {
+            "question": "The main purpose of colonial administration was to:",
+            "a": "promote immediate independence",
+            "b": "serve British colonial interests",
+            "c": "abolish all traditional institutions",
+            "d": "establish universal suffrage",
+            "correct": "b"
+        },
+        {
+            "question": "A major weakness of indirect rule in Eastern Nigeria was the:",
+            "a": "presence of powerful emirs",
+            "b": "absence of a centralised traditional authority",
+            "c": "use of elected presidents",
+            "d": "lack of natural resources",
+            "correct": "b"
+        },
+        {
+            "question": "A native authority under indirect rule was expected to:",
+            "a": "carry out local administration",
+            "b": "appoint the British monarch",
+            "c": "control foreign policy",
+            "d": "command the British army",
+            "correct": "a"
+        },
+        {
+            "question": "One advantage of indirect rule was that it:",
+            "a": "was relatively cheap to administer",
+            "b": "ended all taxation",
+            "c": "gave Nigeria independence",
+            "d": "removed every traditional ruler",
+            "correct": "a"
+        },
+        {
+            "question": "One disadvantage of indirect rule was that it:",
+            "a": "encouraged universal adult suffrage",
+            "b": "sometimes strengthened unpopular rulers",
+            "c": "abolished colonial control",
+            "d": "created political independence",
+            "correct": "b"
+        },
+        {
+            "question": "The Aba Women's Protest of 1929 was directed mainly against:",
+            "a": "the introduction of taxation and colonial abuses",
+            "b": "the 1963 republican constitution",
+            "c": "the creation of the United Nations",
+            "d": "the policy of indigenisation",
+            "correct": "a"
+        },
+        {
+            "question": "The Nigerian Youth Movement was formed in:",
+            "a": "1914",
+            "b": "1922",
+            "c": "1934",
+            "d": "1960",
+            "correct": "c"
+        },
+        {
+            "question": "The Clifford Constitution of 1922 introduced the principle of:",
+            "a": "elective representation",
+            "b": "military government",
+            "c": "universal adult suffrage",
+            "d": "a presidential system",
+            "correct": "a"
+        },
+        {
+            "question": "The Richards Constitution came into operation in:",
+            "a": "1922",
+            "b": "1946",
+            "c": "1951",
+            "d": "1954",
+            "correct": "b"
+        },
+        {
+            "question": "A major feature of the Richards Constitution was the:",
+            "a": "creation of regional councils",
+            "b": "abolition of regionalism",
+            "c": "granting of independence",
+            "d": "introduction of military rule",
+            "correct": "a"
+        },
+        {
+            "question": "The Macpherson Constitution was introduced in:",
+            "a": "1946",
+            "b": "1951",
+            "c": "1954",
+            "d": "1960",
+            "correct": "b"
+        },
+        {
+            "question": "The Lyttleton Constitution of 1954 established Nigeria as a:",
+            "a": "unitary state",
+            "b": "federal state",
+            "c": "confederation",
+            "d": "military state",
+            "correct": "b"
+        },
+        {
+            "question": "The NCNC was a political party associated with:",
+            "a": "Nnamdi Azikiwe",
+            "b": "Lord Lugard",
+            "c": "Frederick Lugard",
+            "d": "Queen Elizabeth II",
+            "correct": "a"
+        },
+        {
+            "question": "The Action Group was led by:",
+            "a": "Obafemi Awolowo",
+            "b": "Tafawa Balewa",
+            "c": "Ahmadu Bello",
+            "d": "Herbert Macaulay",
+            "correct": "a"
+        },
+        {
+            "question": "The Northern People's Congress (NPC) was strongest in:",
+            "a": "Northern Nigeria",
+            "b": "Eastern Nigeria",
+            "c": "Western Nigeria",
+            "d": "the Niger Delta only",
+            "correct": "a"
+        },
+        {
+            "question": "Herbert Macaulay is often described as a pioneer of Nigerian:",
+            "a": "nationalism",
+            "b": "indirect rule",
+            "c": "military administration",
+            "d": "colonial taxation",
+            "correct": "a"
+        },
+        {
+            "question": "The Nigerian flag was designed by:",
+            "a": "Taiwo Akinkunmi",
+            "b": "Nnamdi Azikiwe",
+            "c": "Obafemi Awolowo",
+            "d": "Tafawa Balewa",
+            "correct": "a"
+        },
+        {
+            "question": "The first general elections under the 1959 pre-independence arrangements were held in:",
+            "a": "1951",
+            "b": "1954",
+            "c": "1959",
+            "d": "1963",
+            "correct": "c"
+        },
+        {
+            "question": "A major achievement of Nigerian nationalists was the attainment of:",
+            "a": "colonial expansion",
+            "b": "independence in 1960",
+            "c": "indirect rule",
+            "d": "the amalgamation of 1914",
+            "correct": "b"
+        },
+        {
+            "type": "theory",
+            "question": "Explain the principles of indirect rule.",
+            "answer": "Ruling through traditional rulers and native courts under British supervision (1 mark)."
+        },
+        {
+            "type": "theory",
+            "question": "State five factors for the growth of nationalism in Nigeria.",
+            "answer": "Education, discrimination, press, trade unions, exposure to world affairs (1 mark for any five)."
+        },
+        {
+            "type": "theory",
+            "question": "List five nationalist leaders and state one contribution of each.",
+            "answer": "Azikiwe (press), Awolowo (Action Group), Bello (NPC), Balewa (first PM), Macaulay (NNDP) — ⅕ each."
+        },
+        {
+            "type": "caseStudy",
+            "question": "A student reads that indirect rule worked better in Northern Nigeria than in Eastern Nigeria.",
+            "answer": "· (a) Why did indirect rule work better in the North? (½ mark) — Answer: The North had strong traditional institutions (Emirs) and a centralised system. · (b) Why did it face challenges in the East? (½ mark) — Answer: The East was largely acephalous (no centralised traditional rulers), so warrant chiefs were imposed."
+        }
+    ],
         "CRS": [
             {
                 "question": "The division of Israel occurred after the reign of ______.",
