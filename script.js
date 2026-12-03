@@ -352,7 +352,7 @@ localStorage.setItem("class",studentClass);
 localStorage.setItem("subject",subject);
 
 // Start a completely fresh attempt for this student.
-["theoryEndTime", "theoryFinished", "score", "total", "percentage", "correctAnswers", "questionCount", "status"].forEach(function (key) {
+["theoryEndTime", "theoryFinished", "score", "total", "percentage", "correctAnswers", "questionCount", "status", "fhacbtTabLeaveCount", "fhacbtIntegrityFinished"].forEach(function (key) {
     localStorage.removeItem(key);
 });
 
