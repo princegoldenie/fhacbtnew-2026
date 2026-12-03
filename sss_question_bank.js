@@ -8902,7 +8902,7 @@ const sssQuestionBank = {
             }
         ],
         "Literature": [
-            {
+{
                 "question": "Literature is the ______ expression of ideas.",
                 "a": "artistic",
                 "b": "scientific",
@@ -9272,23 +9272,23 @@ const sssQuestionBank = {
             },
             {
                 "type": "theory",
-                "question": "Define literature and state its three forms.",
-                "answer": "Literature is the artistic expression of ideas (½); forms — prose, drama, poetry (½)."
+                "question": "Redemption Road (selected prose text): Discuss the theme of suffering and redemption in the novel. Support your answer with at least three incidents from the text.",
+                "answer": "Marking guide: Explain how suffering, trauma or the consequences of conflict affect characters; discuss how characters seek healing, forgiveness, hope or reconciliation; support the discussion with at least three accurate incidents from the novel. Award marks for relevant explanation, specific textual evidence and clear organisation. Do not award full marks for general statements without incidents."
             },
             {
                 "type": "theory",
-                "question": "List five elements of prose and explain any two.",
-                "answer": "Plot, character, setting, theme, style (½); any two explained (½)."
+                "question": "Antony and Cleopatra (selected drama text): Analyze the conflict between love and duty in the play, using the characters of Antony and Cleopatra to support your answer.",
+                "answer": "Marking guide: Explain Antony's responsibilities as a Roman leader and soldier alongside his relationship with Cleopatra; discuss Cleopatra's influence and commitment to their relationship; analyse how personal passion conflicts with political and military obligations; support points with relevant events, decisions and dialogue from the play."
             },
             {
                 "type": "theory",
-                "question": "Explain the difference between a simile and a metaphor.",
-                "answer": "Simile uses \"like\" or \"as\" (½); metaphor makes a direct comparison without \"like/as\" (½)."
+                "question": "To Kill a Mockingbird (selected prose text): Discuss the theme of racial prejudice in the novel and show how it affects the lives of at least two characters.",
+                "answer": "Marking guide: Explain racial prejudice in Maycomb society; discuss its effects on at least two characters (for example, Tom Robinson and Atticus Finch, or other relevant characters); support the response with accurate incidents from the novel and explain the consequences for the characters and community."
             },
             {
-                "type": "caseStudy",
-                "question": "A student reads a novel about a poor boy who becomes a king through hard work.",
-                "answer": "· (a) What is the theme of the novel? (½ mark) — Answer: Hard work/perseverance leads to success. · (b) Identify two elements of prose in the novel. (½ mark) — Answer: Plot and character (or setting/theme)."
+                "type": "theory",
+                "question": "Draw a diagram of the genres of literature and discuss each genre in detail.",
+                "answer": "Marking guide: Diagram should show Literature branching into its three major genres: Prose, Drama and Poetry. Prose: written in ordinary language and usually organised in sentences and paragraphs; examples include novels and short stories; discuss plot, character, setting and theme. Drama: written mainly for performance through dialogue and stage directions; examples include tragedy and comedy; discuss plot, character, dialogue, conflict and stage action. Poetry: uses condensed, carefully chosen language, often arranged in lines and stanzas; may employ rhythm, rhyme, imagery and figures of speech; examples include lyric, narrative and dramatic poetry. Award marks for a clear, correctly labelled diagram and accurate, detailed discussion of all three genres."
             }
         ],
         "Marketing": [
@@ -15523,6 +15523,9 @@ const ss1Commerce = [
     }
 ];
 sssQuestionBank["SS 1"]["Commerce"] = ss1Commerce;
+
+// SS 2 and SS 3 use the same selected Literature texts and theory questions.
+sssQuestionBank["SS 3"]["Literature"] = sssQuestionBank["SS 2"]["Literature"];
 
 Object.keys(sssQuestionBank).forEach(function (className) {
     questionBank[className] = Object.assign(questionBank[className] || {}, sssQuestionBank[className]);
