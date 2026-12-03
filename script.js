@@ -814,6 +814,8 @@ answered++;
 let unanswered=
 examQuestions.length-answered;
 
+// Temporarily pause exam restrictions while the student confirms submission.
+window.fhacbtReviewMode = true;
 let submit =
 confirm(
 
@@ -857,6 +859,8 @@ if(submit){
 
 finishExam();
 
+} else {
+    window.fhacbtReviewMode = false;
 }
 
 }
