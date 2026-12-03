@@ -8697,99 +8697,99 @@ const sssQuestionBank = {
         "correct": "a"
     },
     {
-        "question": "Rehoboam was the son of ______.",
-        "a": "Solomon",
-        "b": "David",
-        "c": "Saul",
-        "d": "Moses",
+        "question": "Samuel served God as a boy under the guidance of ______.",
+        "a": "Eli",
+        "b": "Saul",
+        "c": "David",
+        "d": "Nathan",
         "correct": "a"
     },
     {
-        "question": "Jeroboam led the ______ tribes.",
-        "a": "northern",
-        "b": "southern",
-        "c": "none",
-        "d": "both",
+        "question": "The mother of Samuel was ______.",
+        "a": "Hannah",
+        "b": "Abigail",
+        "c": "Bathsheba",
+        "d": "Miriam",
         "correct": "a"
     },
     {
-        "question": "Rehoboam ruled the ______ tribes.",
-        "a": "southern",
-        "b": "northern",
-        "c": "none",
-        "d": "both",
+        "question": "Hannah prayed for a child at ______.",
+        "a": "Shiloh",
+        "b": "Jericho",
+        "c": "Bethlehem",
+        "d": "Nazareth",
         "correct": "a"
     },
     {
-        "question": "The division was caused by ______.",
-        "a": "Rehoboam's harshness",
-        "b": "war",
-        "c": "none",
-        "d": "both",
+        "question": "Samuel's first response to the voice calling him was to go to ______.",
+        "a": "Eli",
+        "b": "Saul",
+        "c": "David",
+        "d": "Jonathan",
         "correct": "a"
     },
     {
-        "question": "Elijah was a ______.",
+        "question": "Eli advised Samuel to answer, 'Speak, Lord, for your servant is ______.'",
+        "a": "listening",
+        "b": "sleeping",
+        "c": "travelling",
+        "d": "afraid",
+        "correct": "a"
+    },
+    {
+        "question": "Samuel was called by God to become a ______.",
         "a": "prophet",
-        "b": "king",
-        "c": "priest",
-        "d": "none",
+        "b": "tax collector",
+        "c": "foreign king",
+        "d": "soldier",
         "correct": "a"
     },
     {
-        "question": "Elijah confronted the prophets of ______.",
-        "a": "Baal",
-        "b": "God",
-        "c": "none",
-        "d": "both",
+        "question": "The sons of Eli were named ______.",
+        "a": "Hophni and Phinehas",
+        "b": "Cain and Abel",
+        "c": "Jacob and Esau",
+        "d": "Nadab and Abihu",
         "correct": "a"
     },
     {
-        "question": "Elijah's contest was on Mount ______.",
+        "question": "Eli's sons were condemned because they ______.",
+        "a": "disrespected the worship of God and acted wickedly",
+        "b": "built the temple",
+        "c": "helped Samuel obey God",
+        "d": "served the people faithfully",
+        "correct": "a"
+    },
+    {
+        "question": "Samuel's response to God's call showed that he was ______.",
+        "a": "obedient and willing to listen",
+        "b": "proud and violent",
+        "c": "uninterested in God",
+        "d": "dishonest",
+        "correct": "a"
+    },
+    {
+        "question": "The call of Samuel teaches Christians to ______.",
+        "a": "listen and respond obediently to God",
+        "b": "ignore wise instruction",
+        "c": "seek power through force",
+        "d": "reject every responsibility",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah challenged the prophets of Baal during the reign of King ______.",
+        "a": "Ahab",
+        "b": "Saul",
+        "c": "David",
+        "d": "Solomon",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah's contest with the prophets of Baal took place on Mount ______.",
         "a": "Carmel",
         "b": "Sinai",
         "c": "Zion",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "God answered Elijah with ______.",
-        "a": "fire",
-        "b": "rain",
-        "c": "none",
-        "d": "both",
-        "correct": "a"
-    },
-    {
-        "question": "Elisha was Elijah's ______.",
-        "a": "successor",
-        "b": "brother",
-        "c": "none",
-        "d": "both",
-        "correct": "a"
-    },
-    {
-        "question": "Elisha performed ______.",
-        "a": "miracles",
-        "b": "wars",
-        "c": "none",
-        "d": "both",
-        "correct": "a"
-    },
-    {
-        "question": "Prophets were ______ of God.",
-        "a": "messengers",
-        "b": "kings",
-        "c": "none",
-        "d": "both",
-        "correct": "a"
-    },
-    {
-        "question": "Prophets delivered God's ______.",
-        "a": "messages",
-        "b": "laws only",
-        "c": "none",
-        "d": "both",
+        "d": "Olivet",
         "correct": "a"
     },
     {
@@ -8801,155 +8801,155 @@ const sssQuestionBank = {
         "correct": "a"
     },
     {
-        "question": "The kingdom divided into ______.",
-        "a": "Israel and Judah",
-        "b": "Egypt and Canaan",
-        "c": "none",
-        "d": "both",
-        "correct": "a"
-    },
-    {
-        "question": "Rehoboam was the son of ______.",
-        "a": "Solomon",
-        "b": "David",
-        "c": "Saul",
-        "d": "Moses",
-        "correct": "a"
-    },
-    {
-        "question": "Jeroboam led the ______ tribes.",
-        "a": "northern",
-        "b": "southern",
-        "c": "none",
-        "d": "both",
-        "correct": "a"
-    },
-    {
-        "question": "Rehoboam ruled the ______ tribes.",
-        "a": "southern",
-        "b": "northern",
-        "c": "none",
-        "d": "both",
-        "correct": "a"
-    },
-    {
-        "question": "The division was caused by ______.",
-        "a": "Rehoboam's harshness",
-        "b": "war",
-        "c": "none",
-        "d": "both",
-        "correct": "a"
-    },
-    {
-        "question": "Elijah was a ______.",
-        "a": "prophet",
-        "b": "king",
-        "c": "priest",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "Elijah confronted the prophets of ______.",
-        "a": "Baal",
-        "b": "God",
-        "c": "none",
-        "d": "both",
-        "correct": "a"
-    },
-    {
-        "question": "Elijah's contest was on Mount ______.",
-        "a": "Carmel",
-        "b": "Sinai",
-        "c": "Zion",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "God answered Elijah with ______.",
+        "question": "The prophets of Baal were unable to make their god send ______.",
         "a": "fire",
-        "b": "rain",
-        "c": "none",
-        "d": "both",
+        "b": "rainbow",
+        "c": "manna",
+        "d": "earthquake",
         "correct": "a"
     },
     {
-        "question": "Elisha was Elijah's ______.",
-        "a": "successor",
-        "b": "brother",
-        "c": "none",
-        "d": "both",
+        "question": "Elijah repaired the altar of the Lord using ______ stones.",
+        "a": "twelve",
+        "b": "seven",
+        "c": "three",
+        "d": "forty",
         "correct": "a"
     },
     {
-        "question": "Elisha performed ______.",
-        "a": "miracles",
-        "b": "wars",
-        "c": "none",
-        "d": "both",
+        "question": "After Elijah prayed, fire from the Lord consumed the offering and the ______.",
+        "a": "wood, stones and water",
+        "b": "king's palace",
+        "c": "whole mountain",
+        "d": "people's houses",
         "correct": "a"
     },
     {
-        "question": "Prophets were ______ of God.",
-        "a": "messengers",
-        "b": "kings",
-        "c": "none",
-        "d": "both",
+        "question": "Elijah announced the end of the drought after ______.",
+        "a": "praying and receiving God's answer",
+        "b": "making a treaty with Baal",
+        "c": "leaving Israel permanently",
+        "d": "becoming king",
         "correct": "a"
     },
     {
-        "question": "Prophets delivered God's ______.",
-        "a": "messages",
-        "b": "laws only",
-        "c": "none",
-        "d": "both",
+        "question": "Elisha was called while he was ______.",
+        "a": "ploughing with oxen",
+        "b": "working in Pharaoh's palace",
+        "c": "serving as a Roman soldier",
+        "d": "building a ship",
         "correct": "a"
     },
     {
-        "question": "Rehoboam was the son of ______.",
-        "a": "Solomon",
-        "b": "David",
-        "c": "Saul",
-        "d": "Moses",
+        "question": "Elisha was the son of ______.",
+        "a": "Shaphat",
+        "b": "Jesse",
+        "c": "Kish",
+        "d": "Abner",
         "correct": "a"
     },
     {
-        "question": "Jeroboam led the ______ tribes.",
-        "a": "northern",
-        "b": "southern",
-        "c": "none",
-        "d": "both",
+        "question": "Elisha asked Elijah for a double portion of his ______.",
+        "a": "spirit",
+        "b": "wealth",
+        "c": "land",
+        "d": "army",
         "correct": "a"
     },
     {
-        "question": "Rehoboam ruled the ______ tribes.",
-        "a": "southern",
-        "b": "northern",
-        "c": "none",
-        "d": "both",
+        "question": "Elijah was taken up into heaven in a ______.",
+        "a": "whirlwind",
+        "b": "chariot pulled by horses on a road",
+        "c": "ship",
+        "d": "cloud of smoke from an altar",
         "correct": "a"
     },
     {
-        "question": "The division was caused by ______.",
-        "a": "Rehoboam's harshness",
-        "b": "war",
-        "c": "none",
-        "d": "both",
+        "question": "Elisha received Elijah's ______.",
+        "a": "mantle",
+        "b": "crown",
+        "c": "sword",
+        "d": "house",
         "correct": "a"
     },
     {
-        "question": "Elijah was a ______.",
-        "a": "prophet",
-        "b": "king",
-        "c": "priest",
-        "d": "none",
+        "question": "The first miracle Elisha performed after Elijah was taken was to ______.",
+        "a": "divide the waters of the Jordan",
+        "b": "build a temple",
+        "c": "defeat the Philistines",
+        "d": "become king of Israel",
         "correct": "a"
     },
     {
-        "question": "Elijah confronted the prophets of ______.",
-        "a": "Baal",
-        "b": "God",
-        "c": "none",
-        "d": "both",
+        "question": "Saul was chosen as the first king of Israel after the people demanded ______.",
+        "a": "a king like other nations",
+        "b": "a new temple",
+        "c": "a return to Egypt",
+        "d": "a foreign governor",
+        "correct": "a"
+    },
+    {
+        "question": "Samuel anointed Saul as king using ______.",
+        "a": "oil",
+        "b": "water",
+        "c": "wine",
+        "d": "milk",
+        "correct": "a"
+    },
+    {
+        "question": "Saul belonged to the tribe of ______.",
+        "a": "Benjamin",
+        "b": "Judah",
+        "c": "Levi",
+        "d": "Ephraim",
+        "correct": "a"
+    },
+    {
+        "question": "God rejected Saul because he disobeyed the instruction concerning the Amalekites and ______.",
+        "a": "spared what he was told to destroy",
+        "b": "refused to build a palace",
+        "c": "protected David",
+        "d": "defeated Goliath",
+        "correct": "a"
+    },
+    {
+        "question": "Saul also lost God's favour when he offered a sacrifice instead of waiting for ______.",
+        "a": "Samuel",
+        "b": "Elijah",
+        "c": "Nathan",
+        "d": "Elisha",
+        "correct": "a"
+    },
+    {
+        "question": "One lesson from Saul's rejection is that leaders should ______.",
+        "a": "obey God and act responsibly",
+        "b": "put pride above instruction",
+        "c": "blame others for every mistake",
+        "d": "use power selfishly",
+        "correct": "a"
+    },
+    {
+        "question": "David was anointed by Samuel while he was still a ______.",
+        "a": "young shepherd",
+        "b": "priest in the temple",
+        "c": "king of Egypt",
+        "d": "commander of Saul's army",
+        "correct": "a"
+    },
+    {
+        "question": "David defeated Goliath with a sling and a ______.",
+        "a": "stone",
+        "b": "spear",
+        "c": "sword",
+        "d": "bow",
+        "correct": "a"
+    },
+    {
+        "question": "David's close friend who supported him was ______.",
+        "a": "Jonathan",
+        "b": "Absalom",
+        "c": "Joab",
+        "d": "Rehoboam",
         "correct": "a"
     },
     {
