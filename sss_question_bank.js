@@ -15626,3 +15626,430 @@ sssQuestionBank["SS 3"]["Literature"] = sssQuestionBank["SS 2"]["Literature"];
 Object.keys(sssQuestionBank).forEach(function (className) {
     questionBank[className] = Object.assign(questionBank[className] || {}, sssQuestionBank[className]);
 });
+
+
+// SS2 and SS3 Chemistry: common examination paper supplied by the school (50 objectives + 3 theory + 1 case study).
+const ss2ss3Chemistry = [
+    {
+        "question": "The modern periodic table arranges the elements in order of increasing",
+        "a": "atomic mass",
+        "b": "number of neutrons",
+        "c": "atomic number",
+        "d": "density",
+        "correct": "c"
+    },
+    {
+        "question": "Who arranged the elements in order of increasing atomic mass and left gaps for undiscovered elements?",
+        "a": "Moseley",
+        "b": "Mendeleev",
+        "c": "Newlands",
+        "d": "Döbereiner",
+        "correct": "b"
+    },
+    {
+        "question": "Who showed that the elements should be arranged by atomic number?",
+        "a": "Mendeleev",
+        "b": "Moseley",
+        "c": "Newlands",
+        "d": "Döbereiner",
+        "correct": "b"
+    },
+    {
+        "question": "Döbereiner grouped similar elements in sets of three called",
+        "a": "triads",
+        "b": "octaves",
+        "c": "periods",
+        "d": "series",
+        "correct": "a"
+    },
+    {
+        "question": "What is the maximum number of electrons the K shell can hold?",
+        "a": "1",
+        "b": "8",
+        "c": "2",
+        "d": "18",
+        "correct": "c"
+    },
+    {
+        "question": "What is the maximum number of electrons the L shell can hold?",
+        "a": "2",
+        "b": "8",
+        "c": "18",
+        "d": "32",
+        "correct": "b"
+    },
+    {
+        "question": "What is the maximum number of electrons the M shell can hold?",
+        "a": "8",
+        "b": "10",
+        "c": "32",
+        "d": "18",
+        "correct": "d"
+    },
+    {
+        "question": "The electronic configuration of sodium (atomic number 11) is",
+        "a": "2, 8, 1",
+        "b": "2, 8, 2",
+        "c": "2, 7, 2",
+        "d": "2, 9",
+        "correct": "a"
+    },
+    {
+        "question": "Valence electrons are the electrons found in the",
+        "a": "innermost shell",
+        "b": "nucleus",
+        "c": "K shell only",
+        "d": "outermost shell",
+        "correct": "d"
+    },
+    {
+        "question": "How many valence electrons does chlorine (atomic number 17) have?",
+        "a": "2",
+        "b": "7",
+        "c": "5",
+        "d": "17",
+        "correct": "b"
+    },
+    {
+        "question": "How many electron shells (energy levels) does magnesium (atomic number 12) have?",
+        "a": "2",
+        "b": "4",
+        "c": "3",
+        "d": "12",
+        "correct": "c"
+    },
+    {
+        "question": "How many valence electrons does oxygen (atomic number 8) have?",
+        "a": "6",
+        "b": "2",
+        "c": "4",
+        "d": "8",
+        "correct": "a"
+    },
+    {
+        "question": "Periodicity in the periodic table means",
+        "a": "the decrease of atomic mass down a group",
+        "b": "the sharing of electrons between atoms",
+        "c": "the arrangement of elements by mass number only",
+        "d": "the repeating of similar properties of elements at regular intervals",
+        "correct": "d"
+    },
+    {
+        "question": "Elements in the same group have similar properties because they have the same number of",
+        "a": "neutrons",
+        "b": "protons",
+        "c": "valence electrons",
+        "d": "electron shells",
+        "correct": "c"
+    },
+    {
+        "question": "From left to right across a period, the number of valence electrons",
+        "a": "increases from 1 to 8",
+        "b": "decreases from 8 to 1",
+        "c": "remains constant",
+        "d": "increases from 1 to 18",
+        "correct": "a"
+    },
+    {
+        "question": "The vertical columns of the periodic table are called",
+        "a": "groups",
+        "b": "periods",
+        "c": "shells",
+        "d": "series",
+        "correct": "a"
+    },
+    {
+        "question": "The horizontal rows of the periodic table are called",
+        "a": "groups",
+        "b": "families",
+        "c": "periods",
+        "d": "blocks",
+        "correct": "c"
+    },
+    {
+        "question": "Which of the following is an alkali metal?",
+        "a": "Magnesium",
+        "b": "Sodium",
+        "c": "Chlorine",
+        "d": "Neon",
+        "correct": "b"
+    },
+    {
+        "question": "Which of the following is an alkaline earth metal?",
+        "a": "Potassium",
+        "b": "Aluminium",
+        "c": "Calcium",
+        "d": "Argon",
+        "correct": "c"
+    },
+    {
+        "question": "Which of the following is a halogen?",
+        "a": "Sodium",
+        "b": "Calcium",
+        "c": "Argon",
+        "d": "Chlorine",
+        "correct": "d"
+    },
+    {
+        "question": "Which of the following is a noble gas?",
+        "a": "Sodium",
+        "b": "Fluorine",
+        "c": "Magnesium",
+        "d": "Neon",
+        "correct": "d"
+    },
+    {
+        "question": "Which of the following elements has 3 valence electrons?",
+        "a": "Aluminium",
+        "b": "Sodium",
+        "c": "Magnesium",
+        "d": "Silicon",
+        "correct": "a"
+    },
+    {
+        "question": "Which of the following elements has 2 electrons in its outermost shell?",
+        "a": "Lithium",
+        "b": "Aluminium",
+        "c": "Chlorine",
+        "d": "Magnesium",
+        "correct": "d"
+    },
+    {
+        "question": "Group I elements are called",
+        "a": "alkaline earth metals",
+        "b": "halogens",
+        "c": "alkali metals",
+        "d": "noble gases",
+        "correct": "c"
+    },
+    {
+        "question": "Group VII (17) elements are called",
+        "a": "alkali metals",
+        "b": "halogens",
+        "c": "noble gases",
+        "d": "alkaline earth metals",
+        "correct": "b"
+    },
+    {
+        "question": "An element has electronic configuration 2, 8, 3. It is found in",
+        "a": "Group III, Period 2",
+        "b": "Group III, Period 3",
+        "c": "Group I, Period 3",
+        "d": "Group V, Period 3",
+        "correct": "b"
+    },
+    {
+        "question": "The period number of an element is equal to its number of",
+        "a": "valence electrons",
+        "b": "protons",
+        "c": "occupied electron shells",
+        "d": "neutrons",
+        "correct": "c"
+    },
+    {
+        "question": "If the diameter of an atom is 4 nm, find its atomic radius.",
+        "a": "2 nm",
+        "b": "8 nm",
+        "c": "4 nm",
+        "d": "1 nm",
+        "correct": "a"
+    },
+    {
+        "question": "The diameter of an atom is 0.24 nm. What is its atomic radius?",
+        "a": "0.48 nm",
+        "b": "0.24 nm",
+        "c": "0.06 nm",
+        "d": "0.12 nm",
+        "correct": "d"
+    },
+    {
+        "question": "The atomic radius of an atom is 0.15 nm. What is its diameter?",
+        "a": "0.30 nm",
+        "b": "0.075 nm",
+        "c": "0.15 nm",
+        "d": "0.60 nm",
+        "correct": "a"
+    },
+    {
+        "question": "Down a group in the periodic table, atomic radius",
+        "a": "decreases",
+        "b": "increases",
+        "c": "remains constant",
+        "d": "first increases, then decreases",
+        "correct": "b"
+    },
+    {
+        "question": "Across a period from left to right, atomic radius",
+        "a": "increases",
+        "b": "decreases",
+        "c": "remains constant",
+        "d": "first decreases, then increases",
+        "correct": "b"
+    },
+    {
+        "question": "Ionization energy is the energy required to",
+        "a": "remove the most loosely held electron from a gaseous atom",
+        "b": "add an electron to a gaseous atom",
+        "c": "break a covalent bond",
+        "d": "melt one mole of an element",
+        "correct": "a"
+    },
+    {
+        "question": "300 kJ of energy is needed to remove one electron from each atom in 2 moles of gaseous atoms. Calculate the energy per mole.",
+        "a": "600 kJ/mol",
+        "b": "150 kJ/mol",
+        "c": "300 kJ/mol",
+        "d": "75 kJ/mol",
+        "correct": "b"
+    },
+    {
+        "question": "1200 kJ of energy is needed to remove one electron from each atom in 3 moles of gaseous atoms. Calculate the energy per mole.",
+        "a": "3600 kJ/mol",
+        "b": "400 kJ/mol",
+        "c": "1200 kJ/mol",
+        "d": "300 kJ/mol",
+        "correct": "b"
+    },
+    {
+        "question": "1500 kJ of energy is needed to remove one electron from each atom in 5 moles of gaseous atoms. Calculate the energy per mole.",
+        "a": "300 kJ/mol",
+        "b": "7500 kJ/mol",
+        "c": "1500 kJ/mol",
+        "d": "150 kJ/mol",
+        "correct": "a"
+    },
+    {
+        "question": "Down a group, the ionization energy generally",
+        "a": "increases",
+        "b": "remains constant",
+        "c": "doubles",
+        "d": "decreases",
+        "correct": "d"
+    },
+    {
+        "question": "Which of these Period 3 elements has the highest ionization energy?",
+        "a": "Sodium",
+        "b": "Magnesium",
+        "c": "Argon",
+        "d": "Chlorine",
+        "correct": "c"
+    },
+    {
+        "question": "An ionic bond is formed by",
+        "a": "the sharing of electron pairs",
+        "b": "the transfer of electrons from a metal to a non-metal",
+        "c": "the overlap of two nuclei",
+        "d": "the attraction between two metals",
+        "correct": "b"
+    },
+    {
+        "question": "A covalent bond is formed by",
+        "a": "the sharing of a pair of electrons",
+        "b": "the transfer of electrons",
+        "c": "the loss of protons",
+        "d": "the attraction between positive ions only",
+        "correct": "a"
+    },
+    {
+        "question": "Which of the following compounds contains an ionic bond?",
+        "a": "NaCl",
+        "b": "HCl",
+        "c": "H₂O",
+        "d": "CH₄",
+        "correct": "a"
+    },
+    {
+        "question": "Which of the following compounds contains covalent bonds only?",
+        "a": "NaCl",
+        "b": "CH₄",
+        "c": "MgO",
+        "d": "KBr",
+        "correct": "b"
+    },
+    {
+        "question": "When a sodium atom (2, 8, 1) forms an ion, it",
+        "a": "gains one electron",
+        "b": "loses two electrons",
+        "c": "gains two electrons",
+        "d": "loses one electron",
+        "correct": "d"
+    },
+    {
+        "question": "When a chlorine atom (2, 8, 7) forms an ion, it",
+        "a": "loses one electron",
+        "b": "loses seven electrons",
+        "c": "gains one electron",
+        "d": "gains seven electrons",
+        "correct": "c"
+    },
+    {
+        "question": "A magnesium atom (2, 8, 2) forms an ion with a charge of",
+        "a": "2−",
+        "b": "1+",
+        "c": "1−",
+        "d": "2+",
+        "correct": "d"
+    },
+    {
+        "question": "How many pairs of electrons are shared between the two atoms in a hydrogen molecule, H₂?",
+        "a": "2",
+        "b": "3",
+        "c": "1",
+        "d": "0",
+        "correct": "c"
+    },
+    {
+        "question": "How many pairs of electrons are shared between the two atoms in an oxygen molecule, O₂?",
+        "a": "1",
+        "b": "3",
+        "c": "4",
+        "d": "2",
+        "correct": "d"
+    },
+    {
+        "question": "How many covalent bonds are in one molecule of water, H₂O?",
+        "a": "1",
+        "b": "3",
+        "c": "4",
+        "d": "2",
+        "correct": "d"
+    },
+    {
+        "question": "Which of the following conducts electricity in the molten state?",
+        "a": "NaCl",
+        "b": "CH₄",
+        "c": "CCl₄",
+        "d": "H₂",
+        "correct": "a"
+    },
+    {
+        "question": "How many covalent bonds does a carbon atom form in methane, CH₄?",
+        "a": "1",
+        "b": "2",
+        "c": "4",
+        "d": "3",
+        "correct": "c"
+    },
+    {
+        "type": "theory",
+        "question": "Give a brief history of the development of the periodic table, stating the contribution of each of Döbereiner, Newlands, Mendeleev and Moseley.",
+        "answer": "Döbereiner (1829): grouped similar elements in threes called triads; the atomic mass of the middle element is about the average of the other two (1 mark). Newlands (1864): arranged elements by increasing atomic mass; every eighth element had similar properties (law of octaves) (1 mark). Mendeleev (1869): arranged elements by increasing atomic mass in groups of similar properties (1 mark). He left gaps for undiscovered elements and predicted their properties (1 mark). Moseley (1913): showed elements should be arranged by atomic number, establishing the modern periodic law (1 mark)."
+    },
+    {
+        "type": "theory",
+        "question": "(a) State whether the bond formed between each pair of elements is ionic or covalent, giving a reason in each case: (i) potassium and chlorine; (ii) carbon and chlorine. (2 marks) (b) Using dot-and-cross diagrams, show how magnesium (atomic number 12) and oxygen (atomic number 8) combine to form an ionic compound. (3 marks)",
+        "answer": "(a)(i) Potassium and chlorine form an ionic bond because potassium is a metal that loses one electron and chlorine is a non-metal that gains one electron; formula KCl. (1 mark). (a)(ii) Carbon and chlorine form a covalent bond because both are non-metals and share electrons; formula CCl₄. (1 mark). (b) Mg has configuration 2,8,2 and O has 2,6; magnesium transfers its two outer electrons to oxygen, forming Mg²⁺ and O²⁻; show the ions with charges and completed outer shells in a correct dot-and-cross diagram. (3 marks)."
+    },
+    {
+        "type": "theory",
+        "question": "Using dot-and-cross diagrams, show how hydrogen (atomic number 1) and oxygen (atomic number 8) combine by covalent bonding to form a molecule of water. State the number of shared pairs of electrons in the molecule.",
+        "answer": "Hydrogen has one valence electron and oxygen has configuration 2,6. Each hydrogen shares one electron with oxygen; oxygen shares one electron with each of the two hydrogen atoms. The diagram should show two shared pairs and two lone pairs around oxygen, with each hydrogen having two electrons. Number of shared pairs = 2. (5 marks)."
+    },
+    {
+        "type": "caseStudy",
+        "question": "You are a laboratory technician in a school science laboratory. You are given a sample of element X with atomic number 11. Your records show that its atoms have a diameter of 0.372 nm, and that 992 kJ of energy is needed to remove one electron from each atom in 2 moles of its gaseous atoms. Write the electronic configuration of X and state its group and period. Then calculate its atomic radius and its ionization energy per mole, and state the type of bond it forms with chlorine. [5 marks]",
+        "answer": "· (a) Electronic configuration of X — Answer: 2, 8, 1 (1 mark). · (b) State its group and period — Answer: Group I (alkali metal), Period 3 (1 mark). · (c) Calculate its atomic radius — Answer: 0.372 ÷ 2 = 0.186 nm (1 mark). · (d) Calculate its ionization energy per mole — Answer: 992 ÷ 2 = 496 kJ/mol (1 mark). · (e) State the type of bond it forms with chlorine — Answer: Ionic bond (1 mark)."
+    }
+];
+sssQuestionBank["SS 2"]["Chemistry"] = ss2ss3Chemistry;
+sssQuestionBank["SS 3"]["Chemistry"] = ss2ss3Chemistry;
