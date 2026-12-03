@@ -30,23 +30,49 @@
 
     function playWarningSound() {
         unlockAudio();
-        if (!audioContext) return;
-        try {
-            const now = audioContext.currentTime;
-            [880, 660, 880].forEach(function (frequency, index) {
-                const oscillator = audioContext.createOscillator();
-                const gain = audioContext.createGain();
-                oscillator.type = "sine";
-                oscillator.frequency.value = frequency;
-                gain.gain.setValueAtTime(0.0001, now + index * 0.22);
-                gain.gain.exponentialRampToValueAtTime(0.35, now + index * 0.22 + 0.025);
-                gain.gain.exponentialRampToValueAtTime(0.0001, now + index * 0.22 + 0.18);
-                oscillator.connect(gain);
-                gain.connect(audioContext.destination);
-                oscillator.start(now + index * 0.22);
-                oscillator.stop(now + index * 0.22 + 0.2);
-            });
-        } catch (_) {}
+        if (audioContext) {
+            try {
+                const now = audioContext.currentTime;
+                // Three quick "tin tin tin" notes followed by seven longer warning beeps.
+                const pattern = [
+                    { frequency: 1040, start: 0.00, duration: 0.30 },
+                    { frequency: 880,  start: 0.38, duration: 0.30 },
+                    { frequency: 1040, start: 0.76, duration: 0.30 },
+                    { frequency: 740,  start: 1.25, duration: 0.58 },
+                    { frequency: 740,  start: 1.95, duration: 0.58 },
+                    { frequency: 740,  start: 2.65, duration: 0.58 },
+                    { frequency: 880,  start: 3.35, duration: 0.58 },
+                    { frequency: 880,  start: 4.05, duration: 0.58 },
+                    { frequency: 880,  start: 4.75, duration: 0.58 },
+                    { frequency: 880,  start: 5.45, duration: 0.58 }
+                ];
+                pattern.forEach(function (note) {
+                    const oscillator = audioContext.createOscillator();
+                    const gain = audioContext.createGain();
+                    oscillator.type = "square";
+                    oscillator.frequency.value = note.frequency;
+                    gain.gain.setValueAtTime(0.0001, now + note.start);
+                    gain.gain.exponentialRampToValueAtTime(0.78, now + note.start + 0.025);
+                    gain.gain.setValueAtTime(0.78, now + note.start + note.duration - 0.06);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, now + note.start + note.duration);
+                    oscillator.connect(gain);
+                    gain.connect(audioContext.destination);
+                    oscillator.start(now + note.start);
+                    oscillator.stop(now + note.start + note.duration);
+                });
+            } catch (_) {}
+        }
+        // Spoken warning is an additional cue where the browser supports speech synthesis.
+        if (window.speechSynthesis && typeof SpeechSynthesisUtterance !== "undefined") {
+            try {
+                window.speechSynthesis.cancel();
+                const warning = new SpeechSynthesisUtterance("Warning! Warning! Warning! Return to your examination.");
+                warning.rate = 0.82;
+                warning.pitch = 1.15;
+                warning.volume = 1;
+                window.speechSynthesis.speak(warning);
+            } catch (_) {}
+        }
     }
 
     function buildWarning() {
@@ -78,17 +104,18 @@
     }
 
     function leaveExam() {
-        if (away || localStorage.getItem(FINISHED_KEY) === "true") return;
+        // Do not count the intentional review/submit confirmation as leaving the exam.
+        if (window.fhacbtReviewMode || away || localStorage.getItem(FINISHED_KEY) === "true") return;
         away = true;
         const count = (Number(localStorage.getItem(COUNT_KEY)) || 0) + 1;
         localStorage.setItem(COUNT_KEY, String(count));
 
-        if (count >= 3) {
+        if (count >= 2) {
             localStorage.setItem(FINISHED_KEY, "true");
             pendingWarning = false;
             const message = isObjective
-                ? "You have left the examination for the third time. Your objective examination is being submitted automatically."
-                : "You have left the theory examination for the third time. Your theory examination has ended.";
+                ? "You have left the examination for the second time. Your objective examination is being submitted automatically."
+                : "You have left the theory examination for the second time. Your theory examination has ended.";
             showWarning(message);
             window.setTimeout(function () {
                 if (isObjective && typeof window.finishExam === "function") {
@@ -104,7 +131,7 @@
         if (!document.hidden) {
             pendingWarning = false;
             showWarning("You have left the examination tab " + count +
-                " time(s). This is warning " + count + " of 2. If you leave for a third time, " +
+                " time(s). This is warning " + count + " of 2. If you leave for a second time, " +
                 (isObjective ? "your objective exam will be submitted automatically." :
                     "your theory examination will end automatically."));
         }
@@ -119,23 +146,22 @@
                 pendingWarning = false;
                 showWarning("You have left the examination tab " +
                     (Number(localStorage.getItem(COUNT_KEY)) || 1) +
-                    " time(s). This is a warning. A third departure will " +
+                    " time(s). This is a warning. A second departure will " +
                     (isObjective ? "submit your objective exam automatically." :
                         "end your theory examination automatically."));
             }
         }
     });
 
-    window.addEventListener("blur", function () {
-        if (!document.hidden) leaveExam();
-    });
+    // Count actual tab/page visibility changes only. Window blur also fires for
+    // normal browser dialogs and focus transitions, so it is intentionally ignored.
     window.addEventListener("focus", function () {
         away = false;
-        if (pendingWarning && !document.hidden) {
+        if (pendingWarning && !document.hidden && !window.fhacbtReviewMode) {
             pendingWarning = false;
             showWarning("You have left the examination tab " +
                 (Number(localStorage.getItem(COUNT_KEY)) || 1) +
-                " time(s). This is a warning. A third departure will " +
+                " time(s). This is a warning. A second departure will " +
                 (isObjective ? "submit your objective exam automatically." :
                     "end your theory examination automatically."));
         }
@@ -144,14 +170,15 @@
     // Discourage ordinary copy, cut, paste, text selection and context-menu actions.
     ["copy", "cut", "paste", "contextmenu", "selectstart", "dragstart"].forEach(function (eventName) {
         document.addEventListener(eventName, function (event) {
-            if (event.target && event.target.closest &&
-                event.target.closest("#examCalculator, #integrityWarning")) return;
+            if (window.fhacbtReviewMode ||
+                (event.target && event.target.closest &&
+                event.target.closest("#examCalculator, #integrityWarning"))) return;
             event.preventDefault();
         }, true);
     });
     document.addEventListener("keydown", function (event) {
         const key = String(event.key || "").toLowerCase();
-        if ((event.ctrlKey || event.metaKey) && ["c", "x", "v", "a", "s", "p"].includes(key)) {
+        if (!window.fhacbtReviewMode && (event.ctrlKey || event.metaKey) && ["c", "x", "v", "a", "s", "p"].includes(key)) {
             event.preventDefault();
         }
     }, true);
