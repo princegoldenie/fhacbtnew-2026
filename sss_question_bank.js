@@ -15999,38 +15999,6 @@ const ss2ss3Chemistry = [
         "correct": "c"
     },
     {
-        "question": "How many pairs of electrons are shared between the two atoms in an oxygen molecule, O₂?",
-        "a": "1",
-        "b": "3",
-        "c": "4",
-        "d": "2",
-        "correct": "d"
-    },
-    {
-        "question": "How many covalent bonds are in one molecule of water, H₂O?",
-        "a": "1",
-        "b": "3",
-        "c": "4",
-        "d": "2",
-        "correct": "d"
-    },
-    {
-        "question": "Which of the following conducts electricity in the molten state?",
-        "a": "NaCl",
-        "b": "CH₄",
-        "c": "CCl₄",
-        "d": "H₂",
-        "correct": "a"
-    },
-    {
-        "question": "How many covalent bonds does a carbon atom form in methane, CH₄?",
-        "a": "1",
-        "b": "2",
-        "c": "4",
-        "d": "3",
-        "correct": "c"
-    },
-    {
         "type": "theory",
         "question": "Give a brief history of the development of the periodic table, stating the contribution of each of Döbereiner, Newlands, Mendeleev and Moseley.",
         "answer": "Döbereiner (1829): grouped similar elements in threes called triads; the atomic mass of the middle element is about the average of the other two (1 mark). Newlands (1864): arranged elements by increasing atomic mass; every eighth element had similar properties (law of octaves) (1 mark). Mendeleev (1869): arranged elements by increasing atomic mass in groups of similar properties (1 mark). He left gaps for undiscovered elements and predicted their properties (1 mark). Moseley (1913): showed elements should be arranged by atomic number, establishing the modern periodic law (1 mark)."
