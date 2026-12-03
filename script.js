@@ -1034,18 +1034,35 @@ function loadTheory() {
                 : "Theory Question " + (++theoryNumber);
             const marks = 5;
             const questionText = cleanTheoryText(q.question);
-            let body = '<p class="theory-prompt">' + escapeHTML(formatStudentMath(questionText)) + '</p>';
+            let scenarioText = questionText;
+            let body = "";
 
             if (isCase) {
-                const subQuestions = extractCaseStudyQuestions(q.answer);
+                // Prefer subquestions written with the case-study scenario.
+                // Older papers store prompts in the marking guide as "(a) Prompt — Answer: ...".
+                const questionsInScenario = /\\([a-h]\\)\\s*/i.test(questionText);
+                const subQuestions = questionsInScenario
+                    ? extractCaseStudyQuestions(questionText)
+                    : (/[—–]/.test(String(q.answer || ""))
+                        ? extractCaseStudyQuestions(q.answer)
+                        : []);
+
+                if (questionsInScenario) {
+                    scenarioText = questionText.split(/\\([a-h]\\)\\s*/i)[0].trim();
+                }
+
+                body = '<p class="theory-prompt">' + escapeHTML(formatStudentMath(scenarioText)) + '</p>';
+
                 if (subQuestions.length) {
                     body += '<ol class="case-study-parts">' + subQuestions.map(function (part) {
                         return '<li><strong>(' + part.label.toLowerCase() + ')</strong> ' +
                             escapeHTML(formatStudentMath(part.text)) + '</li>';
                     }).join("") + '</ol>';
-                } else if (!/\\([a-h]\\)/i.test(questionText)) {
+                } else {
                     body += '<p class="case-study-missing">The case-study questions for this item have not yet been added. Please inform your teacher.</p>';
                 }
+            } else {
+                body = '<p class="theory-prompt">' + escapeHTML(formatStudentMath(questionText)) + '</p>';
             }
 
             return '<article class="theory-question ' +
