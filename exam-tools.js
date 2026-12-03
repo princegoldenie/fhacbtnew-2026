@@ -7,8 +7,9 @@
     const isTheory = document.body.classList.contains("theory-page");
     if (!isObjective && !isTheory) return;
 
-    const COUNT_KEY = "fhacbtTabLeaveCount";
-    const FINISHED_KEY = "fhacbtIntegrityFinished";
+    // Keep the two-departure allowance independent for each exam section.
+    const COUNT_KEY = isTheory ? "fhacbtTheoryTabLeaveCount" : "fhacbtObjectiveTabLeaveCount";
+    const FINISHED_KEY = isTheory ? "fhacbtTheoryIntegrityFinished" : "fhacbtObjectiveIntegrityFinished";
     let away = false;
     let pendingWarning = false;
     let audioReady = false;
