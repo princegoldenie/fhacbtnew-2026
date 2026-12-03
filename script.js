@@ -439,7 +439,7 @@ function loadExam() {
         return true;
     });
 
-    const objectiveLimit = studentClass && studentClass.startsWith("SS") && subject === "Chemistry" ? 50 : 46;
+    const objectiveLimit = 46;
 
     if (uniqueObjectiveQuestions.length < objectiveLimit) {
         console.warn("This paper has only " + uniqueObjectiveQuestions.length +
