@@ -8977,7 +8977,54 @@ const sssQuestionBank = {
         "question": "A leader rules harshly and the people revolt.",
         "answer": "· (a) Which biblical king does this remind you of? (½ mark) — Answer: Rehoboam. · (b) What lesson can leaders learn from this? (½ mark) — Answer: Leaders should listen to the people and rule with fairness."
     }
-]                "d": "only setting",
+],
+        "Literature": [
+            {
+                "question": "Literature is the ______ expression of ideas.",
+                "a": "artistic",
+                "b": "scientific",
+                "c": "mathematical",
+                "d": "none",
+                "correct": "a"
+            },
+            {
+                "question": "The forms of literature include ______.",
+                "a": "prose, drama and poetry",
+                "b": "only prose",
+                "c": "only drama",
+                "d": "only poetry",
+                "correct": "a"
+            },
+            {
+                "question": "Prose is written in ______ form.",
+                "a": "paragraph",
+                "b": "verse",
+                "c": "dialogue",
+                "d": "song",
+                "correct": "a"
+            },
+            {
+                "question": "Drama is written to be ______.",
+                "a": "performed",
+                "b": "read only",
+                "c": "sung",
+                "d": "painted",
+                "correct": "a"
+            },
+            {
+                "question": "Poetry is written in ______.",
+                "a": "verse",
+                "b": "paragraph",
+                "c": "dialogue",
+                "d": "song",
+                "correct": "a"
+            },
+            {
+                "question": "Elements of prose include ______.",
+                "a": "plot, character, setting and theme",
+                "b": "only plot",
+                "c": "only character",
+                "d": "only setting",
                 "correct": "a"
             },
             {
