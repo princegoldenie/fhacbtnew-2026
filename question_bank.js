@@ -20783,487 +20783,375 @@ const questionBank = {
       }
     ],
     "Accounting": [
-      {
-        "question": "The process of recording and organizing financial transactions of a business in chronological order is called ______.",
-        "a": "Financial accounting",
-        "b": "Bookkeeping",
-        "c": "Auditing",
-        "d": "Budgeting",
-        "correct": "b"
-      },
-      {
-        "question": "Financial accounting is primarily concerned with ______.",
-        "a": "Recording daily transactions only",
-        "b": "Summarizing and reporting financial information to external stakeholders",
-        "c": "Managing the company's cash flow",
-        "d": "Preparing tax returns only",
-        "correct": "b"
-      },
-      {
-        "question": "Which of the following is the main purpose of financial accounting?",
-        "a": "To maximize profit",
-        "b": "To provide relevant financial information to stakeholders for decision-making",
-        "c": "To record all cash transactions",
-        "d": "To prepare the payroll",
-        "correct": "b"
-      },
-      {
-        "question": "The primary difference between bookkeeping and accounting is that ______.",
-        "a": "Bookkeeping is more important than accounting",
-        "b": "Accounting involves summarizing and analyzing, while bookkeeping is primarily recording",
-        "c": "They are exactly the same thing",
-        "d": "Bookkeeping is done only by computers",
-        "correct": "b"
-      },
-      {
-        "question": "The process of summarizing, analyzing, and reporting financial transactions to external parties is known as ______.",
-        "a": "Bookkeeping",
-        "b": "Financial accounting",
-        "c": "Management accounting",
-        "d": "Cost accounting",
-        "correct": "b"
-      },
-      {
-        "question": "One of the following is NOT a reason for studying financial accounting.",
-        "a": "To assess the profitability of a business",
-        "b": "To help in making investment decisions",
-        "c": "To determine the market price of products",
-        "d": "To ensure compliance with financial regulations",
-        "correct": "c"
-      },
-      {
-        "question": "Financial accounting helps a business to ______.",
-        "a": "Monitor cash flow and track expenses",
-        "b": "Increase sales directly",
-        "c": "Reduce employee salaries",
-        "d": "Eliminate all business risks",
-        "correct": "a"
-      },
-      {
-        "question": "The importance of accounting to a business includes all EXCEPT ______.",
-        "a": "Providing information for decision-making",
-        "b": "Tracking financial performance",
-        "c": "Guaranteeing profit",
-        "d": "Preparing tax returns",
-        "correct": "c"
-      },
-      {
-        "question": "Which of the following is an internal user of accounting information?",
-        "a": "Bank",
-        "b": "Manager",
-        "c": "Creditor",
-        "d": "Government",
-        "correct": "b"
-      },
-      {
-        "question": "Shareholders are classified as ______ users of accounting information.",
-        "a": "Internal",
-        "b": "External",
-        "c": "Government",
-        "d": "Management",
-        "correct": "b"
-      },
-      {
-        "question": "Which of the following users would be most interested in a company's ability to pay its debts?",
-        "a": "Employee",
-        "b": "Creditor",
-        "c": "Customer",
-        "d": "Manager",
-        "correct": "b"
-      },
-      {
-        "question": "The government uses accounting information primarily to ______.",
-        "a": "Decide on employee salaries",
-        "b": "Determine tax liabilities",
-        "c": "Choose suppliers",
-        "d": "Set product prices",
-        "correct": "b"
-      },
-      {
-        "question": "A supplier interested in selling goods on credit to a business would be most concerned with the business's ______.",
-        "a": "Marketing strategy",
-        "b": "Liquidity position",
-        "c": "Employee morale",
-        "d": "Office location",
-        "correct": "b"
-      },
-      {
-        "question": "Employees use financial accounting information to ______.",
-        "a": "Decide on dividend payments",
-        "b": "Assess job security and negotiate wages",
-        "c": "Set selling prices",
-        "d": "Choose business locations",
-        "correct": "b"
-      },
-      {
-        "question": "Which of the following is a professional accounting body in Nigeria?",
-        "a": "Nigerian Medical Association",
-        "b": "Institute of Chartered Accountants of Nigeria (ICAN)",
-        "c": "Nigerian Bar Association",
-        "d": "Nigerian Society of Engineers",
-        "correct": "b"
-      },
-      {
-        "question": "A person who prepares financial statements and advises management on financial matters is called a ______.",
-        "a": "Bookkeeper",
-        "b": "Financial accountant",
-        "c": "Banker",
-        "d": "Auditor",
-        "correct": "b"
-      },
-      {
-        "question": "Which of the following is a career opportunity in accounting?",
-        "a": "Architect",
-        "b": "Auditor",
-        "c": "Pharmacist",
-        "d": "Pilot",
-        "correct": "b"
-      },
-      {
-        "question": "The professional body for accountants in Nigeria that regulates the practice of accounting is ______.",
-        "a": "NSE",
-        "b": "ANAN",
-        "c": "NBA",
-        "d": "NMA",
-        "correct": "b"
-      },
-      {
-        "question": "A person who examines the financial records of a company to express an opinion on their accuracy is a(n) ______.",
-        "a": "Bookkeeper",
-        "b": "Auditor",
-        "c": "Cashier",
-        "d": "Manager",
-        "correct": "b"
-      },
-      {
-        "question": "Which of the following is NOT a quality of a good accountant?",
-        "a": "Integrity",
-        "b": "Honesty",
-        "c": "Professionalism",
-        "d": "Dishonesty",
-        "correct": "d"
-      },
-      {
-        "question": "The document prepared at the end of an accounting period to test the accuracy of ledger balances is called the ______.",
-        "a": "Cash Book",
-        "b": "Journal",
-        "c": "Trial Balance",
-        "d": "Invoice",
-        "correct": "c"
-      },
-      {
-        "question": "Which accounting concept states that the owner and the business are treated as separate entities?",
-        "a": "Dual Aspect Concept",
-        "b": "Business Entity Concept",
-        "c": "Money Measurement Concept",
-        "d": "Going Concern Concept",
-        "correct": "b"
-      },
-      {
-        "question": "Which source document is issued by a seller to request payment from a buyer?",
-        "a": "Receipt",
-        "b": "Invoice",
-        "c": "Voucher",
-        "d": "Cheque",
-        "correct": "b"
-      },
-      {
-        "question": "The book in which transactions are first recorded before posting to the ledger is called the ______.",
-        "a": "Journal",
-        "b": "Cash Book",
-        "c": "Ledger",
-        "d": "Trial Balance",
-        "correct": "a"
-      },
-      {
-        "question": "A debit entry in a customer's account means the customer is a ______.",
-        "a": "Creditor",
-        "b": "Debtor",
-        "c": "Supplier",
-        "d": "Shareholder",
-        "correct": "b"
-      },
-      {
-        "question": "Which of the following is classified as a fixed asset?",
-        "a": "Cash in hand",
-        "b": "Stock of goods",
-        "c": "Furniture",
-        "d": "Debtors",
-        "correct": "c"
-      },
-      {
-        "question": "The excess of sales over the cost of goods sold is known as ______.",
-        "a": "Net Profit",
-        "b": "Gross Profit",
-        "c": "Capital",
-        "d": "Discount",
-        "correct": "b"
-      },
-      {
-        "question": "Money introduced into a business by the owner is known as ______.",
-        "a": "Drawings",
-        "b": "Capital",
-        "c": "Liability",
-        "d": "Revenue",
-        "correct": "b"
-      },
-      {
-        "question": "When the owner withdraws cash or goods from the business for personal use, it is called ______.",
-        "a": "Capital",
-        "b": "Sales",
-        "c": "Drawings",
-        "d": "Purchases",
-        "correct": "c"
-      },
-      {
-        "question": "Which financial statement shows the financial position of a business on a particular date?",
-        "a": "Trading Account",
-        "b": "Profit and Loss Account",
-        "c": "Balance Sheet",
-        "d": "Cash Book",
-        "correct": "c"
-      },
-      {
-        "question": "The accounting equation is expressed as ______.",
-        "a": "Assets = Liabilities - Capital",
-        "b": "Assets = Liabilities + Owner's Equity",
-        "c": "Liabilities = Assets + Capital",
-        "d": "Capital = Assets + Liabilities",
-        "correct": "b"
-      },
-      {
-        "question": "If a business has assets of ₦50,000 and liabilities of ₦20,000, the capital is ______.",
-        "a": "₦70,000",
-        "b": "₦30,000",
-        "c": "₦50,000",
-        "d": "₦20,000",
-        "correct": "b"
-      },
-      {
-        "question": "The double entry principle states that ______.",
-        "a": "Every transaction affects only one account",
-        "b": "Every transaction has two effects - a debit and a credit",
-        "c": "Only cash transactions are recorded",
-        "d": "Every transaction must be recorded twice in the same account",
-        "correct": "b"
-      },
-      {
-        "question": "In double entry bookkeeping, an increase in an asset is recorded on the ______.",
-        "a": "Credit side",
-        "b": "Debit side",
-        "c": "Both sides",
-        "d": "Neither side",
-        "correct": "b"
-      },
-      {
-        "question": "A creditor is classified as a ______ in the accounting equation.",
-        "a": "Asset",
-        "b": "Liability",
-        "c": "Capital",
-        "d": "Expense",
-        "correct": "b"
-      },
-      {
-        "question": "Which of the following is recorded as an asset in the balance sheet?",
-        "a": "Bank overdraft",
-        "b": "Motor vehicle",
-        "c": "Creditor",
-        "d": "Loan",
-        "correct": "b"
-      },
-      {
-        "question": "When a business buys goods on credit, which two accounts are affected?",
-        "a": "Cash and Purchases",
-        "b": "Purchases and Creditor",
-        "c": "Sales and Debtor",
-        "d": "Cash and Creditor",
-        "correct": "b"
-      },
-      {
-        "question": "A payment of ₦5,000 to a creditor will ______.",
-        "a": "Increase assets and increase liabilities",
-        "b": "Decrease assets and decrease liabilities",
-        "c": "Increase assets and decrease liabilities",
-        "d": "Decrease assets and increase liabilities",
-        "correct": "b"
-      },
-      {
-        "question": "A cash book is a ______.",
-        "a": "Subsidiary book and ledger account",
-        "b": "Only a ledger account",
-        "c": "Only a subsidiary book",
-        "d": "Financial statement",
-        "correct": "a"
-      },
-      {
-        "question": "A single column cash book records ______.",
-        "a": "Cash and bank transactions",
-        "b": "Only cash transactions",
-        "c": "Cash transactions and discounts",
-        "d": "Only credit transactions",
-        "correct": "b"
-      },
-      {
-        "question": "A double column cash book records ______.",
-        "a": "Cash and bank transactions",
-        "b": "Cash and discount transactions",
-        "c": "Bank and discount transactions",
-        "d": "Only bank transactions",
-        "correct": "a"
-      },
-      {
-        "question": "A three column cash book records ______.",
-        "a": "Cash, bank, and credit transactions",
-        "b": "Cash, bank, and discount transactions",
-        "c": "Discount, credit, and bank transactions",
-        "d": "Only cash and discount transactions",
-        "correct": "b"
-      },
-      {
-        "question": "A contra entry in a cash book occurs when ______.",
-        "a": "Cash is received from a debtor",
-        "b": "Cash is paid to a creditor",
-        "c": "Cash is withdrawn from the bank for office use",
-        "d": "Discount is allowed to a customer",
-        "correct": "c"
-      },
-      {
-        "question": "Cash discount is also known as ______.",
-        "a": "Trade discount",
-        "b": "Bulk discount",
-        "c": "Prompt payment discount",
-        "d": "Quantity discount",
-        "correct": "c"
-      },
-      {
-        "question": "Trade discount is allowed for ______.",
-        "a": "Prompt payment",
-        "b": "Bulk purchases",
-        "c": "Cash payment",
-        "d": "Early settlement",
-        "correct": "b"
-      },
-      {
-        "question": "In a three column cash book, the discount allowed column is on the ______.",
-        "a": "Credit side",
-        "b": "Debit side",
-        "c": "Both sides",
-        "d": "Neither side",
-        "correct": "b"
-      },
-      {
-        "question": "A bank overdraft appears on the ______ side of the cash book.",
-        "a": "Debit",
-        "b": "Credit",
-        "c": "Both",
-        "d": "Neither",
-        "correct": "b"
-      },
-      {
-        "question": "The trading account is prepared to ascertain ______.",
-        "a": "Net profit",
-        "b": "Gross profit",
-        "c": "Cost of goods sold",
-        "d": "Total expenses",
-        "correct": "b"
-      },
-      {
-        "question": "The profit and loss account is prepared to ascertain ______.",
-        "a": "Gross profit",
-        "b": "Net profit or net loss",
-        "c": "Cost of goods sold",
-        "d": "Total assets",
-        "correct": "b"
-      },
-      {
-        "question": "The balance sheet is a statement of ______.",
-        "a": "Profit or loss",
-        "b": "Assets, liabilities, and capital",
-        "c": "Income and expenditure",
-        "d": "Cash receipts and payments",
-        "correct": "b"
-      },
-      {
-        "question": "Which of the following is NOT found on the debit side of the trading account?",
-        "a": "Opening stock",
-        "b": "Purchases",
-        "c": "Closing stock",
-        "d": "Carriage inwards",
-        "correct": "c"
-      },
-      {
-        "question": "The formula for calculating Cost of Goods Sold is ______.",
-        "a": "Opening stock + Purchases - Closing stock",
-        "b": "Sales - Cost of goods sold",
-        "c": "Opening stock - Purchases + Closing stock",
-        "d": "Gross profit - Expenses",
-        "correct": "a"
-      },
-      {
-        "question": "Returns inwards are deducted from ______.",
-        "a": "Purchases",
-        "b": "Sales",
-        "c": "Opening stock",
-        "d": "Closing stock",
-        "correct": "b"
-      },
-      {
-        "question": "Carriage outwards is charged to the ______.",
-        "a": "Trading account",
-        "b": "Profit and loss account",
-        "c": "Balance sheet",
-        "d": "Cash book",
-        "correct": "b"
-      },
-      {
-        "question": "The final accounts of a sole trader consist of ______.",
-        "a": "Trading account and balance sheet only",
-        "b": "Trading account, profit and loss account, and balance sheet",
-        "c": "Profit and loss account and balance sheet only",
-        "d": "Cash book and trial balance",
-        "correct": "b"
-      },
-      {
-        "question": "Which of the following is found on the credit side of the trial balance?",
-        "a": "Sales",
-        "b": "Purchases",
-        "c": "Rent expense",
-        "d": "Salaries",
-        "correct": "a"
-      },
-      {
-        "question": "The amount owed by customers who bought goods on credit are called ______.",
-        "a": "Creditors",
-        "b": "Debtors",
-        "c": "Cash",
-        "d": "Stock",
-        "correct": "b"
-      },
-      {
-        "question": "The amount owed to suppliers for goods bought on credit are called ______.",
-        "a": "Debtors",
-        "b": "Creditors",
-        "c": "Fixed assets",
-        "d": "Current assets",
-        "correct": "b"
-      },
-      {
-        "question": "Which of the following is a current asset?",
-        "a": "Land",
-        "b": "Building",
-        "c": "Stock",
-        "d": "Motor vehicle",
-        "correct": "c"
-      },
-      {
-        "question": "The excess of assets over liabilities represents ______.",
-        "a": "Gross profit",
-        "b": "Net profit",
-        "c": "Capital",
-        "d": "Revenue",
-        "correct": "c"
-      }
-    ],
+  {
+    "question": "The process of recording and organizing financial transactions of a business in chronological order is called ______.",
+    "a": "Financial accounting",
+    "b": "Bookkeeping",
+    "c": "Auditing",
+    "d": "Budgeting",
+    "correct": "b"
+  },
+  {
+    "question": "Financial accounting is primarily concerned with ______.",
+    "a": "Recording daily transactions only",
+    "b": "Summarizing and reporting financial information to external stakeholders",
+    "c": "Managing the company's cash flow",
+    "d": "Preparing tax returns only",
+    "correct": "b"
+  },
+  {
+    "question": "Which of the following is the main purpose of financial accounting?",
+    "a": "To maximize profit",
+    "b": "To provide relevant financial information to stakeholders for decision-making",
+    "c": "To record all cash transactions",
+    "d": "To prepare the payroll",
+    "correct": "b"
+  },
+  {
+    "question": "The primary difference between bookkeeping and accounting is that ______.",
+    "a": "Bookkeeping is more important than accounting",
+    "b": "Accounting involves summarizing and analyzing, while bookkeeping is primarily recording",
+    "c": "They are exactly the same thing",
+    "d": "Bookkeeping is done only by computers",
+    "correct": "b"
+  },
+  {
+    "question": "The process of summarizing, analyzing, and reporting financial transactions to external parties is known as ______.",
+    "a": "Bookkeeping",
+    "b": "Financial accounting",
+    "c": "Management accounting",
+    "d": "Cost accounting",
+    "correct": "b"
+  },
+  {
+    "question": "One of the following is NOT a reason for studying financial accounting.",
+    "a": "To assess the profitability of a business",
+    "b": "To help in making investment decisions",
+    "c": "To determine the market price of products",
+    "d": "To ensure compliance with financial regulations",
+    "correct": "c"
+  },
+  {
+    "question": "Financial accounting helps a business to ______.",
+    "a": "Monitor cash flow and track expenses",
+    "b": "Increase sales directly",
+    "c": "Reduce employee salaries",
+    "d": "Eliminate all business risks",
+    "correct": "a"
+  },
+  {
+    "question": "The importance of accounting to a business includes all EXCEPT ______.",
+    "a": "Providing information for decision-making",
+    "b": "Tracking financial performance",
+    "c": "Guaranteeing profit",
+    "d": "Preparing tax returns",
+    "correct": "c"
+  },
+  {
+    "question": "Which of the following is an internal user of accounting information?",
+    "a": "Bank",
+    "b": "Manager",
+    "c": "Creditor",
+    "d": "Government",
+    "correct": "b"
+  },
+  {
+    "question": "Shareholders are classified as ______ users of accounting information.",
+    "a": "Internal",
+    "b": "External",
+    "c": "Government",
+    "d": "Management",
+    "correct": "b"
+  },
+  {
+    "question": "Which of the following users would be most interested in a company's ability to pay its debts?",
+    "a": "Employee",
+    "b": "Creditor",
+    "c": "Customer",
+    "d": "Manager",
+    "correct": "b"
+  },
+  {
+    "question": "The government uses accounting information primarily to ______.",
+    "a": "Decide on employee salaries",
+    "b": "Determine tax liabilities",
+    "c": "Choose suppliers",
+    "d": "Set product prices",
+    "correct": "b"
+  },
+  {
+    "question": "A supplier interested in selling goods on credit to a business would be most concerned with the business's ______.",
+    "a": "Marketing strategy",
+    "b": "Liquidity position",
+    "c": "Employee morale",
+    "d": "Office location",
+    "correct": "b"
+  },
+  {
+    "question": "Employees use financial accounting information to ______.",
+    "a": "Decide on dividend payments",
+    "b": "Assess job security and negotiate wages",
+    "c": "Set selling prices",
+    "d": "Choose business locations",
+    "correct": "b"
+  },
+  {
+    "question": "Which of the following is a professional accounting body in Nigeria?",
+    "a": "Nigerian Medical Association",
+    "b": "Institute of Chartered Accountants of Nigeria (ICAN)",
+    "c": "Nigerian Bar Association",
+    "d": "Nigerian Society of Engineers",
+    "correct": "b"
+  },
+  {
+    "question": "A person who prepares financial statements and advises management on financial matters is called a ______.",
+    "a": "Bookkeeper",
+    "b": "Financial accountant",
+    "c": "Banker",
+    "d": "Auditor",
+    "correct": "b"
+  },
+  {
+    "question": "Which of the following is a career opportunity in accounting?",
+    "a": "Architect",
+    "b": "Auditor",
+    "c": "Pharmacist",
+    "d": "Pilot",
+    "correct": "b"
+  },
+  {
+    "question": "The professional body for accountants in Nigeria that regulates the practice of accounting is ______.",
+    "a": "NSE",
+    "b": "ANAN",
+    "c": "NBA",
+    "d": "NMA",
+    "correct": "b"
+  },
+  {
+    "question": "A person who examines the financial records of a company to express an opinion on their accuracy is a(n) ______.",
+    "a": "Bookkeeper",
+    "b": "Auditor",
+    "c": "Cashier",
+    "d": "Manager",
+    "correct": "b"
+  },
+  {
+    "question": "Which of the following is NOT a quality of a good accountant?",
+    "a": "Integrity",
+    "b": "Honesty",
+    "c": "Professionalism",
+    "d": "Dishonesty",
+    "correct": "d"
+  },
+  {
+    "question": "The document prepared at the end of an accounting period to test the accuracy of ledger balances is called the ______.",
+    "a": "Cash Book",
+    "b": "Journal",
+    "c": "Trial Balance",
+    "d": "Invoice",
+    "correct": "c"
+  },
+  {
+    "question": "Which accounting concept states that the owner and the business are treated as separate entities?",
+    "a": "Dual Aspect Concept",
+    "b": "Business Entity Concept",
+    "c": "Money Measurement Concept",
+    "d": "Going Concern Concept",
+    "correct": "b"
+  },
+  {
+    "question": "Which source document is issued by a seller to request payment from a buyer?",
+    "a": "Receipt",
+    "b": "Invoice",
+    "c": "Voucher",
+    "d": "Cheque",
+    "correct": "b"
+  },
+  {
+    "question": "The book in which transactions are first recorded before posting to the ledger is called the ______.",
+    "a": "Journal",
+    "b": "Cash Book",
+    "c": "Ledger",
+    "d": "Trial Balance",
+    "correct": "a"
+  },
+  {
+    "question": "A debit entry in a customer's account means the customer is a ______.",
+    "a": "Creditor",
+    "b": "Debtor",
+    "c": "Supplier",
+    "d": "Shareholder",
+    "correct": "b"
+  },
+  {
+    "question": "Which of the following is classified as a fixed asset?",
+    "a": "Cash in hand",
+    "b": "Stock of goods",
+    "c": "Furniture",
+    "d": "Debtors",
+    "correct": "c"
+  },
+  {
+    "question": "The excess of sales over the cost of goods sold is known as ______.",
+    "a": "Net Profit",
+    "b": "Gross Profit",
+    "c": "Capital",
+    "d": "Discount",
+    "correct": "b"
+  },
+  {
+    "question": "Money introduced into a business by the owner is known as ______.",
+    "a": "Drawings",
+    "b": "Capital",
+    "c": "Liability",
+    "d": "Revenue",
+    "correct": "b"
+  },
+  {
+    "question": "When the owner withdraws cash or goods from the business for personal use, it is called ______.",
+    "a": "Capital",
+    "b": "Sales",
+    "c": "Drawings",
+    "d": "Purchases",
+    "correct": "c"
+  },
+  {
+    "question": "Which financial statement shows the financial position of a business on a particular date?",
+    "a": "Trading Account",
+    "b": "Profit and Loss Account",
+    "c": "Balance Sheet",
+    "d": "Cash Book",
+    "correct": "c"
+  },
+  {
+    "question": "The accounting equation is expressed as ______.",
+    "a": "Assets = Liabilities - Capital",
+    "b": "Assets = Liabilities + Owner's Equity",
+    "c": "Liabilities = Assets + Capital",
+    "d": "Capital = Assets + Liabilities",
+    "correct": "b"
+  },
+  {
+    "question": "If a business has assets of ₦50,000 and liabilities of ₦20,000, the capital is ______.",
+    "a": "₦70,000",
+    "b": "₦30,000",
+    "c": "₦50,000",
+    "d": "₦20,000",
+    "correct": "b"
+  },
+  {
+    "question": "The double entry principle states that ______.",
+    "a": "Every transaction affects only one account",
+    "b": "Every transaction has two effects - a debit and a credit",
+    "c": "Only cash transactions are recorded",
+    "d": "Every transaction must be recorded twice in the same account",
+    "correct": "b"
+  },
+  {
+    "question": "In double entry bookkeeping, an increase in an asset is recorded on the ______.",
+    "a": "Credit side",
+    "b": "Debit side",
+    "c": "Both sides",
+    "d": "Neither side",
+    "correct": "b"
+  },
+  {
+    "question": "A creditor is classified as a ______ in the accounting equation.",
+    "a": "Asset",
+    "b": "Liability",
+    "c": "Capital",
+    "d": "Expense",
+    "correct": "b"
+  },
+  {
+    "question": "Which of the following is recorded as an asset in the balance sheet?",
+    "a": "Bank overdraft",
+    "b": "Motor vehicle",
+    "c": "Creditor",
+    "d": "Loan",
+    "correct": "b"
+  },
+  {
+    "question": "When a business buys goods on credit, which two accounts are affected?",
+    "a": "Cash and Purchases",
+    "b": "Purchases and Creditor",
+    "c": "Sales and Debtor",
+    "d": "Cash and Creditor",
+    "correct": "b"
+  },
+  {
+    "question": "A payment of ₦5,000 to a creditor will ______.",
+    "a": "Increase assets and increase liabilities",
+    "b": "Decrease assets and decrease liabilities",
+    "c": "Increase assets and decrease liabilities",
+    "d": "Decrease assets and increase liabilities",
+    "correct": "b"
+  },
+  {
+    "question": "A cash book is a ______.",
+    "a": "Subsidiary book and ledger account",
+    "b": "Only a ledger account",
+    "c": "Only a subsidiary book",
+    "d": "Financial statement",
+    "correct": "a"
+  },
+  {
+    "question": "A single column cash book records ______.",
+    "a": "Cash and bank transactions",
+    "b": "Only cash transactions",
+    "c": "Cash transactions and discounts",
+    "d": "Only credit transactions",
+    "correct": "b"
+  },
+  {
+    "question": "A double column cash book records ______.",
+    "a": "Cash and bank transactions",
+    "b": "Cash and discount transactions",
+    "c": "Bank and discount transactions",
+    "d": "Only bank transactions",
+    "correct": "a"
+  },
+  {
+    "question": "A three column cash book records ______.",
+    "a": "Cash, bank, and credit transactions",
+    "b": "Cash, bank, and discount transactions",
+    "c": "Discount, credit, and bank transactions",
+    "d": "Only cash and discount transactions",
+    "correct": "b"
+  },
+  {
+    "question": "A contra entry in a cash book occurs when ______.",
+    "a": "Cash is received from a debtor",
+    "b": "Cash is paid to a creditor",
+    "c": "Cash is withdrawn from the bank for office use",
+    "d": "Discount is allowed to a customer",
+    "correct": "c"
+  },
+  {
+    "question": "Cash discount is also known as ______.",
+    "a": "Trade discount",
+    "b": "Bulk discount",
+    "c": "Prompt payment discount",
+    "d": "Quantity discount",
+    "correct": "c"
+  },
+  {
+    "question": "Trade discount is allowed for ______.",
+    "a": "Prompt payment",
+    "b": "Bulk purchases",
+    "c": "Cash payment",
+    "d": "Early settlement",
+    "correct": "b"
+  },
+  {
+    "question": "In a three column cash book, the discount allowed column is on the ______.",
+    "a": "Credit side",
+    "b": "Debit side",
+    "c": "Both sides",
+    "d": "Neither side",
+    "correct": "b"
+  }
+],
     "Marketing": [
       {
         "question": "Advertising is best defined as:",
@@ -22229,487 +22117,375 @@ const questionBank = {
       }
     ],
     "Further Maths": [
-      {
-        "question": "What is the mean of the numbers 5, 7, 9, 11 and 13?",
-        "a": "8",
-        "b": "9",
-        "c": "10",
-        "d": "11",
-        "correct": "b"
-      },
-      {
-        "question": "Find the median of 4, 8, 6, 10, 12.",
-        "a": "6",
-        "b": "8",
-        "c": "10",
-        "d": "12",
-        "correct": "b"
-      },
-      {
-        "question": "Find the mode of the data: 2, 4, 4, 5, 6, 4, 7.",
-        "a": "2",
-        "b": "4",
-        "c": "5",
-        "d": "7",
-        "correct": "b"
-      },
-      {
-        "question": "The probability of getting a head when a fair coin is tossed once is:",
-        "a": "0",
-        "b": "1/4",
-        "c": "1/2",
-        "d": "1",
-        "correct": "c"
-      },
-      {
-        "question": "A fair die is thrown once. What is the probability of getting an even number?",
-        "a": "1/6",
-        "b": "1/3",
-        "c": "1/2",
-        "d": "2/3",
-        "correct": "c"
-      },
-      {
-        "question": "Which of the following is the sample space when a coin is tossed once?",
-        "a": "{1,2}",
-        "b": "{Head, Tail}",
-        "c": "{Yes, No}",
-        "d": "{True, False}",
-        "correct": "b"
-      },
-      {
-        "question": "Find the 5th term of the arithmetic progression 3, 6, 9, ...",
-        "a": "12",
-        "b": "15",
-        "c": "18",
-        "d": "21",
-        "correct": "b"
-      },
-      {
-        "question": "What is the common difference of the sequence 8, 12, 16, 20, ...?",
-        "a": "2",
-        "b": "3",
-        "c": "4",
-        "d": "5",
-        "correct": "c"
-      },
-      {
-        "question": "Find the next term in the sequence 7, 11, 15, 19, ...",
-        "a": "21",
-        "b": "22",
-        "c": "23",
-        "d": "24",
-        "correct": "c"
-      },
-      {
-        "question": "Find the sum of the first 10 natural numbers.",
-        "a": "45",
-        "b": "50",
-        "c": "55",
-        "d": "60",
-        "correct": "c"
-      },
-      {
-        "question": "The first term of an arithmetic progression is 5 and the common difference is 3. Find the 4th term.",
-        "a": "11",
-        "b": "12",
-        "c": "13",
-        "d": "14",
-        "correct": "d"
-      },
-      {
-        "question": "The sequence 2, 6, 18, 54, ... is an example of:",
-        "a": "Arithmetic progression",
-        "b": "Geometric progression",
-        "c": "Harmonic progression",
-        "d": "Quadratic sequence",
-        "correct": "b"
-      },
-      {
-        "question": "What is the common ratio of the sequence 5, 15, 45, 135, ...?",
-        "a": "2",
-        "b": "3",
-        "c": "4",
-        "d": "5",
-        "correct": "b"
-      },
-      {
-        "question": "Find the 4th term of the geometric progression 2, 4, 8, ...",
-        "a": "12",
-        "b": "14",
-        "c": "16",
-        "d": "18",
-        "correct": "c"
-      },
-      {
-        "question": "If A = {1,2,3,4} and B = {3,4,5,6}, then A ∩ B is:",
-        "a": "{1,2}",
-        "b": "{3,4}",
-        "c": "{5,6}",
-        "d": "{1,2,3,4}",
-        "correct": "b"
-      },
-      {
-        "question": "If A = {2,4,6} and B = {1,2,3}, then A ∪ B is:",
-        "a": "{2,4,6}",
-        "b": "{1,2,3,4,6}",
-        "c": "{1,3,5}",
-        "d": "{2,3,4}",
-        "correct": "b"
-      },
-      {
-        "question": "How many subsets does a set containing 3 elements have?",
-        "a": "4",
-        "b": "6",
-        "c": "8",
-        "d": "9",
-        "correct": "c"
-      },
-      {
-        "question": "The universal set contains:",
-        "a": "Only odd numbers",
-        "b": "Only even numbers",
-        "c": "All elements under discussion",
-        "d": "No element",
-        "correct": "c"
-      },
-      {
-        "question": "Which of the following symbols represents 'belongs to'?",
-        "a": "∩",
-        "b": "∪",
-        "c": "∈",
-        "d": "⊂",
-        "correct": "c"
-      },
-      {
-        "question": "If n(A)=8, n(B)=6 and n(A∩B)=2, find n(A∪B).",
-        "a": "10",
-        "b": "12",
-        "c": "14",
-        "d": "16",
-        "correct": "b"
-      },
-      {
-        "question": "Which of the following statements is a proposition?",
-        "a": "Close the door.",
-        "b": "What is your name?",
-        "c": "2 + 3 = 5",
-        "d": "Please sit down.",
-        "correct": "c"
-      },
-      {
-        "question": "The negation of the statement 'All students passed' is:",
-        "a": "No student passed",
-        "b": "Some students did not pass",
-        "c": "Some students passed",
-        "d": "Every student failed",
-        "correct": "b"
-      },
-      {
-        "question": "If P is true and Q is false, then P AND Q is:",
-        "a": "True",
-        "b": "False",
-        "c": "Both",
-        "d": "Cannot be determined",
-        "correct": "b"
-      },
-      {
-        "question": "If P is false and Q is true, then P OR Q is:",
-        "a": "True",
-        "b": "False",
-        "c": "Both",
-        "d": "Neither",
-        "correct": "a"
-      },
-      {
-        "question": "A matrix with only one row is called a:",
-        "a": "Column matrix",
-        "b": "Square matrix",
-        "c": "Row matrix",
-        "d": "Identity matrix",
-        "correct": "c"
-      },
-      {
-        "question": "A matrix with the same number of rows and columns is called a:",
-        "a": "Column matrix",
-        "b": "Square matrix",
-        "c": "Rectangular matrix",
-        "d": "Zero matrix",
-        "correct": "b"
-      },
-      {
-        "question": "How many elements are in a 2 × 3 matrix?",
-        "a": "5",
-        "b": "6",
-        "c": "7",
-        "d": "8",
-        "correct": "b"
-      },
-      {
-        "question": "The identity matrix of order 2 is:",
-        "a": "[[1,0],[0,1]]",
-        "b": "[[0,0],[0,0]]",
-        "c": "[[1,1],[1,1]]",
-        "d": "[[2,0],[0,2]]",
-        "correct": "a"
-      },
-      {
-        "question": "Expand (x + 2)².",
-        "a": "x² + 2x + 4",
-        "b": "x² + 4x + 4",
-        "c": "x² + 4",
-        "d": "x² + 2x",
-        "correct": "b"
-      },
-      {
-        "question": "Expand (a + b)².",
-        "a": "a² + b²",
-        "b": "a² + 2ab + b²",
-        "c": "2a² + b²",
-        "d": "a² + ab + b²",
-        "correct": "b"
-      },
-      {
-        "question": "Evaluate (2x + 3)(x + 4).",
-        "a": "2x² + 11x + 12",
-        "b": "2x² + 8x + 3",
-        "c": "2x² + 7x + 12",
-        "d": "x² + 11x + 12",
-        "correct": "a"
-      },
-      {
-        "question": "The midpoint of the points (2,4) and (6,8) is:",
-        "a": "(3,6)",
-        "b": "(4,5)",
-        "c": "(4,6)",
-        "d": "(5,6)",
-        "correct": "c"
-      },
-      {
-        "question": "Find the gradient of the line joining (1,2) and (3,6).",
-        "a": "1",
-        "b": "2",
-        "c": "3",
-        "d": "4",
-        "correct": "b"
-      },
-      {
-        "question": "The gradient of a horizontal line is:",
-        "a": "0",
-        "b": "1",
-        "c": "Undefined",
-        "d": "-1",
-        "correct": "a"
-      },
-      {
-        "question": "The gradient of a vertical line is:",
-        "a": "0",
-        "b": "1",
-        "c": "Undefined",
-        "d": "-1",
-        "correct": "c"
-      },
-      {
-        "question": "Differentiate x² with respect to x.",
-        "a": "x",
-        "b": "2x",
-        "c": "x²",
-        "d": "2",
-        "correct": "b"
-      },
-      {
-        "question": "Differentiate 5x with respect to x.",
-        "a": "0",
-        "b": "1",
-        "c": "5",
-        "d": "5x",
-        "correct": "c"
-      },
-      {
-        "question": "Differentiate the constant 9 with respect to x.",
-        "a": "9",
-        "b": "1",
-        "c": "0",
-        "d": "-9",
-        "correct": "c"
-      },
-      {
-        "question": "Differentiate 4x³ with respect to x.",
-        "a": "12x²",
-        "b": "4x²",
-        "c": "3x²",
-        "d": "12x³",
-        "correct": "a"
-      },
-      {
-        "question": "If y = 7x² + 5, find dy/dx.",
-        "a": "7x",
-        "b": "14x",
-        "c": "12x",
-        "d": "14",
-        "correct": "b"
-      },
-      {
-        "question": "The gradient of a horizontal line is:",
-        "a": "1",
-        "b": "0",
-        "c": "Undefined",
-        "d": "-1",
-        "correct": "b"
-      },
-      {
-        "question": "The gradient of a vertical line is:",
-        "a": "0",
-        "b": "1",
-        "c": "Undefined",
-        "d": "-1",
-        "correct": "c"
-      },
-      {
-        "question": "Find the gradient of the line joining the points (2,3) and (6,11).",
-        "a": "1",
-        "b": "2",
-        "c": "3",
-        "d": "4",
-        "correct": "b"
-      },
-      {
-        "question": "The distance between the points (1,2) and (1,8) is:",
-        "a": "5",
-        "b": "6",
-        "c": "7",
-        "d": "8",
-        "correct": "b"
-      },
-      {
-        "question": "The midpoint of the line joining (2,4) and (6,8) is:",
-        "a": "(2,6)",
-        "b": "(4,6)",
-        "c": "(6,4)",
-        "d": "(8,6)",
-        "correct": "b"
-      },
-      {
-        "question": "Differentiate y = 5x.",
-        "a": "5",
-        "b": "x",
-        "c": "10x",
-        "d": "0",
-        "correct": "a"
-      },
-      {
-        "question": "Differentiate y = x².",
-        "a": "x",
-        "b": "2x",
-        "c": "x²",
-        "d": "2",
-        "correct": "b"
-      },
-      {
-        "question": "Differentiate y = 4x³.",
-        "a": "12x²",
-        "b": "8x²",
-        "c": "4x²",
-        "d": "3x²",
-        "correct": "a"
-      },
-      {
-        "question": "The derivative of a constant is:",
-        "a": "1",
-        "b": "The constant itself",
-        "c": "0",
-        "d": "Undefined",
-        "correct": "c"
-      },
-      {
-        "question": "Differentiate y = 7x² + 5.",
-        "a": "14x",
-        "b": "7x",
-        "c": "14",
-        "d": "7",
-        "correct": "a"
-      },
-      {
-        "question": "If P → Q is true and P is true, then Q is true. This rule is called:",
-        "a": "Contradiction",
-        "b": "Modus Ponens",
-        "c": "Converse",
-        "d": "Inverse",
-        "correct": "b"
-      },
-      {
-        "question": "Which of the following is a logical conjunction?",
-        "a": "P ∨ Q",
-        "b": "P → Q",
-        "c": "P ∧ Q",
-        "d": "~P",
-        "correct": "c"
-      },
-      {
-        "question": "The symbol ∨ in logic means:",
-        "a": "AND",
-        "b": "OR",
-        "c": "NOT",
-        "d": "IF",
-        "correct": "b"
-      },
-      {
-        "question": "The negation of the statement 'It is raining' is:",
-        "a": "It is sunny",
-        "b": "It is cloudy",
-        "c": "It is not raining",
-        "d": "It was raining",
-        "correct": "c"
-      },
-      {
-        "question": "A matrix with the same number of rows and columns is called:",
-        "a": "Rectangular matrix",
-        "b": "Row matrix",
-        "c": "Square matrix",
-        "d": "Column matrix",
-        "correct": "c"
-      },
-      {
-        "question": "The order of the matrix [[2,3],[4,5]] is:",
-        "a": "1 × 2",
-        "b": "2 × 1",
-        "c": "2 × 2",
-        "d": "3 × 3",
-        "correct": "c"
-      },
-      {
-        "question": "The identity matrix of order 2 is:",
-        "a": "[[1,0],[0,1]]",
-        "b": "[[0,0],[0,0]]",
-        "c": "[[1,1],[1,1]]",
-        "d": "[[2,0],[0,2]]",
-        "correct": "a"
-      },
-      {
-        "question": "The coefficient of x² in the expansion of (x + 2)² is:",
-        "a": "1",
-        "b": "2",
-        "c": "4",
-        "d": "8",
-        "correct": "a"
-      },
-      {
-        "question": "How many terms are there in the expansion of (a + b)⁵?",
-        "a": "5",
-        "b": "6",
-        "c": "7",
-        "d": "8",
-        "correct": "b"
-      },
-      {
-        "question": "Further Mathematics is mainly designed to prepare students for:",
-        "a": "Agricultural Science only",
-        "b": "Advanced studies in Mathematics, Engineering and related fields",
-        "c": "Music only",
-        "d": "Literature only",
-        "correct": "b"
-      }
-    ],
+  {
+    "question": "What is the mean of the numbers 5, 7, 9, 11 and 13?",
+    "a": "8",
+    "b": "9",
+    "c": "10",
+    "d": "11",
+    "correct": "b"
+  },
+  {
+    "question": "Find the median of 4, 8, 6, 10, 12.",
+    "a": "6",
+    "b": "8",
+    "c": "10",
+    "d": "12",
+    "correct": "b"
+  },
+  {
+    "question": "Find the mode of the data: 2, 4, 4, 5, 6, 4, 7.",
+    "a": "2",
+    "b": "4",
+    "c": "5",
+    "d": "7",
+    "correct": "b"
+  },
+  {
+    "question": "The probability of getting a head when a fair coin is tossed once is:",
+    "a": "0",
+    "b": "1/4",
+    "c": "1/2",
+    "d": "1",
+    "correct": "c"
+  },
+  {
+    "question": "A fair die is thrown once. What is the probability of getting an even number?",
+    "a": "1/6",
+    "b": "1/3",
+    "c": "1/2",
+    "d": "2/3",
+    "correct": "c"
+  },
+  {
+    "question": "Which of the following is the sample space when a coin is tossed once?",
+    "a": "{1,2}",
+    "b": "{Head, Tail}",
+    "c": "{Yes, No}",
+    "d": "{True, False}",
+    "correct": "b"
+  },
+  {
+    "question": "Find the 5th term of the arithmetic progression 3, 6, 9, ...",
+    "a": "12",
+    "b": "15",
+    "c": "18",
+    "d": "21",
+    "correct": "b"
+  },
+  {
+    "question": "What is the common difference of the sequence 8, 12, 16, 20, ...?",
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5",
+    "correct": "c"
+  },
+  {
+    "question": "Find the next term in the sequence 7, 11, 15, 19, ...",
+    "a": "21",
+    "b": "22",
+    "c": "23",
+    "d": "24",
+    "correct": "c"
+  },
+  {
+    "question": "Find the sum of the first 10 natural numbers.",
+    "a": "45",
+    "b": "50",
+    "c": "55",
+    "d": "60",
+    "correct": "c"
+  },
+  {
+    "question": "The first term of an arithmetic progression is 5 and the common difference is 3. Find the 4th term.",
+    "a": "11",
+    "b": "12",
+    "c": "13",
+    "d": "14",
+    "correct": "d"
+  },
+  {
+    "question": "The sequence 2, 6, 18, 54, ... is an example of:",
+    "a": "Arithmetic progression",
+    "b": "Geometric progression",
+    "c": "Harmonic progression",
+    "d": "Quadratic sequence",
+    "correct": "b"
+  },
+  {
+    "question": "What is the common ratio of the sequence 5, 15, 45, 135, ...?",
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5",
+    "correct": "b"
+  },
+  {
+    "question": "Find the 4th term of the geometric progression 2, 4, 8, ...",
+    "a": "12",
+    "b": "14",
+    "c": "16",
+    "d": "18",
+    "correct": "c"
+  },
+  {
+    "question": "If A = {1,2,3,4} and B = {3,4,5,6}, then A ∩ B is:",
+    "a": "{1,2}",
+    "b": "{3,4}",
+    "c": "{5,6}",
+    "d": "{1,2,3,4}",
+    "correct": "b"
+  },
+  {
+    "question": "If A = {2,4,6} and B = {1,2,3}, then A ∪ B is:",
+    "a": "{2,4,6}",
+    "b": "{1,2,3,4,6}",
+    "c": "{1,3,5}",
+    "d": "{2,3,4}",
+    "correct": "b"
+  },
+  {
+    "question": "How many subsets does a set containing 3 elements have?",
+    "a": "4",
+    "b": "6",
+    "c": "8",
+    "d": "9",
+    "correct": "c"
+  },
+  {
+    "question": "The universal set contains:",
+    "a": "Only odd numbers",
+    "b": "Only even numbers",
+    "c": "All elements under discussion",
+    "d": "No element",
+    "correct": "c"
+  },
+  {
+    "question": "Which of the following symbols represents 'belongs to'?",
+    "a": "∩",
+    "b": "∪",
+    "c": "∈",
+    "d": "⊂",
+    "correct": "c"
+  },
+  {
+    "question": "If n(A)=8, n(B)=6 and n(A∩B)=2, find n(A∪B).",
+    "a": "10",
+    "b": "12",
+    "c": "14",
+    "d": "16",
+    "correct": "b"
+  },
+  {
+    "question": "Which of the following statements is a proposition?",
+    "a": "Close the door.",
+    "b": "What is your name?",
+    "c": "2 + 3 = 5",
+    "d": "Please sit down.",
+    "correct": "c"
+  },
+  {
+    "question": "The negation of the statement 'All students passed' is:",
+    "a": "No student passed",
+    "b": "Some students did not pass",
+    "c": "Some students passed",
+    "d": "Every student failed",
+    "correct": "b"
+  },
+  {
+    "question": "If P is true and Q is false, then P AND Q is:",
+    "a": "True",
+    "b": "False",
+    "c": "Both",
+    "d": "Cannot be determined",
+    "correct": "b"
+  },
+  {
+    "question": "If P is false and Q is true, then P OR Q is:",
+    "a": "True",
+    "b": "False",
+    "c": "Both",
+    "d": "Neither",
+    "correct": "a"
+  },
+  {
+    "question": "A matrix with only one row is called a:",
+    "a": "Column matrix",
+    "b": "Square matrix",
+    "c": "Row matrix",
+    "d": "Identity matrix",
+    "correct": "c"
+  },
+  {
+    "question": "A matrix with the same number of rows and columns is called a:",
+    "a": "Column matrix",
+    "b": "Square matrix",
+    "c": "Rectangular matrix",
+    "d": "Zero matrix",
+    "correct": "b"
+  },
+  {
+    "question": "How many elements are in a 2 × 3 matrix?",
+    "a": "5",
+    "b": "6",
+    "c": "7",
+    "d": "8",
+    "correct": "b"
+  },
+  {
+    "question": "The identity matrix of order 2 is:",
+    "a": "[[1,0],[0,1]]",
+    "b": "[[0,0],[0,0]]",
+    "c": "[[1,1],[1,1]]",
+    "d": "[[2,0],[0,2]]",
+    "correct": "a"
+  },
+  {
+    "question": "Expand (x + 2)².",
+    "a": "x² + 2x + 4",
+    "b": "x² + 4x + 4",
+    "c": "x² + 4",
+    "d": "x² + 2x",
+    "correct": "b"
+  },
+  {
+    "question": "Expand (a + b)².",
+    "a": "a² + b²",
+    "b": "a² + 2ab + b²",
+    "c": "2a² + b²",
+    "d": "a² + ab + b²",
+    "correct": "b"
+  },
+  {
+    "question": "Evaluate (2x + 3)(x + 4).",
+    "a": "2x² + 11x + 12",
+    "b": "2x² + 8x + 3",
+    "c": "2x² + 7x + 12",
+    "d": "x² + 11x + 12",
+    "correct": "a"
+  },
+  {
+    "question": "The midpoint of the points (2,4) and (6,8) is:",
+    "a": "(3,6)",
+    "b": "(4,5)",
+    "c": "(4,6)",
+    "d": "(5,6)",
+    "correct": "c"
+  },
+  {
+    "question": "Find the gradient of the line joining (1,2) and (3,6).",
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4",
+    "correct": "b"
+  },
+  {
+    "question": "The gradient of a horizontal line is:",
+    "a": "0",
+    "b": "1",
+    "c": "Undefined",
+    "d": "-1",
+    "correct": "a"
+  },
+  {
+    "question": "The gradient of a vertical line is:",
+    "a": "0",
+    "b": "1",
+    "c": "Undefined",
+    "d": "-1",
+    "correct": "c"
+  },
+  {
+    "question": "Differentiate x² with respect to x.",
+    "a": "x",
+    "b": "2x",
+    "c": "x²",
+    "d": "2",
+    "correct": "b"
+  },
+  {
+    "question": "Differentiate 5x with respect to x.",
+    "a": "0",
+    "b": "1",
+    "c": "5",
+    "d": "5x",
+    "correct": "c"
+  },
+  {
+    "question": "Differentiate the constant 9 with respect to x.",
+    "a": "9",
+    "b": "1",
+    "c": "0",
+    "d": "-9",
+    "correct": "c"
+  },
+  {
+    "question": "Differentiate 4x³ with respect to x.",
+    "a": "12x²",
+    "b": "4x²",
+    "c": "3x²",
+    "d": "12x³",
+    "correct": "a"
+  },
+  {
+    "question": "If y = 7x² + 5, find dy/dx.",
+    "a": "7x",
+    "b": "14x",
+    "c": "12x",
+    "d": "14",
+    "correct": "b"
+  },
+  {
+    "question": "Find the gradient of the line joining the points (2,3) and (6,11).",
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4",
+    "correct": "b"
+  },
+  {
+    "question": "The distance between the points (1,2) and (1,8) is:",
+    "a": "5",
+    "b": "6",
+    "c": "7",
+    "d": "8",
+    "correct": "b"
+  },
+  {
+    "question": "The midpoint of the line joining (2,4) and (6,8) is:",
+    "a": "(2,6)",
+    "b": "(4,6)",
+    "c": "(6,4)",
+    "d": "(8,6)",
+    "correct": "b"
+  },
+  {
+    "question": "Differentiate y = 5x.",
+    "a": "5",
+    "b": "x",
+    "c": "10x",
+    "d": "0",
+    "correct": "a"
+  },
+  {
+    "question": "Differentiate y = x².",
+    "a": "x",
+    "b": "2x",
+    "c": "x²",
+    "d": "2",
+    "correct": "b"
+  },
+  {
+    "question": "Differentiate y = 4x³.",
+    "a": "12x²",
+    "b": "8x²",
+    "c": "4x²",
+    "d": "3x²",
+    "correct": "a"
+  }
+],
     "Chemistry": [
       {
         "question": "Chemistry is the study of ______.",
