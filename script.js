@@ -106,6 +106,26 @@ let timeLeft = 20 * 60; // 20-minute objective section
 
 let examFinished = false;
 
+/*
+ * Merge the imported SSS question banks on every page load.
+ * exam.html and theory.html are separate page loads, so this must not
+ * depend only on loadSubjects() having run on index.html.
+ */
+function mergeImportedSeniorBanks() {
+    if (typeof questionBank === "undefined" || typeof sssQuestionBank === "undefined") return;
+
+    Object.keys(sssQuestionBank).forEach(function (className) {
+        questionBank[className] = Object.assign(
+            {},
+            questionBank[className] || {},
+            sssQuestionBank[className] || {}
+        );
+    });
+}
+
+mergeImportedSeniorBanks();
+
+
 
 
 // =======================================================
