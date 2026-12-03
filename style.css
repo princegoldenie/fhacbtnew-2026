@@ -37,3 +37,28 @@ button:hover{background:var(--brown-light)}button:disabled{opacity:.45;cursor:no
 .result-status{color:var(--gold-dark);font-weight:800}.result-message{line-height:1.7;color:#4f463d;margin:20px 0 24px}
 @media(max-width:850px){body{padding:12px}.exam-card{padding:16px}.exam-layout{grid-template-columns:1fr}.question-navigation{order:-1}#numbers{grid-template-columns:repeat(8,minmax(0,1fr))}.question-area{padding:16px}.question-text{font-size:18px}.comprehension-passage{padding:16px}.comprehension-passage p{font-size:16px;line-height:1.75}}
 @media(max-width:480px){.main-card{padding:22px 16px;border-radius:18px}.exam-buttons{flex-direction:column}#numbers{grid-template-columns:repeat(6,minmax(0,1fr))}.student-info{display:block}}
+
+/* Exam integrity warning and built-in calculator */
+.exam-page,.exam-page *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.exam-calculator{position:fixed;right:18px;bottom:18px;z-index:1000;font-family:Arial,sans-serif}
+.calculator-toggle{width:auto;min-width:145px;padding:13px 18px;border-radius:30px;background:#4b2608;color:#fff;box-shadow:0 5px 18px rgba(0,0,0,.25)}
+.calculator-panel{position:absolute;right:0;bottom:58px;width:min(360px,calc(100vw - 28px));padding:14px;border:2px solid #c79a32;border-radius:16px;background:#fff;box-shadow:0 12px 38px rgba(0,0,0,.3);color:#17130f}
+.calculator-panel[hidden]{display:none}
+.calculator-header{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#4b2608;font-size:13px;margin-bottom:10px}
+.calculator-header button{width:34px;padding:5px;background:#8b1e1e;font-size:20px}
+.calculator-mode{display:flex;gap:5px;margin-bottom:8px}
+.calculator-mode button{flex:1;padding:8px 4px;background:#eee;color:#4b2608;font-size:11px}
+.calculator-mode button.active{background:#4b2608;color:#fff}
+#calculatorDisplay{width:100%;margin:0 0 9px;padding:13px;text-align:right;font-size:22px;font-weight:700;background:#f7f4ee;color:#17130f;border:1px solid #ddd}
+.calculator-keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.calculator-key{min-width:0;padding:11px 4px;background:#f1eee8;color:#24190f;border:1px solid #ddd;font-size:15px}
+.calculator-key:hover{background:#f8e8c4}
+.calculator-key.action{background:#4b2608;color:#fff}
+.calculator-help{font-size:10px;color:#666;margin:9px 2px 0;line-height:1.4}
+.integrity-warning-overlay{display:none;position:fixed;inset:0;z-index:2000;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.78)}
+.integrity-warning-card{width:min(480px,100%);padding:28px 22px;border:4px solid #d6a02e;border-radius:18px;background:#fff;text-align:center;box-shadow:0 18px 55px rgba(0,0,0,.45)}
+.integrity-warning-symbol{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 12px;border-radius:50%;background:#8b1e1e;color:#fff;font-size:38px;font-weight:900}
+.integrity-warning-card h2{margin:8px 0;color:#8b1e1e;font-size:22px}
+.integrity-warning-card p{font-size:16px;line-height:1.6}
+.integrity-warning-card button{margin-top:12px;background:#4b2608}
+@media(max-width:480px){.exam-calculator{right:10px;bottom:10px}.calculator-panel{bottom:55px}.calculator-key{padding:10px 2px;font-size:13px}}
