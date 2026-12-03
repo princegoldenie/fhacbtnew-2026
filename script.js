@@ -352,7 +352,7 @@ localStorage.setItem("class",studentClass);
 localStorage.setItem("subject",subject);
 
 // Start a completely fresh attempt for this student.
-["theoryEndTime", "theoryFinished", "score", "total", "percentage", "correctAnswers", "questionCount", "status", "fhacbtTabLeaveCount", "fhacbtIntegrityFinished"].forEach(function (key) {
+["theoryEndTime", "theoryFinished", "score", "total", "percentage", "correctAnswers", "questionCount", "status", "fhacbtTabLeaveCount", "fhacbtIntegrityFinished", "fhacbtObjectiveTabLeaveCount", "fhacbtObjectiveIntegrityFinished", "fhacbtTheoryTabLeaveCount", "fhacbtTheoryIntegrityFinished"].forEach(function (key) {
     localStorage.removeItem(key);
 });
 
@@ -959,6 +959,9 @@ function continueToTheory() {
     // Give every student a fresh 30-minute theory period after the objective section.
     localStorage.setItem("theoryEndTime", String(Date.now() + 30 * 60 * 1000));
     localStorage.removeItem("theoryFinished");
+    // Objective departures must not consume the theory section allowance.
+    localStorage.removeItem("fhacbtTheoryTabLeaveCount");
+    localStorage.removeItem("fhacbtTheoryIntegrityFinished");
     localStorage.setItem("examPhase", "theory");
     window.location.href = "theory.html";
 }
