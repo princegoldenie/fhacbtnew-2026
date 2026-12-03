@@ -419,7 +419,9 @@ function loadExam() {
         return true;
     });
 
-    if (uniqueObjectiveQuestions.length < 46) {
+    const objectiveLimit = studentClass && studentClass.startsWith("SS") && subject === "Chemistry" ? 50 : 46;
+
+    if (uniqueObjectiveQuestions.length < objectiveLimit) {
         console.warn("This paper has only " + uniqueObjectiveQuestions.length +
             " unique objective questions; duplicate prompts were excluded.");
     }
@@ -431,7 +433,7 @@ function loadExam() {
     }
 
     // Select up to 46 unique objectives; use all available if the bank has fewer.
-    examQuestions = uniqueObjectiveQuestions.slice(0, 46);
+    examQuestions = uniqueObjectiveQuestions.slice(0, objectiveLimit);
     if (examQuestions.length === 0) {
         alert("No objective questions are available for this subject.");
         window.location.href = "index.html";
