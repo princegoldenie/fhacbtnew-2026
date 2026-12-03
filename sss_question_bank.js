@@ -8971,11 +8971,6 @@ const sssQuestionBank = {
         "type": "theory",
         "question": "Discuss the reign of David as king of Israel, highlighting three of his achievements and two of his weaknesses.",
         "answer": "Achievements: united the tribes of Israel; established Jerusalem as the political/religious centre; expanded and secured Israel's territory; showed leadership and composed psalms (any three). Weaknesses: committed adultery with Bathsheba and arranged Uriah's death; showed poor judgement in family matters (any two)."
-    },
-    {
-        "type": "caseStudy",
-        "question": "A leader rules harshly and the people revolt.",
-        "answer": "· (a) Which biblical king does this remind you of? (½ mark) — Answer: Rehoboam. · (b) What lesson can leaders learn from this? (½ mark) — Answer: Leaders should listen to the people and rule with fairness."
     }
 ],
         "Literature": [
