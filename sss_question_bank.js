@@ -2,371 +2,395 @@
 const sssQuestionBank = {
     "SS 1": {
         "English Language": [
-            {
-                "question": "Concord means ______.",
-                "a": "agreement between subject and verb",
-                "b": "disagreement",
-                "c": "punctuation",
-                "d": "spelling",
-                "correct": "a"
-            },
-            {
-                "question": "\"The boys ______ playing football.\"",
-                "a": "is",
-                "b": "are",
-                "c": "was",
-                "d": "am",
-                "correct": "b"
-            },
-            {
-                "question": "\"She ______ to school every day.\"",
-                "a": "go",
-                "b": "goes",
-                "c": "going",
-                "d": "gone",
-                "correct": "b"
-            },
-            {
-                "question": "A narrative essay ______.",
-                "a": "tells a story",
-                "b": "describes",
-                "c": "argues",
-                "d": "explains",
-                "correct": "a"
-            },
-            {
-                "question": "Reading for inference means ______.",
-                "a": "drawing conclusions from clues",
-                "b": "copying the passage",
-                "c": "reading the title",
-                "d": "counting words",
-                "correct": "a"
-            },
-            {
-                "question": "A formal letter is written to ______.",
-                "a": "a friend",
-                "b": "an official",
-                "c": "a relative",
-                "d": "a classmate",
-                "correct": "b"
-            },
-            {
-                "question": "The salutation in a formal letter is ______.",
-                "a": "Dear Sir/Madam",
-                "b": "Dear John",
-                "c": "Hi",
-                "d": "Hello",
-                "correct": "a"
-            },
-            {
-                "question": "A formal letter ends with ______.",
-                "a": "Yours faithfully",
-                "b": "Yours sincerely",
-                "c": "Love",
-                "d": "Best wishes",
-                "correct": "a"
-            },
-            {
-                "question": "Summary writing means writing ______.",
-                "a": "the main points briefly",
-                "b": "the whole passage",
-                "c": "more words",
-                "d": "a story",
-                "correct": "a"
-            },
-            {
-                "question": "Speech sounds are divided into ______.",
-                "a": "vowels and consonants",
-                "b": "nouns and verbs",
-                "c": "prose and drama",
-                "d": "lines and shapes",
-                "correct": "a"
-            },
-            {
-                "question": "A vowel sound is produced with ______.",
-                "a": "an open mouth",
-                "b": "a closed mouth",
-                "c": "the tongue only",
-                "d": "the teeth only",
-                "correct": "a"
-            },
-            {
-                "question": "A descriptive essay ______.",
-                "a": "describes a person, place or thing",
-                "b": "tells a story",
-                "c": "argues",
-                "d": "explains",
-                "correct": "a"
-            },
-            {
-                "question": "The plural of \"child\" is ______.",
-                "a": "childs",
-                "b": "children",
-                "c": "childes",
-                "d": "child",
-                "correct": "b"
-            },
-            {
-                "question": "The past tense of \"go\" is ______.",
-                "a": "goed",
-                "b": "went",
-                "c": "gone",
-                "d": "going",
-                "correct": "b"
-            },
-            {
-                "question": "\"Neither John nor his friends ______ coming.\"",
-                "a": "is",
-                "b": "are",
-                "c": "was",
-                "d": "am",
-                "correct": "b"
-            },
-            {
-                "question": "A synonym for \"happy\" is ______.",
-                "a": "glad",
-                "b": "sad",
-                "c": "angry",
-                "d": "tired",
-                "correct": "a"
-            },
-            {
-                "question": "An antonym for \"begin\" is ______.",
-                "a": "end",
-                "b": "start",
-                "c": "open",
-                "d": "go",
-                "correct": "a"
-            },
-            {
-                "question": "\"This is the boy ______ won the prize.\"",
-                "a": "who",
-                "b": "which",
-                "c": "whose",
-                "d": "whom",
-                "correct": "a"
-            },
-            {
-                "question": "The comparative of \"good\" is ______.",
-                "a": "better",
-                "b": "gooder",
-                "c": "best",
-                "d": "well",
-                "correct": "a"
-            },
-            {
-                "question": "The superlative of \"bad\" is ______.",
-                "a": "worst",
-                "b": "worse",
-                "c": "badder",
-                "d": "badly",
-                "correct": "a"
-            },
-            {
-                "question": "Direct speech is enclosed in ______.",
-                "a": "quotation marks",
-                "b": "brackets",
-                "c": "commas",
-                "d": "full stops",
-                "correct": "a"
-            },
-            {
-                "question": "\"He said, 'I am tired.'\" In reported speech: He said that he ______ tired.",
-                "a": "was",
-                "b": "is",
-                "c": "were",
-                "d": "am",
-                "correct": "a"
-            },
-            {
-                "question": "A compound sentence contains ______ independent clauses.",
-                "a": "two",
-                "b": "one",
-                "c": "zero",
-                "d": "three",
-                "correct": "a"
-            },
-            {
-                "question": "\"Because it rained, we stayed indoors\" is a ______ sentence.",
-                "a": "complex",
-                "b": "simple",
-                "c": "compound",
-                "d": "minor",
-                "correct": "a"
-            },
-            {
-                "question": "Skimming means reading ______.",
-                "a": "quickly for main ideas",
-                "b": "slowly for details",
-                "c": "word by word",
-                "d": "backwards",
-                "correct": "a"
-            },
-            {
-                "question": "Scanning means reading ______.",
-                "a": "for specific information",
-                "b": "for pleasure",
-                "c": "slowly",
-                "d": "backwards",
-                "correct": "a"
-            },
-            {
-                "question": "A topic sentence is usually found at the ______ of a paragraph.",
-                "a": "beginning",
-                "b": "end",
-                "c": "middle",
-                "d": "anywhere",
-                "correct": "a"
-            },
-            {
-                "question": "\"As brave as a lion\" is a ______.",
-                "a": "simile",
-                "b": "metaphor",
-                "c": "personification",
-                "d": "proverb",
-                "correct": "a"
-            },
-            {
-                "question": "\"He is a lion\" is a ______.",
-                "a": "metaphor",
-                "b": "simile",
-                "c": "proverb",
-                "d": "idiom",
-                "correct": "a"
-            },
-            {
-                "question": "\"The moon smiled at us\" is ______.",
-                "a": "personification",
-                "b": "simile",
-                "c": "metaphor",
-                "d": "proverb",
-                "correct": "a"
-            },
-            {
-                "question": "An idiom is an expression whose meaning ______.",
-                "a": "is not literal",
-                "b": "is literal",
-                "c": "is always clear",
-                "d": "is simple",
-                "correct": "a"
-            },
-            {
-                "question": "\"To bury the hatchet\" means ______.",
-                "a": "to make peace",
-                "b": "to dig",
-                "c": "to fight",
-                "d": "to hide",
-                "correct": "a"
-            },
-            {
-                "question": "The correct spelling is ______.",
-                "a": "beautiful",
-                "b": "beatiful",
-                "c": "beutiful",
-                "d": "butiful",
-                "correct": "a"
-            },
-            {
-                "question": "\"I have ______ my homework.\"",
-                "a": "do",
-                "b": "did",
-                "c": "done",
-                "d": "doing",
-                "correct": "c"
-            },
-            {
-                "question": "\"The boys ______ playing when it started raining.\"",
-                "a": "were",
-                "b": "was",
-                "c": "is",
-                "d": "am",
-                "correct": "a"
-            },
-            {
-                "question": "A question tag for \"She is coming\" is ______.",
-                "a": "isn't she?",
-                "b": "is she?",
-                "c": "doesn't she?",
-                "d": "didn't she?",
-                "correct": "a"
-            },
-            {
-                "question": "\"Either of the boys ______ responsible.\"",
-                "a": "is",
-                "b": "are",
-                "c": "were",
-                "d": "have",
-                "correct": "a"
-            },
-            {
-                "question": "A synonym for \"big\" is ______.",
-                "a": "small",
-                "b": "large",
-                "c": "tiny",
-                "d": "short",
-                "correct": "b"
-            },
-            {
-                "question": "An antonym for \"brave\" is ______.",
-                "a": "bold",
-                "b": "cowardly",
-                "c": "strong",
-                "d": "fearless",
-                "correct": "b"
-            },
-            {
-                "question": "A consonant sound is produced with ______.",
-                "a": "some obstruction of air",
-                "b": "no obstruction",
-                "c": "only vowels",
-                "d": "only the lips",
-                "correct": "a"
-            },
-            {
-                "question": "A narrative essay should have ______.",
-                "a": "beginning, middle and end",
-                "b": "only a title",
-                "c": "no paragraphs",
-                "d": "only dialogue",
-                "correct": "a"
-            },
-            {
-                "question": "\"The dog barked loudly.\" The adverb is ______.",
-                "a": "dog",
-                "b": "barked",
-                "c": "loudly",
-                "d": "the",
-                "correct": "c"
-            },
-            {
-                "question": "The subject of a sentence is the ______.",
-                "a": "action",
-                "b": "person or thing doing the action",
-                "c": "object",
-                "d": "adverb",
-                "correct": "b"
-            },
-            {
-                "type": "caseStudy",
-                "question": "A student wrote: \"Me and my friend is going to school tomorrow.\"",
-                "answer": "· (a) Identify two errors. (½ mark) — Answer: \"Me\" should be \"I\" (subject); \"is\" should be \"are\" (plural subject). · (b) Rewrite correctly. (½ mark) — Answer: \"My friend and I are going to school tomorrow.\""
-            },
-            {
-                "type": "theory",
-                "question": "Write a letter to the Principal of First Harvard Academy as the Head Boy/Head Girl, on behalf of the students, requesting stable electricity, preferably solar power. Give reasons why it is important and explain how it can effectively increase students' productivity.",
-                "answer": ""
-            },
-            {
-                "type": "theory",
-                "question": "What are synonyms and antonyms?",
-                "answer": ""
-            },
-            {
-                "type": "theory",
-                "question": "What is comprehension?",
-                "answer": ""
-            }
-        ],
+    {
+        "question": "Concord means ______.",
+        "a": "agreement between subject and verb",
+        "b": "disagreement",
+        "c": "punctuation",
+        "d": "spelling",
+        "correct": "a"
+    },
+    {
+        "question": "\"The boys ______ playing football.\"",
+        "a": "is",
+        "b": "are",
+        "c": "was",
+        "d": "am",
+        "correct": "b"
+    },
+    {
+        "question": "\"She ______ to school every day.\"",
+        "a": "go",
+        "b": "goes",
+        "c": "going",
+        "d": "gone",
+        "correct": "b"
+    },
+    {
+        "question": "A narrative essay ______.",
+        "a": "tells a story",
+        "b": "describes",
+        "c": "argues",
+        "d": "explains",
+        "correct": "a"
+    },
+    {
+        "question": "Reading for inference means ______.",
+        "a": "drawing conclusions from clues",
+        "b": "copying the passage",
+        "c": "reading the title",
+        "d": "counting words",
+        "correct": "a"
+    },
+    {
+        "question": "A formal letter is written to ______.",
+        "a": "a friend",
+        "b": "an official",
+        "c": "a relative",
+        "d": "a classmate",
+        "correct": "b"
+    },
+    {
+        "question": "The salutation in a formal letter is ______.",
+        "a": "Dear Sir/Madam",
+        "b": "Dear John",
+        "c": "Hi",
+        "d": "Hello",
+        "correct": "a"
+    },
+    {
+        "question": "A formal letter ends with ______.",
+        "a": "Yours faithfully",
+        "b": "Yours sincerely",
+        "c": "Love",
+        "d": "Best wishes",
+        "correct": "a"
+    },
+    {
+        "question": "Summary writing means writing ______.",
+        "a": "the main points briefly",
+        "b": "the whole passage",
+        "c": "more words",
+        "d": "a story",
+        "correct": "a"
+    },
+    {
+        "question": "Speech sounds are divided into ______.",
+        "a": "vowels and consonants",
+        "b": "nouns and verbs",
+        "c": "prose and drama",
+        "d": "lines and shapes",
+        "correct": "a"
+    },
+    {
+        "question": "A vowel sound is produced with ______.",
+        "a": "an open mouth",
+        "b": "a closed mouth",
+        "c": "the tongue only",
+        "d": "the teeth only",
+        "correct": "a"
+    },
+    {
+        "question": "A descriptive essay ______.",
+        "a": "describes a person, place or thing",
+        "b": "tells a story",
+        "c": "argues",
+        "d": "explains",
+        "correct": "a"
+    },
+    {
+        "question": "The plural of \"child\" is ______.",
+        "a": "childs",
+        "b": "children",
+        "c": "childes",
+        "d": "child",
+        "correct": "b"
+    },
+    {
+        "question": "The past tense of \"go\" is ______.",
+        "a": "goed",
+        "b": "went",
+        "c": "gone",
+        "d": "going",
+        "correct": "b"
+    },
+    {
+        "question": "\"Neither John nor his friends ______ coming.\"",
+        "a": "is",
+        "b": "are",
+        "c": "was",
+        "d": "am",
+        "correct": "b"
+    },
+    {
+        "question": "A synonym for \"happy\" is ______.",
+        "a": "glad",
+        "b": "sad",
+        "c": "angry",
+        "d": "tired",
+        "correct": "a"
+    },
+    {
+        "question": "An antonym for \"begin\" is ______.",
+        "a": "end",
+        "b": "start",
+        "c": "open",
+        "d": "go",
+        "correct": "a"
+    },
+    {
+        "question": "\"This is the boy ______ won the prize.\"",
+        "a": "who",
+        "b": "which",
+        "c": "whose",
+        "d": "whom",
+        "correct": "a"
+    },
+    {
+        "question": "The comparative of \"good\" is ______.",
+        "a": "better",
+        "b": "gooder",
+        "c": "best",
+        "d": "well",
+        "correct": "a"
+    },
+    {
+        "question": "The superlative of \"bad\" is ______.",
+        "a": "worst",
+        "b": "worse",
+        "c": "badder",
+        "d": "badly",
+        "correct": "a"
+    },
+    {
+        "question": "Direct speech is enclosed in ______.",
+        "a": "quotation marks",
+        "b": "brackets",
+        "c": "commas",
+        "d": "full stops",
+        "correct": "a"
+    },
+    {
+        "question": "\"He said, 'I am tired.'\" In reported speech: He said that he ______ tired.",
+        "a": "was",
+        "b": "is",
+        "c": "were",
+        "d": "am",
+        "correct": "a"
+    },
+    {
+        "question": "A compound sentence contains ______ independent clauses.",
+        "a": "two",
+        "b": "one",
+        "c": "zero",
+        "d": "three",
+        "correct": "a"
+    },
+    {
+        "question": "\"Because it rained, we stayed indoors\" is a ______ sentence.",
+        "a": "complex",
+        "b": "simple",
+        "c": "compound",
+        "d": "minor",
+        "correct": "a"
+    },
+    {
+        "question": "Skimming means reading ______.",
+        "a": "quickly for main ideas",
+        "b": "slowly for details",
+        "c": "word by word",
+        "d": "backwards",
+        "correct": "a"
+    },
+    {
+        "question": "Scanning means reading ______.",
+        "a": "for specific information",
+        "b": "for pleasure",
+        "c": "slowly",
+        "d": "backwards",
+        "correct": "a"
+    },
+    {
+        "question": "A topic sentence is usually found at the ______ of a paragraph.",
+        "a": "beginning",
+        "b": "end",
+        "c": "middle",
+        "d": "anywhere",
+        "correct": "a"
+    },
+    {
+        "question": "\"As brave as a lion\" is a ______.",
+        "a": "simile",
+        "b": "metaphor",
+        "c": "personification",
+        "d": "proverb",
+        "correct": "a"
+    },
+    {
+        "question": "\"He is a lion\" is a ______.",
+        "a": "metaphor",
+        "b": "simile",
+        "c": "proverb",
+        "d": "idiom",
+        "correct": "a"
+    },
+    {
+        "question": "\"The moon smiled at us\" is ______.",
+        "a": "personification",
+        "b": "simile",
+        "c": "metaphor",
+        "d": "proverb",
+        "correct": "a"
+    },
+    {
+        "question": "An idiom is an expression whose meaning ______.",
+        "a": "is not literal",
+        "b": "is literal",
+        "c": "is always clear",
+        "d": "is simple",
+        "correct": "a"
+    },
+    {
+        "question": "\"To bury the hatchet\" means ______.",
+        "a": "to make peace",
+        "b": "to dig",
+        "c": "to fight",
+        "d": "to hide",
+        "correct": "a"
+    },
+    {
+        "question": "The correct spelling is ______.",
+        "a": "beautiful",
+        "b": "beatiful",
+        "c": "beutiful",
+        "d": "butiful",
+        "correct": "a"
+    },
+    {
+        "question": "\"I have ______ my homework.\"",
+        "a": "do",
+        "b": "did",
+        "c": "done",
+        "d": "doing",
+        "correct": "c"
+    },
+    {
+        "question": "\"The boys ______ playing when it started raining.\"",
+        "a": "were",
+        "b": "was",
+        "c": "is",
+        "d": "am",
+        "correct": "a"
+    },
+    {
+        "question": "A question tag for \"She is coming\" is ______.",
+        "a": "isn't she?",
+        "b": "is she?",
+        "c": "doesn't she?",
+        "d": "didn't she?",
+        "correct": "a"
+    },
+    {
+        "question": "\"Either of the boys ______ responsible.\"",
+        "a": "is",
+        "b": "are",
+        "c": "were",
+        "d": "have",
+        "correct": "a"
+    },
+    {
+        "question": "A synonym for \"big\" is ______.",
+        "a": "small",
+        "b": "large",
+        "c": "tiny",
+        "d": "short",
+        "correct": "b"
+    },
+    {
+        "question": "An antonym for \"brave\" is ______.",
+        "a": "bold",
+        "b": "cowardly",
+        "c": "strong",
+        "d": "fearless",
+        "correct": "b"
+    },
+    {
+        "question": "A consonant sound is produced with ______.",
+        "a": "some obstruction of air",
+        "b": "no obstruction",
+        "c": "only vowels",
+        "d": "only the lips",
+        "correct": "a"
+    },
+    {
+        "question": "A narrative essay should have ______.",
+        "a": "beginning, middle and end",
+        "b": "only a title",
+        "c": "no paragraphs",
+        "d": "only dialogue",
+        "correct": "a"
+    },
+    {
+        "question": "\"The dog barked loudly.\" The adverb is ______.",
+        "a": "dog",
+        "b": "barked",
+        "c": "loudly",
+        "d": "the",
+        "correct": "c"
+    },
+    {
+        "question": "The subject of a sentence is the ______.",
+        "a": "action",
+        "b": "person or thing doing the action",
+        "c": "object",
+        "d": "adverb",
+        "correct": "b"
+    },
+    {
+        "type": "caseStudy",
+        "question": "A student wrote: \"Me and my friend is going to school tomorrow.\"",
+        "answer": "· (a) Identify two errors. (½ mark) — Answer: \"Me\" should be \"I\" (subject); \"is\" should be \"are\" (plural subject). · (b) Rewrite correctly. (½ mark) — Answer: \"My friend and I are going to school tomorrow.\""
+    },
+    {
+        "type": "theory",
+        "question": "Write a letter to the Principal of First Harvard Academy as the Head Boy/Head Girl, on behalf of the students, requesting stable electricity, preferably solar power. Give reasons why it is important and explain how it can effectively increase students' productivity.",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "What are synonyms and antonyms?",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "What is comprehension?",
+        "answer": ""
+    },
+    {
+        "question": "A proverb is a short saying that expresses ______.",
+        "a": "a command",
+        "b": "a wise lesson or general truth",
+        "c": "a question",
+        "d": "a greeting",
+        "correct": "b"
+    },
+    {
+        "question": "The purpose of a topic sentence is to ______.",
+        "a": "introduce the main idea of a paragraph",
+        "b": "end a letter",
+        "c": "list difficult words",
+        "d": "give the writer's address",
+        "correct": "a"
+    },
+    {
+        "question": "A person who writes a book is called an ______.",
+        "a": "actor",
+        "b": "author",
+        "c": "audience",
+        "d": "editor",
+        "correct": "b"
+    }
+],
         "Mathematics": [
             {
                 "question": "The place value of 5 in 4,520 is ______.",
@@ -3488,395 +3512,395 @@ const sssQuestionBank = {
             }
         ],
         "Government": [
-            {
-                "question": "A constitution is a body of ______ guiding a country.",
-                "a": "rules and principles",
-                "b": "foods",
-                "c": "clothes",
-                "d": "cars",
-                "correct": "a"
-            },
-            {
-                "question": "A written constitution is ______.",
-                "a": "codified in one document",
-                "b": "not written",
-                "c": "oral",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "An unwritten constitution is ______.",
-                "a": "not codified in one document",
-                "b": "written",
-                "c": "typed",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A rigid constitution is ______ to amend.",
-                "a": "difficult",
-                "b": "easy",
-                "c": "impossible",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A flexible constitution is ______ to amend.",
-                "a": "easy",
-                "b": "difficult",
-                "c": "impossible",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Types of constitution include ______.",
-                "a": "written, unwritten, rigid and flexible",
-                "b": "only written",
-                "c": "only unwritten",
-                "d": "only rigid",
-                "correct": "a"
-            },
-            {
-                "question": "A constitution is important because it ______.",
-                "a": "defines the powers of government",
-                "b": "causes war",
-                "c": "causes division",
-                "d": "wastes time",
-                "correct": "a"
-            },
-            {
-                "question": "The Nigerian constitution is ______.",
-                "a": "written",
-                "b": "unwritten",
-                "c": "oral",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Democracy is ______.",
-                "a": "government by the people",
-                "b": "one-man rule",
-                "c": "military rule",
-                "d": "dictatorship",
-                "correct": "a"
-            },
-            {
-                "question": "Democracy features include ______.",
-                "a": "free elections and rule of law",
-                "b": "only elections",
-                "c": "only rule of law",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The rule of law means ______.",
-                "a": "everyone is equal before the law",
-                "b": "some are above the law",
-                "c": "no law",
-                "d": "only leaders are above the law",
-                "correct": "a"
-            },
-            {
-                "question": "Free and fair elections are a feature of ______.",
-                "a": "democracy",
-                "b": "dictatorship",
-                "c": "monarchy",
-                "d": "military rule",
-                "correct": "a"
-            },
-            {
-                "question": "The majority rule is a feature of ______.",
-                "a": "democracy",
-                "b": "dictatorship",
-                "c": "monarchy",
-                "d": "military rule",
-                "correct": "a"
-            },
-            {
-                "question": "Protection of human rights is a feature of ______.",
-                "a": "democracy",
-                "b": "dictatorship",
-                "c": "monarchy",
-                "d": "military rule",
-                "correct": "a"
-            },
-            {
-                "question": "Democracy is important because it ______.",
-                "a": "promotes participation",
-                "b": "causes war",
-                "c": "causes division",
-                "d": "wastes time",
-                "correct": "a"
-            },
-            {
-                "question": "Political parties are groups that ______.",
-                "a": "seek political power",
-                "b": "sell goods",
-                "c": "farm",
-                "d": "cook",
-                "correct": "a"
-            },
-            {
-                "question": "Political parties are formed to ______.",
-                "a": "contest elections",
-                "b": "fight",
-                "c": "steal",
-                "d": "litter",
-                "correct": "a"
-            },
-            {
-                "question": "Functions of political parties include ______.",
-                "a": "mobilising voters and educating citizens",
-                "b": "only mobilising",
-                "c": "only educating",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A political party is a feature of ______.",
-                "a": "democracy",
-                "b": "dictatorship",
-                "c": "monarchy",
-                "d": "military rule",
-                "correct": "a"
-            },
-            {
-                "question": "Political parties help to ______.",
-                "a": "aggregate interests",
-                "b": "cause division",
-                "c": "fight",
-                "d": "steal",
-                "correct": "a"
-            },
-            {
-                "question": "Democracy is a system of government by ______.",
-                "a": "the people",
-                "b": "one person",
-                "c": "the military",
-                "d": "a king",
-                "correct": "a"
-            },
-            {
-                "question": "A constitution defines the ______ of government.",
-                "a": "powers",
-                "b": "colour",
-                "c": "size",
-                "d": "shape",
-                "correct": "a"
-            },
-            {
-                "question": "The rule of law is a feature of ______.",
-                "a": "democracy",
-                "b": "dictatorship",
-                "c": "monarchy",
-                "d": "military rule",
-                "correct": "a"
-            },
-            {
-                "question": "Political parties are important for ______.",
-                "a": "national development",
-                "b": "division",
-                "c": "war",
-                "d": "conflict",
-                "correct": "a"
-            },
-            {
-                "question": "A constitution is the ______ law of a country.",
-                "a": "supreme",
-                "b": "lowest",
-                "c": "minor",
-                "d": "ordinary",
-                "correct": "a"
-            },
-            {
-                "question": "Political parties educate citizens on ______.",
-                "a": "political issues",
-                "b": "only food",
-                "c": "only clothes",
-                "d": "only cars",
-                "correct": "a"
-            },
-            {
-                "question": "Elections are a feature of ______.",
-                "a": "democracy",
-                "b": "dictatorship",
-                "c": "monarchy",
-                "d": "military rule",
-                "correct": "a"
-            },
-            {
-                "question": "A political party that wins an election forms the ______.",
-                "a": "government",
-                "b": "opposition",
-                "c": "army",
-                "d": "police",
-                "correct": "a"
-            },
-            {
-                "question": "The party that loses an election forms the ______.",
-                "a": "opposition",
-                "b": "government",
-                "c": "army",
-                "d": "police",
-                "correct": "a"
-            },
-            {
-                "question": "Democracy protects ______.",
-                "a": "human rights",
-                "b": "corruption",
-                "c": "dictatorship",
-                "d": "military rule",
-                "correct": "a"
-            },
-            {
-                "question": "A constitution can be ______.",
-                "a": "written or unwritten",
-                "b": "only written",
-                "c": "only unwritten",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The Nigerian constitution is a ______ constitution.",
-                "a": "federal",
-                "b": "unitary",
-                "c": "none",
-                "d": "oral",
-                "correct": "a"
-            },
-            {
-                "question": "Free and fair elections require ______.",
-                "a": "an independent electoral body",
-                "b": "corruption",
-                "c": "rigging",
-                "d": "violence",
-                "correct": "a"
-            },
-            {
-                "question": "The rule of law protects ______.",
-                "a": "human rights",
-                "b": "corruption",
-                "c": "dictatorship",
-                "d": "military rule",
-                "correct": "a"
-            },
-            {
-                "question": "Political parties recruit ______.",
-                "a": "members",
-                "b": "food",
-                "c": "clothes",
-                "d": "cars",
-                "correct": "a"
-            },
-            {
-                "question": "Democracy is important for ______.",
-                "a": "development",
-                "b": "division",
-                "c": "war",
-                "d": "conflict",
-                "correct": "a"
-            },
-            {
-                "question": "The opposition party ______ the government.",
-                "a": "checks",
-                "b": "supports only",
-                "c": "joins",
-                "d": "ignores",
-                "correct": "a"
-            },
-            {
-                "question": "A constitution guides the ______.",
-                "a": "government",
-                "b": "only citizens",
-                "c": "only leaders",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Political parties help in ______.",
-                "a": "interest aggregation",
-                "b": "fighting",
-                "c": "stealing",
-                "d": "littering",
-                "correct": "a"
-            },
-            {
-                "question": "Democracy promotes ______.",
-                "a": "participation",
-                "b": "dictatorship",
-                "c": "one-man rule",
-                "d": "military rule",
-                "correct": "a"
-            },
-            {
-                "question": "A political party needs a ______ to operate.",
-                "a": "manifesto",
-                "b": "car",
-                "c": "phone",
-                "d": "house",
-                "correct": "a"
-            },
-            {
-                "question": "The rule of law ensures ______.",
-                "a": "equality before the law",
-                "b": "inequality",
-                "c": "corruption",
-                "d": "dictatorship",
-                "correct": "a"
-            },
-            {
-                "question": "A written constitution is ______.",
-                "a": "codified",
-                "b": "not written",
-                "c": "oral",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A flexible constitution is ______.",
-                "a": "easy to amend",
-                "b": "difficult to amend",
-                "c": "impossible to amend",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A rigid constitution is ______.",
-                "a": "difficult to amend",
-                "b": "easy to amend",
-                "c": "impossible to amend",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The functions of a constitution include ______.",
-                "a": "defining the powers of government",
-                "b": "causing war",
-                "c": "causing division",
-                "d": "wasting time",
-                "correct": "a"
-            },
-            {
-                "type": "theory",
-                "question": "Define constitution and state two types.",
-                "answer": "A constitution is a body of rules guiding a country (½); types — written and unwritten (or rigid and flexible) (½)."
-            },
-            {
-                "type": "theory",
-                "question": "Explain the features of democracy.",
-                "answer": "Free elections, rule of law, majority rule, protection of human rights (1 mark for any four)."
-            },
-            {
-                "type": "theory",
-                "question": "State five functions of political parties.",
-                "answer": "Contest elections, mobilise voters, educate citizens, aggregate interests, check government (1 mark for any five)."
-            },
-            {
-                "type": "caseStudy",
-                "question": "A country holds elections, but the ruling party refuses to accept defeat and uses the army to stay in power.",
-                "answer": "· (a) Is this democracy? Explain. (½ mark) — Answer: No; democracy requires free and fair elections and acceptance of results. · (b) State two features of democracy that were violated. (½ mark) — Answer: Free and fair elections; rule of law/majority rule."
-            }
-        ],
+    {
+        "question": "A constitution is a body of ______ guiding a country.",
+        "a": "rules and principles",
+        "b": "foods",
+        "c": "clothes",
+        "d": "cars",
+        "correct": "a"
+    },
+    {
+        "question": "A written constitution is ______.",
+        "a": "codified in one document",
+        "b": "not written",
+        "c": "oral",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "An unwritten constitution is ______.",
+        "a": "not codified in one document",
+        "b": "written",
+        "c": "typed",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A rigid constitution is ______ to amend.",
+        "a": "difficult",
+        "b": "easy",
+        "c": "impossible",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A flexible constitution is ______ to amend.",
+        "a": "easy",
+        "b": "difficult",
+        "c": "impossible",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Types of constitution include ______.",
+        "a": "written, unwritten, rigid and flexible",
+        "b": "only written",
+        "c": "only unwritten",
+        "d": "only rigid",
+        "correct": "a"
+    },
+    {
+        "question": "A constitution is important because it ______.",
+        "a": "defines the powers of government",
+        "b": "causes war",
+        "c": "causes division",
+        "d": "wastes time",
+        "correct": "a"
+    },
+    {
+        "question": "The Nigerian constitution is ______.",
+        "a": "written",
+        "b": "unwritten",
+        "c": "oral",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Democracy is ______.",
+        "a": "government by the people",
+        "b": "one-man rule",
+        "c": "military rule",
+        "d": "dictatorship",
+        "correct": "a"
+    },
+    {
+        "question": "Democracy features include ______.",
+        "a": "free elections and rule of law",
+        "b": "only elections",
+        "c": "only rule of law",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "The rule of law means ______.",
+        "a": "everyone is equal before the law",
+        "b": "some are above the law",
+        "c": "no law",
+        "d": "only leaders are above the law",
+        "correct": "a"
+    },
+    {
+        "question": "Free and fair elections are a feature of ______.",
+        "a": "democracy",
+        "b": "dictatorship",
+        "c": "monarchy",
+        "d": "military rule",
+        "correct": "a"
+    },
+    {
+        "question": "The majority rule is a feature of ______.",
+        "a": "democracy",
+        "b": "dictatorship",
+        "c": "monarchy",
+        "d": "military rule",
+        "correct": "a"
+    },
+    {
+        "question": "Protection of human rights is a feature of ______.",
+        "a": "democracy",
+        "b": "dictatorship",
+        "c": "monarchy",
+        "d": "military rule",
+        "correct": "a"
+    },
+    {
+        "question": "Democracy is important because it ______.",
+        "a": "promotes participation",
+        "b": "causes war",
+        "c": "causes division",
+        "d": "wastes time",
+        "correct": "a"
+    },
+    {
+        "question": "Political parties are groups that ______.",
+        "a": "seek political power",
+        "b": "sell goods",
+        "c": "farm",
+        "d": "cook",
+        "correct": "a"
+    },
+    {
+        "question": "Political parties are formed to ______.",
+        "a": "contest elections",
+        "b": "fight",
+        "c": "steal",
+        "d": "litter",
+        "correct": "a"
+    },
+    {
+        "question": "Functions of political parties include ______.",
+        "a": "mobilising voters and educating citizens",
+        "b": "only mobilising",
+        "c": "only educating",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A political party is a feature of ______.",
+        "a": "democracy",
+        "b": "dictatorship",
+        "c": "monarchy",
+        "d": "military rule",
+        "correct": "a"
+    },
+    {
+        "question": "Political parties help to ______.",
+        "a": "aggregate interests",
+        "b": "cause division",
+        "c": "fight",
+        "d": "steal",
+        "correct": "a"
+    },
+    {
+        "question": "Democracy is a system of government by ______.",
+        "a": "the people",
+        "b": "one person",
+        "c": "the military",
+        "d": "a king",
+        "correct": "a"
+    },
+    {
+        "question": "A constitution defines the ______ of government.",
+        "a": "powers",
+        "b": "colour",
+        "c": "size",
+        "d": "shape",
+        "correct": "a"
+    },
+    {
+        "question": "The rule of law is a feature of ______.",
+        "a": "democracy",
+        "b": "dictatorship",
+        "c": "monarchy",
+        "d": "military rule",
+        "correct": "a"
+    },
+    {
+        "question": "Political parties are important for ______.",
+        "a": "national development",
+        "b": "division",
+        "c": "war",
+        "d": "conflict",
+        "correct": "a"
+    },
+    {
+        "question": "A constitution is the ______ law of a country.",
+        "a": "supreme",
+        "b": "lowest",
+        "c": "minor",
+        "d": "ordinary",
+        "correct": "a"
+    },
+    {
+        "question": "Political parties educate citizens on ______.",
+        "a": "political issues",
+        "b": "only food",
+        "c": "only clothes",
+        "d": "only cars",
+        "correct": "a"
+    },
+    {
+        "question": "Elections are a feature of ______.",
+        "a": "democracy",
+        "b": "dictatorship",
+        "c": "monarchy",
+        "d": "military rule",
+        "correct": "a"
+    },
+    {
+        "question": "A political party that wins an election forms the ______.",
+        "a": "government",
+        "b": "opposition",
+        "c": "army",
+        "d": "police",
+        "correct": "a"
+    },
+    {
+        "question": "The party that loses an election forms the ______.",
+        "a": "opposition",
+        "b": "government",
+        "c": "army",
+        "d": "police",
+        "correct": "a"
+    },
+    {
+        "question": "Democracy protects ______.",
+        "a": "human rights",
+        "b": "corruption",
+        "c": "dictatorship",
+        "d": "military rule",
+        "correct": "a"
+    },
+    {
+        "question": "A constitution can be ______.",
+        "a": "written or unwritten",
+        "b": "only written",
+        "c": "only unwritten",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "The Nigerian constitution is a ______ constitution.",
+        "a": "federal",
+        "b": "unitary",
+        "c": "none",
+        "d": "oral",
+        "correct": "a"
+    },
+    {
+        "question": "Free and fair elections require ______.",
+        "a": "an independent electoral body",
+        "b": "corruption",
+        "c": "rigging",
+        "d": "violence",
+        "correct": "a"
+    },
+    {
+        "question": "The rule of law protects ______.",
+        "a": "human rights",
+        "b": "corruption",
+        "c": "dictatorship",
+        "d": "military rule",
+        "correct": "a"
+    },
+    {
+        "question": "Political parties recruit ______.",
+        "a": "members",
+        "b": "food",
+        "c": "clothes",
+        "d": "cars",
+        "correct": "a"
+    },
+    {
+        "question": "Democracy is important for ______.",
+        "a": "development",
+        "b": "division",
+        "c": "war",
+        "d": "conflict",
+        "correct": "a"
+    },
+    {
+        "question": "The opposition party ______ the government.",
+        "a": "checks",
+        "b": "supports only",
+        "c": "joins",
+        "d": "ignores",
+        "correct": "a"
+    },
+    {
+        "question": "A constitution guides the ______.",
+        "a": "government",
+        "b": "only citizens",
+        "c": "only leaders",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Political parties help in ______.",
+        "a": "interest aggregation",
+        "b": "fighting",
+        "c": "stealing",
+        "d": "littering",
+        "correct": "a"
+    },
+    {
+        "question": "Democracy promotes ______.",
+        "a": "participation",
+        "b": "dictatorship",
+        "c": "one-man rule",
+        "d": "military rule",
+        "correct": "a"
+    },
+    {
+        "question": "A political party needs a ______ to operate.",
+        "a": "manifesto",
+        "b": "car",
+        "c": "phone",
+        "d": "house",
+        "correct": "a"
+    },
+    {
+        "question": "The rule of law ensures ______.",
+        "a": "equality before the law",
+        "b": "inequality",
+        "c": "corruption",
+        "d": "dictatorship",
+        "correct": "a"
+    },
+    {
+        "question": "A constitution may be classified according to its form as ______.",
+        "a": "written or unwritten",
+        "b": "local or foreign",
+        "c": "public or private",
+        "d": "rural or urban",
+        "correct": "a"
+    },
+    {
+        "question": "A flexible constitution is ______.",
+        "a": "easy to amend",
+        "b": "difficult to amend",
+        "c": "impossible to amend",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A rigid constitution is ______.",
+        "a": "difficult to amend",
+        "b": "easy to amend",
+        "c": "impossible to amend",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "The functions of a constitution include ______.",
+        "a": "defining the powers of government",
+        "b": "causing war",
+        "c": "causing division",
+        "d": "wasting time",
+        "correct": "a"
+    },
+    {
+        "type": "theory",
+        "question": "Define constitution and state two types.",
+        "answer": "A constitution is a body of rules guiding a country (½); types — written and unwritten (or rigid and flexible) (½)."
+    },
+    {
+        "type": "theory",
+        "question": "Explain the features of democracy.",
+        "answer": "Free elections, rule of law, majority rule, protection of human rights (1 mark for any four)."
+    },
+    {
+        "type": "theory",
+        "question": "State five functions of political parties.",
+        "answer": "Contest elections, mobilise voters, educate citizens, aggregate interests, check government (1 mark for any five)."
+    },
+    {
+        "type": "caseStudy",
+        "question": "A country holds elections, but the ruling party refuses to accept defeat and uses the army to stay in power.",
+        "answer": "· (a) Is this democracy? Explain. (½ mark) — Answer: No; democracy requires free and fair elections and acceptance of results. · (b) State two features of democracy that were violated. (½ mark) — Answer: Free and fair elections; rule of law/majority rule."
+    }
+],
         "CRS": [
             {
                 "question": "The creation story is found in the book of ______.",
@@ -4658,395 +4682,395 @@ const sssQuestionBank = {
             }
         ],
         "Marketing": [
-            {
-                "question": "Marketing is the ______ of goods and services to consumers.",
-                "a": "distribution and promotion",
-                "b": "production only",
-                "c": "consumption only",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The scope of marketing includes ______.",
-                "a": "product, price, place and promotion",
-                "b": "only product",
-                "c": "only price",
-                "d": "only place",
-                "correct": "a"
-            },
-            {
-                "question": "Functions of marketing include ______.",
-                "a": "buying, selling and transporting",
-                "b": "only buying",
-                "c": "only selling",
-                "d": "only transporting",
-                "correct": "a"
-            },
-            {
-                "question": "A market is a place where ______ meet.",
-                "a": "buyers and sellers",
-                "b": "only buyers",
-                "c": "only sellers",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Types of markets include ______.",
-                "a": "local, national and international",
-                "b": "only local",
-                "c": "only national",
-                "d": "only international",
-                "correct": "a"
-            },
-            {
-                "question": "The marketing mix consists of ______.",
-                "a": "product, price, place and promotion",
-                "b": "only product",
-                "c": "only price",
-                "d": "only place",
-                "correct": "a"
-            },
-            {
-                "question": "Product refers to ______.",
-                "a": "goods or services offered for sale",
-                "b": "only goods",
-                "c": "only services",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Price is the ______ of a product.",
-                "a": "amount charged",
-                "b": "colour",
-                "c": "size",
-                "d": "shape",
-                "correct": "a"
-            },
-            {
-                "question": "Place refers to ______.",
-                "a": "where the product is sold",
-                "b": "the colour",
-                "c": "the size",
-                "d": "the shape",
-                "correct": "a"
-            },
-            {
-                "question": "Promotion refers to ______.",
-                "a": "activities to increase sales",
-                "b": "reducing price only",
-                "c": "none",
-                "d": "only advertising",
-                "correct": "a"
-            },
-            {
-                "question": "Consumer behaviour is the study of ______.",
-                "a": "how consumers buy",
-                "b": "only what consumers buy",
-                "c": "only when they buy",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising is a form of ______.",
-                "a": "promotion",
-                "b": "production",
-                "c": "consumption",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Sales promotion includes ______.",
-                "a": "discounts and coupons",
-                "b": "only discounts",
-                "c": "only coupons",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising helps to ______.",
-                "a": "create awareness",
-                "b": "hide products",
-                "c": "destroy products",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A market can be ______.",
-                "a": "physical or virtual",
-                "b": "only physical",
-                "c": "only virtual",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing helps to ______.",
-                "a": "satisfy consumer needs",
-                "b": "cause division",
-                "c": "fight",
-                "d": "steal",
-                "correct": "a"
-            },
-            {
-                "question": "The four Ps of marketing are ______.",
-                "a": "product, price, place, promotion",
-                "b": "people, product, price, place",
-                "c": "none",
-                "d": "only product",
-                "correct": "a"
-            },
-            {
-                "question": "A product can be ______.",
-                "a": "tangible or intangible",
-                "b": "only tangible",
-                "c": "only intangible",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Price affects ______.",
-                "a": "demand",
-                "b": "colour",
-                "c": "size",
-                "d": "shape",
-                "correct": "a"
-            },
-            {
-                "question": "Promotion includes ______.",
-                "a": "advertising, sales promotion and public relations",
-                "b": "only advertising",
-                "c": "only sales promotion",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Consumer behaviour is influenced by ______.",
-                "a": "income, culture and needs",
-                "b": "only income",
-                "c": "only culture",
-                "d": "only needs",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising is done through ______.",
-                "a": "radio, TV and newspapers",
-                "b": "only radio",
-                "c": "only TV",
-                "d": "only newspapers",
-                "correct": "a"
-            },
-            {
-                "question": "Sales promotion aims to ______.",
-                "a": "increase sales",
-                "b": "reduce sales",
-                "c": "none",
-                "d": "only reduce price",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing research helps to ______.",
-                "a": "understand consumers",
-                "b": "fight",
-                "c": "steal",
-                "d": "litter",
-                "correct": "a"
-            },
-            {
-                "question": "A market can be classified by ______.",
-                "a": "size and location",
-                "b": "only size",
-                "c": "only location",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing is important because it ______.",
-                "a": "creates employment",
-                "b": "causes division",
-                "c": "causes war",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A product's price should cover ______.",
-                "a": "cost and profit",
-                "b": "only cost",
-                "c": "only profit",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Place (distribution) ensures ______.",
-                "a": "products reach consumers",
-                "b": "products are hidden",
-                "c": "none",
-                "d": "only storage",
-                "correct": "a"
-            },
-            {
-                "question": "Promotion informs consumers about ______.",
-                "a": "products",
-                "b": "only prices",
-                "c": "only places",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Consumer behaviour includes ______.",
-                "a": "buying decisions",
-                "b": "only buying",
-                "c": "only selling",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising can be ______.",
-                "a": "informative or persuasive",
-                "b": "only informative",
-                "c": "only persuasive",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Sales promotion can be directed at ______.",
-                "a": "consumers and traders",
-                "b": "only consumers",
-                "c": "only traders",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing helps in ______.",
-                "a": "wealth creation",
-                "b": "division",
-                "c": "war",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A market with many sellers is ______.",
-                "a": "competitive",
-                "b": "monopoly",
-                "c": "none",
-                "d": "only local",
-                "correct": "a"
-            },
-            {
-                "question": "A market with one seller is ______.",
-                "a": "monopoly",
-                "b": "competitive",
-                "c": "none",
-                "d": "only local",
-                "correct": "a"
-            },
-            {
-                "question": "Consumer needs are ______.",
-                "a": "wants backed by ability to pay",
-                "b": "only wants",
-                "c": "only needs",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing mix elements are ______.",
-                "a": "controllable variables",
-                "b": "uncontrollable",
-                "c": "none",
-                "d": "only price",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising is paid for by ______.",
-                "a": "the advertiser",
-                "b": "consumers",
-                "c": "government only",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Sales promotion is ______.",
-                "a": "short-term incentives",
-                "b": "long-term",
-                "c": "none",
-                "d": "only advertising",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing research collects ______.",
-                "a": "data on consumers",
-                "b": "only prices",
-                "c": "only products",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A product's life cycle includes ______.",
-                "a": "introduction, growth, maturity and decline",
-                "b": "only introduction",
-                "c": "only growth",
-                "d": "only maturity",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing is a ______ activity.",
-                "a": "business",
-                "b": "social only",
-                "c": "none",
-                "d": "only government",
-                "correct": "a"
-            },
-            {
-                "question": "A brand is a ______.",
-                "a": "name or symbol of a product",
-                "b": "only name",
-                "c": "only symbol",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Packaging protects ______.",
-                "a": "products",
-                "b": "only consumers",
-                "c": "only sellers",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing helps to ______.",
-                "a": "satisfy consumer needs profitably",
-                "b": "cause division",
-                "c": "fight",
-                "d": "steal",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising should be ______.",
-                "a": "truthful",
-                "b": "false",
-                "c": "misleading",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "type": "theory",
-                "question": "Define marketing and state its scope.",
-                "answer": "Marketing is the distribution and promotion of goods/services to consumers (½); scope — product, price, place, promotion (½)."
-            },
-            {
-                "type": "theory",
-                "question": "List five functions of marketing.",
-                "answer": "Buying, selling, transporting, storing, promoting (1 mark for any five)."
-            },
-            {
-                "type": "theory",
-                "question": "Explain the four Ps of the marketing mix.",
-                "answer": "Product (goods/services), price (amount charged), place (distribution), promotion (awareness) — ¼ each."
-            },
-            {
-                "type": "caseStudy",
-                "question": "A company wants to launch a new soft drink in Nigeria.",
-                "answer": "· (a) List the four Ps the company must consider. (½ mark) — Answer: Product, price, place, promotion. · (b) State two ways the company can promote the drink. (½ mark) — Answer: Advertising on radio/TV; sales promotions/discounts."
-            }
-        ],
+    {
+        "question": "Marketing is the ______ of goods and services to consumers.",
+        "a": "distribution and promotion",
+        "b": "production only",
+        "c": "consumption only",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "The scope of marketing includes ______.",
+        "a": "product, price, place and promotion",
+        "b": "only product",
+        "c": "only price",
+        "d": "only place",
+        "correct": "a"
+    },
+    {
+        "question": "Functions of marketing include ______.",
+        "a": "buying, selling and transporting",
+        "b": "only buying",
+        "c": "only selling",
+        "d": "only transporting",
+        "correct": "a"
+    },
+    {
+        "question": "A market is a place where ______ meet.",
+        "a": "buyers and sellers",
+        "b": "only buyers",
+        "c": "only sellers",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Types of markets include ______.",
+        "a": "local, national and international",
+        "b": "only local",
+        "c": "only national",
+        "d": "only international",
+        "correct": "a"
+    },
+    {
+        "question": "The marketing mix consists of ______.",
+        "a": "product, price, place and promotion",
+        "b": "only product",
+        "c": "only price",
+        "d": "only place",
+        "correct": "a"
+    },
+    {
+        "question": "Product refers to ______.",
+        "a": "goods or services offered for sale",
+        "b": "only goods",
+        "c": "only services",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Price is the ______ of a product.",
+        "a": "amount charged",
+        "b": "colour",
+        "c": "size",
+        "d": "shape",
+        "correct": "a"
+    },
+    {
+        "question": "Place refers to ______.",
+        "a": "where the product is sold",
+        "b": "the colour",
+        "c": "the size",
+        "d": "the shape",
+        "correct": "a"
+    },
+    {
+        "question": "Promotion refers to ______.",
+        "a": "activities to increase sales",
+        "b": "reducing price only",
+        "c": "none",
+        "d": "only advertising",
+        "correct": "a"
+    },
+    {
+        "question": "Consumer behaviour is the study of ______.",
+        "a": "how consumers buy",
+        "b": "only what consumers buy",
+        "c": "only when they buy",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Advertising is a form of ______.",
+        "a": "promotion",
+        "b": "production",
+        "c": "consumption",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Sales promotion includes ______.",
+        "a": "discounts and coupons",
+        "b": "only discounts",
+        "c": "only coupons",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Advertising helps to ______.",
+        "a": "create awareness",
+        "b": "hide products",
+        "c": "destroy products",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A market can be ______.",
+        "a": "physical or virtual",
+        "b": "only physical",
+        "c": "only virtual",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing helps to ______.",
+        "a": "satisfy consumer needs",
+        "b": "cause division",
+        "c": "fight",
+        "d": "steal",
+        "correct": "a"
+    },
+    {
+        "question": "The four Ps of marketing are ______.",
+        "a": "product, price, place, promotion",
+        "b": "people, product, price, place",
+        "c": "none",
+        "d": "only product",
+        "correct": "a"
+    },
+    {
+        "question": "A product can be ______.",
+        "a": "tangible or intangible",
+        "b": "only tangible",
+        "c": "only intangible",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Price affects ______.",
+        "a": "demand",
+        "b": "colour",
+        "c": "size",
+        "d": "shape",
+        "correct": "a"
+    },
+    {
+        "question": "Promotion includes ______.",
+        "a": "advertising, sales promotion and public relations",
+        "b": "only advertising",
+        "c": "only sales promotion",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Consumer behaviour is influenced by ______.",
+        "a": "income, culture and needs",
+        "b": "only income",
+        "c": "only culture",
+        "d": "only needs",
+        "correct": "a"
+    },
+    {
+        "question": "Advertising is done through ______.",
+        "a": "radio, TV and newspapers",
+        "b": "only radio",
+        "c": "only TV",
+        "d": "only newspapers",
+        "correct": "a"
+    },
+    {
+        "question": "Sales promotion aims to ______.",
+        "a": "increase sales",
+        "b": "reduce sales",
+        "c": "none",
+        "d": "only reduce price",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing research helps to ______.",
+        "a": "understand consumers",
+        "b": "fight",
+        "c": "steal",
+        "d": "litter",
+        "correct": "a"
+    },
+    {
+        "question": "A market can be classified by ______.",
+        "a": "size and location",
+        "b": "only size",
+        "c": "only location",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing is important because it ______.",
+        "a": "creates employment",
+        "b": "causes division",
+        "c": "causes war",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A product's price should cover ______.",
+        "a": "cost and profit",
+        "b": "only cost",
+        "c": "only profit",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Place (distribution) ensures ______.",
+        "a": "products reach consumers",
+        "b": "products are hidden",
+        "c": "none",
+        "d": "only storage",
+        "correct": "a"
+    },
+    {
+        "question": "Promotion informs consumers about ______.",
+        "a": "products",
+        "b": "only prices",
+        "c": "only places",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Consumer behaviour includes ______.",
+        "a": "buying decisions",
+        "b": "only buying",
+        "c": "only selling",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Advertising can be ______.",
+        "a": "informative or persuasive",
+        "b": "only informative",
+        "c": "only persuasive",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Sales promotion can be directed at ______.",
+        "a": "consumers and traders",
+        "b": "only consumers",
+        "c": "only traders",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing helps in ______.",
+        "a": "wealth creation",
+        "b": "division",
+        "c": "war",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A market with many sellers is ______.",
+        "a": "competitive",
+        "b": "monopoly",
+        "c": "none",
+        "d": "only local",
+        "correct": "a"
+    },
+    {
+        "question": "A market with one seller is ______.",
+        "a": "monopoly",
+        "b": "competitive",
+        "c": "none",
+        "d": "only local",
+        "correct": "a"
+    },
+    {
+        "question": "Consumer needs are ______.",
+        "a": "wants backed by ability to pay",
+        "b": "only wants",
+        "c": "only needs",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing mix elements are ______.",
+        "a": "controllable variables",
+        "b": "uncontrollable",
+        "c": "none",
+        "d": "only price",
+        "correct": "a"
+    },
+    {
+        "question": "Advertising is paid for by ______.",
+        "a": "the advertiser",
+        "b": "consumers",
+        "c": "government only",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Sales promotion is ______.",
+        "a": "short-term incentives",
+        "b": "long-term",
+        "c": "none",
+        "d": "only advertising",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing research collects ______.",
+        "a": "data on consumers",
+        "b": "only prices",
+        "c": "only products",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A product's life cycle includes ______.",
+        "a": "introduction, growth, maturity and decline",
+        "b": "only introduction",
+        "c": "only growth",
+        "d": "only maturity",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing is a ______ activity.",
+        "a": "business",
+        "b": "social only",
+        "c": "none",
+        "d": "only government",
+        "correct": "a"
+    },
+    {
+        "question": "A brand is a ______.",
+        "a": "name or symbol of a product",
+        "b": "only name",
+        "c": "only symbol",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Packaging protects ______.",
+        "a": "products",
+        "b": "only consumers",
+        "c": "only sellers",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Market research helps a business to ______.",
+        "a": "understand customers and market conditions",
+        "b": "stop communicating with buyers",
+        "c": "avoid knowing competitors",
+        "d": "increase waste",
+        "correct": "a"
+    },
+    {
+        "question": "Advertising should be ______.",
+        "a": "truthful",
+        "b": "false",
+        "c": "misleading",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "type": "theory",
+        "question": "Define marketing and state its scope.",
+        "answer": "Marketing is the distribution and promotion of goods/services to consumers (½); scope — product, price, place, promotion (½)."
+    },
+    {
+        "type": "theory",
+        "question": "List five functions of marketing.",
+        "answer": "Buying, selling, transporting, storing, promoting (1 mark for any five)."
+    },
+    {
+        "type": "theory",
+        "question": "Explain the four Ps of the marketing mix.",
+        "answer": "Product (goods/services), price (amount charged), place (distribution), promotion (awareness) — ¼ each."
+    },
+    {
+        "type": "caseStudy",
+        "question": "A company wants to launch a new soft drink in Nigeria.",
+        "answer": "· (a) List the four Ps the company must consider. (½ mark) — Answer: Product, price, place, promotion. · (b) State two ways the company can promote the drink. (½ mark) — Answer: Advertising on radio/TV; sales promotions/discounts."
+    }
+],
         "Digital Technologies": [
             {
                 "question": "Data representation in computers uses ______.",
@@ -5440,737 +5464,785 @@ const sssQuestionBank = {
     },
     "SS 2": {
         "English Language": [
-            {
-                "question": "A figure of speech used for effect is a ______.",
-                "a": "figure of speech",
-                "b": "noun",
-                "c": "verb",
-                "d": "letter",
-                "correct": "a"
-            },
-            {
-                "question": "\"As brave as a lion\" is a ______.",
-                "a": "simile",
-                "b": "metaphor",
-                "c": "personification",
-                "d": "proverb",
-                "correct": "a"
-            },
-            {
-                "question": "\"He is a lion\" is a ______.",
-                "a": "metaphor",
-                "b": "simile",
-                "c": "proverb",
-                "d": "idiom",
-                "correct": "a"
-            },
-            {
-                "question": "\"The moon smiled at us\" is ______.",
-                "a": "personification",
-                "b": "simile",
-                "c": "metaphor",
-                "d": "proverb",
-                "correct": "a"
-            },
-            {
-                "question": "\"Time is money\" is a ______.",
-                "a": "metaphor",
-                "b": "simile",
-                "c": "proverb",
-                "d": "idiom",
-                "correct": "a"
-            },
-            {
-                "question": "\"An apple a day keeps the doctor away\" is a ______.",
-                "a": "proverb",
-                "b": "idiom",
-                "c": "metaphor",
-                "d": "simile",
-                "correct": "a"
-            },
-            {
-                "question": "\"She sings like an angel\" is a ______.",
-                "a": "simile",
-                "b": "metaphor",
-                "c": "personification",
-                "d": "proverb",
-                "correct": "a"
-            },
-            {
-                "question": "An argumentative essay ______.",
-                "a": "argues a point of view",
-                "b": "tells a story",
-                "c": "describes",
-                "d": "explains",
-                "correct": "a"
-            },
-            {
-                "question": "A synonym is a word that ______.",
-                "a": "means the same as another",
-                "b": "is opposite in meaning",
-                "c": "is misspelt",
-                "d": "is a noun",
-                "correct": "a"
-            },
-            {
-                "question": "An antonym is a word that ______.",
-                "a": "means the opposite of another",
-                "b": "means the same",
-                "c": "is a verb",
-                "d": "is a pronoun",
-                "correct": "a"
-            },
-            {
-                "question": "Reading to summarize means ______.",
-                "a": "identifying main points",
-                "b": "copying the passage",
-                "c": "reading the title",
-                "d": "counting words",
-                "correct": "a"
-            },
-            {
-                "question": "An expository essay ______.",
-                "a": "explains a topic",
-                "b": "tells a story",
-                "c": "describes",
-                "d": "argues",
-                "correct": "a"
-            },
-            {
-                "question": "Stress in speech refers to ______.",
-                "a": "emphasis on a syllable",
-                "b": "pitch only",
-                "c": "volume only",
-                "d": "speed only",
-                "correct": "a"
-            },
-            {
-                "question": "Intonation is the ______ of the voice.",
-                "a": "rise and fall",
-                "b": "speed",
-                "c": "volume",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "An informal letter is written to ______.",
-                "a": "a friend or relative",
-                "b": "an official",
-                "c": "a newspaper editor",
-                "d": "the president",
-                "correct": "a"
-            },
-            {
-                "question": "The salutation in an informal letter is usually ______.",
-                "a": "Dear John",
-                "b": "Dear Sir",
-                "c": "Yours faithfully",
-                "d": "To Whom It May Concern",
-                "correct": "a"
-            },
-            {
-                "question": "Summary writing means writing ______.",
-                "a": "the main points briefly",
-                "b": "the whole passage",
-                "c": "more words",
-                "d": "a story",
-                "correct": "a"
-            },
-            {
-                "question": "The main idea of a passage is its ______.",
-                "a": "central point",
-                "b": "first sentence",
-                "c": "last sentence",
-                "d": "title",
-                "correct": "a"
-            },
-            {
-                "question": "Skimming means reading ______.",
-                "a": "quickly for main ideas",
-                "b": "slowly for details",
-                "c": "word by word",
-                "d": "backwards",
-                "correct": "a"
-            },
-            {
-                "question": "Scanning means reading ______.",
-                "a": "for specific information",
-                "b": "for pleasure",
-                "c": "slowly",
-                "d": "backwards",
-                "correct": "a"
-            },
-            {
-                "question": "A topic sentence is usually found at the ______ of a paragraph.",
-                "a": "beginning",
-                "b": "end",
-                "c": "middle",
-                "d": "anywhere",
-                "correct": "a"
-            },
-            {
-                "question": "\"The boys ______ playing football.\"",
-                "a": "is",
-                "b": "are",
-                "c": "was",
-                "d": "am",
-                "correct": "b"
-            },
-            {
-                "question": "\"Neither John nor his friends ______ coming.\"",
-                "a": "is",
-                "b": "are",
-                "c": "was",
-                "d": "am",
-                "correct": "b"
-            },
-            {
-                "question": "\"Either of the boys ______ responsible.\"",
-                "a": "is",
-                "b": "are",
-                "c": "were",
-                "d": "have",
-                "correct": "a"
-            },
-            {
-                "question": "A question tag for \"She is coming\" is ______.",
-                "a": "isn't she?",
-                "b": "is she?",
-                "c": "doesn't she?",
-                "d": "didn't she?",
-                "correct": "a"
-            },
-            {
-                "question": "Direct speech is enclosed in ______.",
-                "a": "quotation marks",
-                "b": "brackets",
-                "c": "commas",
-                "d": "full stops",
-                "correct": "a"
-            },
-            {
-                "question": "\"He said, 'I am tired.'\" In reported speech: He said that he ______ tired.",
-                "a": "was",
-                "b": "is",
-                "c": "were",
-                "d": "am",
-                "correct": "a"
-            },
-            {
-                "question": "A compound sentence contains ______ independent clauses.",
-                "a": "two",
-                "b": "one",
-                "c": "zero",
-                "d": "three",
-                "correct": "a"
-            },
-            {
-                "question": "\"Because it rained, we stayed indoors\" is a ______ sentence.",
-                "a": "complex",
-                "b": "simple",
-                "c": "compound",
-                "d": "minor",
-                "correct": "a"
-            },
-            {
-                "question": "The plural of \"ox\" is ______.",
-                "a": "oxen",
-                "b": "oxes",
-                "c": "oxs",
-                "d": "ox",
-                "correct": "a"
-            },
-            {
-                "question": "The past tense of \"buy\" is ______.",
-                "a": "bought",
-                "b": "buyed",
-                "c": "buying",
-                "d": "buys",
-                "correct": "a"
-            },
-            {
-                "question": "\"They ______ their homework yesterday.\"",
-                "a": "do",
-                "b": "did",
-                "c": "does",
-                "d": "doing",
-                "correct": "b"
-            },
-            {
-                "question": "\"This is the boy ______ won the prize.\"",
-                "a": "who",
-                "b": "which",
-                "c": "whose",
-                "d": "whom",
-                "correct": "a"
-            },
-            {
-                "question": "The comparative of \"good\" is ______.",
-                "a": "better",
-                "b": "gooder",
-                "c": "best",
-                "d": "well",
-                "correct": "a"
-            },
-            {
-                "question": "The superlative of \"bad\" is ______.",
-                "a": "worst",
-                "b": "worse",
-                "c": "badder",
-                "d": "badly",
-                "correct": "a"
-            },
-            {
-                "question": "A synonym for \"happy\" is ______.",
-                "a": "glad",
-                "b": "sad",
-                "c": "angry",
-                "d": "tired",
-                "correct": "a"
-            },
-            {
-                "question": "An antonym for \"begin\" is ______.",
-                "a": "end",
-                "b": "start",
-                "c": "open",
-                "d": "go",
-                "correct": "a"
-            },
-            {
-                "question": "The correct spelling is ______.",
-                "a": "beautiful",
-                "b": "beatiful",
-                "c": "beutiful",
-                "d": "butiful",
-                "correct": "a"
-            },
-            {
-                "question": "\"I have ______ my homework.\"",
-                "a": "do",
-                "b": "did",
-                "c": "done",
-                "d": "doing",
-                "correct": "c"
-            },
-            {
-                "question": "An argumentative essay should have ______.",
-                "a": "a clear position and supporting points",
-                "b": "only a title",
-                "c": "no paragraphs",
-                "d": "only dialogue",
-                "correct": "a"
-            },
-            {
-                "question": "An expository essay should be ______.",
-                "a": "clear and factual",
-                "b": "fictional",
-                "c": "emotional",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "\"The wind whispered through the trees\" is ______.",
-                "a": "personification",
-                "b": "simile",
-                "c": "metaphor",
-                "d": "proverb",
-                "correct": "a"
-            },
-            {
-                "question": "\"The dog barked loudly.\" The adverb is ______.",
-                "a": "dog",
-                "b": "barked",
-                "c": "loudly",
-                "d": "the",
-                "correct": "c"
-            },
-            {
-                "type": "caseStudy",
-                "question": "A student wrote: \"Me and my friend is going to school tomorrow.\"",
-                "answer": "· (a) Identify two errors. (½ mark) — Answer: \"Me\" should be \"I\"; \"is\" should be \"are\". · (b) Rewrite correctly. (½ mark) — Answer: \"My friend and I are going to school tomorrow.\""
-            },
-            {
-                "type": "theory",
-                "question": "Mention ten idioms and give their meanings. (b) What does comprehension mean? Differentiate between comprehension for specific details and comprehension for general idea.",
-                "answer": ""
-            },
-            {
-                "type": "theory",
-                "question": "Explain the meaning of the following: argumentative, narrative, expository, descriptive, informal writing and formal writing.",
-                "answer": ""
-            },
-            {
-                "type": "theory",
-                "question": "Write a formal letter to your principal requesting permission to organise a debate competition as the Students' Union President.",
-                "answer": ""
-            }
-        ],
+    {
+        "question": "A figure of speech used for effect is a ______.",
+        "a": "figure of speech",
+        "b": "noun",
+        "c": "verb",
+        "d": "letter",
+        "correct": "a"
+    },
+    {
+        "question": "\"As brave as a lion\" is a ______.",
+        "a": "simile",
+        "b": "metaphor",
+        "c": "personification",
+        "d": "proverb",
+        "correct": "a"
+    },
+    {
+        "question": "\"He is a lion\" is a ______.",
+        "a": "metaphor",
+        "b": "simile",
+        "c": "proverb",
+        "d": "idiom",
+        "correct": "a"
+    },
+    {
+        "question": "\"The moon smiled at us\" is ______.",
+        "a": "personification",
+        "b": "simile",
+        "c": "metaphor",
+        "d": "proverb",
+        "correct": "a"
+    },
+    {
+        "question": "\"Time is money\" is a ______.",
+        "a": "metaphor",
+        "b": "simile",
+        "c": "proverb",
+        "d": "idiom",
+        "correct": "a"
+    },
+    {
+        "question": "\"An apple a day keeps the doctor away\" is a ______.",
+        "a": "proverb",
+        "b": "idiom",
+        "c": "metaphor",
+        "d": "simile",
+        "correct": "a"
+    },
+    {
+        "question": "\"She sings like an angel\" is a ______.",
+        "a": "simile",
+        "b": "metaphor",
+        "c": "personification",
+        "d": "proverb",
+        "correct": "a"
+    },
+    {
+        "question": "An argumentative essay ______.",
+        "a": "argues a point of view",
+        "b": "tells a story",
+        "c": "describes",
+        "d": "explains",
+        "correct": "a"
+    },
+    {
+        "question": "A synonym is a word that ______.",
+        "a": "means the same as another",
+        "b": "is opposite in meaning",
+        "c": "is misspelt",
+        "d": "is a noun",
+        "correct": "a"
+    },
+    {
+        "question": "An antonym is a word that ______.",
+        "a": "means the opposite of another",
+        "b": "means the same",
+        "c": "is a verb",
+        "d": "is a pronoun",
+        "correct": "a"
+    },
+    {
+        "question": "Reading to summarize means ______.",
+        "a": "identifying main points",
+        "b": "copying the passage",
+        "c": "reading the title",
+        "d": "counting words",
+        "correct": "a"
+    },
+    {
+        "question": "An expository essay ______.",
+        "a": "explains a topic",
+        "b": "tells a story",
+        "c": "describes",
+        "d": "argues",
+        "correct": "a"
+    },
+    {
+        "question": "Stress in speech refers to ______.",
+        "a": "emphasis on a syllable",
+        "b": "pitch only",
+        "c": "volume only",
+        "d": "speed only",
+        "correct": "a"
+    },
+    {
+        "question": "Intonation is the ______ of the voice.",
+        "a": "rise and fall",
+        "b": "speed",
+        "c": "volume",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "An informal letter is written to ______.",
+        "a": "a friend or relative",
+        "b": "an official",
+        "c": "a newspaper editor",
+        "d": "the president",
+        "correct": "a"
+    },
+    {
+        "question": "The salutation in an informal letter is usually ______.",
+        "a": "Dear John",
+        "b": "Dear Sir",
+        "c": "Yours faithfully",
+        "d": "To Whom It May Concern",
+        "correct": "a"
+    },
+    {
+        "question": "Summary writing means writing ______.",
+        "a": "the main points briefly",
+        "b": "the whole passage",
+        "c": "more words",
+        "d": "a story",
+        "correct": "a"
+    },
+    {
+        "question": "The main idea of a passage is its ______.",
+        "a": "central point",
+        "b": "first sentence",
+        "c": "last sentence",
+        "d": "title",
+        "correct": "a"
+    },
+    {
+        "question": "Skimming means reading ______.",
+        "a": "quickly for main ideas",
+        "b": "slowly for details",
+        "c": "word by word",
+        "d": "backwards",
+        "correct": "a"
+    },
+    {
+        "question": "Scanning means reading ______.",
+        "a": "for specific information",
+        "b": "for pleasure",
+        "c": "slowly",
+        "d": "backwards",
+        "correct": "a"
+    },
+    {
+        "question": "A topic sentence is usually found at the ______ of a paragraph.",
+        "a": "beginning",
+        "b": "end",
+        "c": "middle",
+        "d": "anywhere",
+        "correct": "a"
+    },
+    {
+        "question": "\"The boys ______ playing football.\"",
+        "a": "is",
+        "b": "are",
+        "c": "was",
+        "d": "am",
+        "correct": "b"
+    },
+    {
+        "question": "\"Neither John nor his friends ______ coming.\"",
+        "a": "is",
+        "b": "are",
+        "c": "was",
+        "d": "am",
+        "correct": "b"
+    },
+    {
+        "question": "\"Either of the boys ______ responsible.\"",
+        "a": "is",
+        "b": "are",
+        "c": "were",
+        "d": "have",
+        "correct": "a"
+    },
+    {
+        "question": "A question tag for \"She is coming\" is ______.",
+        "a": "isn't she?",
+        "b": "is she?",
+        "c": "doesn't she?",
+        "d": "didn't she?",
+        "correct": "a"
+    },
+    {
+        "question": "Direct speech is enclosed in ______.",
+        "a": "quotation marks",
+        "b": "brackets",
+        "c": "commas",
+        "d": "full stops",
+        "correct": "a"
+    },
+    {
+        "question": "\"He said, 'I am tired.'\" In reported speech: He said that he ______ tired.",
+        "a": "was",
+        "b": "is",
+        "c": "were",
+        "d": "am",
+        "correct": "a"
+    },
+    {
+        "question": "A compound sentence contains ______ independent clauses.",
+        "a": "two",
+        "b": "one",
+        "c": "zero",
+        "d": "three",
+        "correct": "a"
+    },
+    {
+        "question": "\"Because it rained, we stayed indoors\" is a ______ sentence.",
+        "a": "complex",
+        "b": "simple",
+        "c": "compound",
+        "d": "minor",
+        "correct": "a"
+    },
+    {
+        "question": "The plural of \"ox\" is ______.",
+        "a": "oxen",
+        "b": "oxes",
+        "c": "oxs",
+        "d": "ox",
+        "correct": "a"
+    },
+    {
+        "question": "The past tense of \"buy\" is ______.",
+        "a": "bought",
+        "b": "buyed",
+        "c": "buying",
+        "d": "buys",
+        "correct": "a"
+    },
+    {
+        "question": "\"They ______ their homework yesterday.\"",
+        "a": "do",
+        "b": "did",
+        "c": "does",
+        "d": "doing",
+        "correct": "b"
+    },
+    {
+        "question": "\"This is the boy ______ won the prize.\"",
+        "a": "who",
+        "b": "which",
+        "c": "whose",
+        "d": "whom",
+        "correct": "a"
+    },
+    {
+        "question": "The comparative of \"good\" is ______.",
+        "a": "better",
+        "b": "gooder",
+        "c": "best",
+        "d": "well",
+        "correct": "a"
+    },
+    {
+        "question": "The superlative of \"bad\" is ______.",
+        "a": "worst",
+        "b": "worse",
+        "c": "badder",
+        "d": "badly",
+        "correct": "a"
+    },
+    {
+        "question": "A synonym for \"happy\" is ______.",
+        "a": "glad",
+        "b": "sad",
+        "c": "angry",
+        "d": "tired",
+        "correct": "a"
+    },
+    {
+        "question": "An antonym for \"begin\" is ______.",
+        "a": "end",
+        "b": "start",
+        "c": "open",
+        "d": "go",
+        "correct": "a"
+    },
+    {
+        "question": "The correct spelling is ______.",
+        "a": "beautiful",
+        "b": "beatiful",
+        "c": "beutiful",
+        "d": "butiful",
+        "correct": "a"
+    },
+    {
+        "question": "\"I have ______ my homework.\"",
+        "a": "do",
+        "b": "did",
+        "c": "done",
+        "d": "doing",
+        "correct": "c"
+    },
+    {
+        "question": "An argumentative essay should have ______.",
+        "a": "a clear position and supporting points",
+        "b": "only a title",
+        "c": "no paragraphs",
+        "d": "only dialogue",
+        "correct": "a"
+    },
+    {
+        "question": "An expository essay should be ______.",
+        "a": "clear and factual",
+        "b": "fictional",
+        "c": "emotional",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "\"The wind whispered through the trees\" is ______.",
+        "a": "personification",
+        "b": "simile",
+        "c": "metaphor",
+        "d": "proverb",
+        "correct": "a"
+    },
+    {
+        "question": "\"The dog barked loudly.\" The adverb is ______.",
+        "a": "dog",
+        "b": "barked",
+        "c": "loudly",
+        "d": "the",
+        "correct": "c"
+    },
+    {
+        "type": "caseStudy",
+        "question": "A student wrote: \"Me and my friend is going to school tomorrow.\"",
+        "answer": "· (a) Identify two errors. (½ mark) — Answer: \"Me\" should be \"I\"; \"is\" should be \"are\". · (b) Rewrite correctly. (½ mark) — Answer: \"My friend and I are going to school tomorrow.\""
+    },
+    {
+        "type": "theory",
+        "question": "Mention ten idioms and give their meanings. (b) What does comprehension mean? Differentiate between comprehension for specific details and comprehension for general idea.",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "Explain the meaning of the following: argumentative, narrative, expository, descriptive, informal writing and formal writing.",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "Write a formal letter to your principal requesting permission to organise a debate competition as the Students' Union President.",
+        "answer": ""
+    },
+    {
+        "question": "An idiom is an expression whose meaning is ______.",
+        "a": "always literal",
+        "b": "different from the literal meaning of its words",
+        "c": "a type of punctuation",
+        "d": "the same as a synonym",
+        "correct": "b"
+    },
+    {
+        "question": "The closing of a formal letter to an unknown official is usually ______.",
+        "a": "Yours faithfully",
+        "b": "Your loving friend",
+        "c": "Best regards to all",
+        "d": "See you soon",
+        "correct": "a"
+    },
+    {
+        "question": "An expository essay is written mainly to ______.",
+        "a": "entertain with imaginary events",
+        "b": "explain or give information about a subject",
+        "c": "describe only a person",
+        "d": "argue against every opinion",
+        "correct": "b"
+    }
+],
         "CHS": [
-            {
-                "question": "A good follower should be ______.",
-                "a": "loyal and obedient",
-                "b": "disloyal",
-                "c": "disobedient",
-                "d": "lazy",
-                "correct": "a"
-            },
-            {
-                "question": "Leadership and followership are ______.",
-                "a": "complementary",
-                "b": "opposed",
-                "c": "the same",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Public service is work done for ______.",
-                "a": "the government",
-                "b": "private companies only",
-                "c": "individuals only",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Accountability means ______.",
-                "a": "being answerable for one's actions",
-                "b": "hiding actions",
-                "c": "stealing",
-                "d": "lying",
-                "correct": "a"
-            },
-            {
-                "question": "Public servants should be ______.",
-                "a": "accountable and transparent",
-                "b": "corrupt",
-                "c": "dishonest",
-                "d": "lazy",
-                "correct": "a"
-            },
-            {
-                "question": "National security is the protection of ______.",
-                "a": "a country from threats",
-                "b": "only the army",
-                "c": "only the police",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "National defense is the protection of a country from ______.",
-                "a": "external attacks",
-                "b": "internal only",
-                "c": "none",
-                "d": "only natural disasters",
-                "correct": "a"
-            },
-            {
-                "question": "The armed forces are responsible for ______.",
-                "a": "national defense",
-                "b": "cooking",
-                "c": "farming",
-                "d": "teaching",
-                "correct": "a"
-            },
-            {
-                "question": "The police are responsible for ______.",
-                "a": "internal security",
-                "b": "external defense",
-                "c": "cooking",
-                "d": "farming",
-                "correct": "a"
-            },
-            {
-                "question": "Social justice means ______.",
-                "a": "fairness in society",
-                "b": "corruption",
-                "c": "dishonesty",
-                "d": "laziness",
-                "correct": "a"
-            },
-            {
-                "question": "Equality means ______.",
-                "a": "equal rights for all",
-                "b": "only for the rich",
-                "c": "only for men",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A good leader should be ______.",
-                "a": "accountable",
-                "b": "corrupt",
-                "c": "dishonest",
-                "d": "selfish",
-                "correct": "a"
-            },
-            {
-                "question": "A good follower should be ______.",
-                "a": "loyal",
-                "b": "disloyal",
-                "c": "disobedient",
-                "d": "lazy",
-                "correct": "a"
-            },
-            {
-                "question": "Public service should be ______.",
-                "a": "transparent",
-                "b": "corrupt",
-                "c": "hidden",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "National security is important for ______.",
-                "a": "peace and development",
-                "b": "division",
-                "c": "war",
-                "d": "conflict",
-                "correct": "a"
-            },
-            {
-                "question": "Social justice promotes ______.",
-                "a": "peace",
-                "b": "conflict",
-                "c": "war",
-                "d": "fighting",
-                "correct": "a"
-            },
-            {
-                "question": "Equality promotes ______.",
-                "a": "fairness",
-                "b": "corruption",
-                "c": "dishonesty",
-                "d": "laziness",
-                "correct": "a"
-            },
-            {
-                "question": "Leadership is important for ______.",
-                "a": "national development",
-                "b": "division",
-                "c": "war",
-                "d": "conflict",
-                "correct": "a"
-            },
-            {
-                "question": "Followership is important for ______.",
-                "a": "national development",
-                "b": "division",
-                "c": "war",
-                "d": "conflict",
-                "correct": "a"
-            },
-            {
-                "question": "Public service should be ______.",
-                "a": "accountable",
-                "b": "corrupt",
-                "c": "hidden",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "National defense protects a country from ______.",
-                "a": "external attacks",
-                "b": "internal only",
-                "c": "none",
-                "d": "only natural disasters",
-                "correct": "a"
-            },
-            {
-                "question": "Social justice ensures ______.",
-                "a": "fairness",
-                "b": "corruption",
-                "c": "dishonesty",
-                "d": "laziness",
-                "correct": "a"
-            },
-            {
-                "question": "Equality ensures ______.",
-                "a": "equal rights",
-                "b": "inequality",
-                "c": "corruption",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A good leader should be ______.",
-                "a": "fair",
-                "b": "selfish",
-                "c": "dishonest",
-                "d": "lazy",
-                "correct": "a"
-            },
-            {
-                "question": "A good follower should be ______.",
-                "a": "obedient",
-                "b": "disobedient",
-                "c": "disloyal",
-                "d": "lazy",
-                "correct": "a"
-            },
-            {
-                "question": "Public service is important for ______.",
-                "a": "development",
-                "b": "division",
-                "c": "war",
-                "d": "conflict",
-                "correct": "a"
-            },
-            {
-                "question": "National security is the responsibility of ______.",
-                "a": "everyone",
-                "b": "only the army",
-                "c": "only the police",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Social justice promotes ______.",
-                "a": "equality",
-                "b": "corruption",
-                "c": "dishonesty",
-                "d": "laziness",
-                "correct": "a"
-            },
-            {
-                "question": "Equality is important for ______.",
-                "a": "peace",
-                "b": "conflict",
-                "c": "war",
-                "d": "fighting",
-                "correct": "a"
-            },
-            {
-                "question": "Leadership and followership require ______.",
-                "a": "mutual respect",
-                "b": "fighting",
-                "c": "stealing",
-                "d": "littering",
-                "correct": "a"
-            },
-            {
-                "question": "Public servants should be ______.",
-                "a": "accountable",
-                "b": "corrupt",
-                "c": "hidden",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "National security protects ______.",
-                "a": "lives and property",
-                "b": "only property",
-                "c": "only lives",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Social justice ensures ______.",
-                "a": "fair treatment",
-                "b": "corruption",
-                "c": "dishonesty",
-                "d": "laziness",
-                "correct": "a"
-            },
-            {
-                "question": "Equality ensures ______.",
-                "a": "equal opportunities",
-                "b": "inequality",
-                "c": "corruption",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A good leader should be ______.",
-                "a": "honest",
-                "b": "corrupt",
-                "c": "dishonest",
-                "d": "lazy",
-                "correct": "a"
-            },
-            {
-                "question": "A good follower should be ______.",
-                "a": "loyal",
-                "b": "disloyal",
-                "c": "disobedient",
-                "d": "lazy",
-                "correct": "a"
-            },
-            {
-                "question": "Public service should be ______.",
-                "a": "transparent",
-                "b": "corrupt",
-                "c": "hidden",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "National defense is important for ______.",
-                "a": "peace",
-                "b": "conflict",
-                "c": "war",
-                "d": "fighting",
-                "correct": "a"
-            },
-            {
-                "question": "Social justice promotes ______.",
-                "a": "national unity",
-                "b": "division",
-                "c": "war",
-                "d": "conflict",
-                "correct": "a"
-            },
-            {
-                "question": "Equality promotes ______.",
-                "a": "national unity",
-                "b": "division",
-                "c": "war",
-                "d": "conflict",
-                "correct": "a"
-            },
-            {
-                "question": "Leadership is important for ______.",
-                "a": "development",
-                "b": "division",
-                "c": "war",
-                "d": "conflict",
-                "correct": "a"
-            },
-            {
-                "question": "Followership is important for ______.",
-                "a": "development",
-                "b": "division",
-                "c": "war",
-                "d": "conflict",
-                "correct": "a"
-            },
-            {
-                "question": "Public service should be ______.",
-                "a": "accountable",
-                "b": "corrupt",
-                "c": "hidden",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "type": "caseStudy",
-                "question": "A public servant is accused of diverting funds meant for a road project.",
-                "answer": "· (a) What offence has been committed? (½ mark) — Answer: Corruption/embezzlement of public funds. · (b) State two effects on the community. (½ mark) — Answer: Poor roads; poverty/ underdevelopment."
-            },
-            {
-                "type": "theory",
-                "question": "Explain the term \"Constitution\". (b) Is a Constitution important in a country? Discuss and give your reasons.",
-                "answer": ""
-            },
-            {
-                "type": "theory",
-                "question": "Differentiate between a rigid Constitution and a flexible Constitution.",
-                "answer": ""
-            },
-            {
-                "type": "theory",
-                "question": "Explain the concept of law and order. (b) What are fundamental human rights? List them.",
-                "answer": ""
-            }
-        ],
+    {
+        "question": "A good follower should be ______.",
+        "a": "loyal and obedient",
+        "b": "disloyal",
+        "c": "disobedient",
+        "d": "lazy",
+        "correct": "a"
+    },
+    {
+        "question": "Leadership and followership are ______.",
+        "a": "complementary",
+        "b": "opposed",
+        "c": "the same",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Public service is work done for ______.",
+        "a": "the government",
+        "b": "private companies only",
+        "c": "individuals only",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Accountability means ______.",
+        "a": "being answerable for one's actions",
+        "b": "hiding actions",
+        "c": "stealing",
+        "d": "lying",
+        "correct": "a"
+    },
+    {
+        "question": "Public servants should be ______.",
+        "a": "accountable and transparent",
+        "b": "corrupt",
+        "c": "dishonest",
+        "d": "lazy",
+        "correct": "a"
+    },
+    {
+        "question": "National security is the protection of ______.",
+        "a": "a country from threats",
+        "b": "only the army",
+        "c": "only the police",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "National defense is the protection of a country from ______.",
+        "a": "external attacks",
+        "b": "internal only",
+        "c": "none",
+        "d": "only natural disasters",
+        "correct": "a"
+    },
+    {
+        "question": "The armed forces are responsible for ______.",
+        "a": "national defense",
+        "b": "cooking",
+        "c": "farming",
+        "d": "teaching",
+        "correct": "a"
+    },
+    {
+        "question": "The police are responsible for ______.",
+        "a": "internal security",
+        "b": "external defense",
+        "c": "cooking",
+        "d": "farming",
+        "correct": "a"
+    },
+    {
+        "question": "Social justice means ______.",
+        "a": "fairness in society",
+        "b": "corruption",
+        "c": "dishonesty",
+        "d": "laziness",
+        "correct": "a"
+    },
+    {
+        "question": "Equality means ______.",
+        "a": "equal rights for all",
+        "b": "only for the rich",
+        "c": "only for men",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A good leader should be ______.",
+        "a": "accountable",
+        "b": "corrupt",
+        "c": "dishonest",
+        "d": "selfish",
+        "correct": "a"
+    },
+    {
+        "question": "A constitution is best described as ______.",
+        "a": "a country's supreme set of laws and principles",
+        "b": "a list of market prices",
+        "c": "a private family agreement",
+        "d": "a school timetable",
+        "correct": "a"
+    },
+    {
+        "question": "Public service should be ______.",
+        "a": "transparent",
+        "b": "corrupt",
+        "c": "hidden",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "National security is important for ______.",
+        "a": "peace and development",
+        "b": "division",
+        "c": "war",
+        "d": "conflict",
+        "correct": "a"
+    },
+    {
+        "question": "Social justice promotes ______.",
+        "a": "peace",
+        "b": "conflict",
+        "c": "war",
+        "d": "fighting",
+        "correct": "a"
+    },
+    {
+        "question": "Equality promotes ______.",
+        "a": "fairness",
+        "b": "corruption",
+        "c": "dishonesty",
+        "d": "laziness",
+        "correct": "a"
+    },
+    {
+        "question": "Leadership is important for ______.",
+        "a": "national development",
+        "b": "division",
+        "c": "war",
+        "d": "conflict",
+        "correct": "a"
+    },
+    {
+        "question": "Followership is important for ______.",
+        "a": "national development",
+        "b": "division",
+        "c": "war",
+        "d": "conflict",
+        "correct": "a"
+    },
+    {
+        "question": "The main purpose of a constitution is to ______.",
+        "a": "abolish all public institutions",
+        "b": "provide a framework for governing a country",
+        "c": "prevent citizens from voting",
+        "d": "replace every court",
+        "correct": "b"
+    },
+    {
+        "question": "National defense protects a country from ______.",
+        "a": "external attacks",
+        "b": "internal only",
+        "c": "none",
+        "d": "only natural disasters",
+        "correct": "a"
+    },
+    {
+        "question": "Social justice ensures ______.",
+        "a": "fairness",
+        "b": "corruption",
+        "c": "dishonesty",
+        "d": "laziness",
+        "correct": "a"
+    },
+    {
+        "question": "Equality ensures ______.",
+        "a": "equal rights",
+        "b": "inequality",
+        "c": "corruption",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A rigid constitution is one that ______.",
+        "a": "can be changed by an ordinary law",
+        "b": "cannot be amended at all",
+        "c": "requires a special procedure for amendment",
+        "d": "is written by one citizen",
+        "correct": "c"
+    },
+    {
+        "question": "A flexible constitution can generally be amended through ______.",
+        "a": "the same process as ordinary laws",
+        "b": "military orders only",
+        "c": "a referendum in every case",
+        "d": "the approval of foreign governments",
+        "correct": "a"
+    },
+    {
+        "question": "Public service is important for ______.",
+        "a": "development",
+        "b": "division",
+        "c": "war",
+        "d": "conflict",
+        "correct": "a"
+    },
+    {
+        "question": "National security is the responsibility of ______.",
+        "a": "everyone",
+        "b": "only the army",
+        "c": "only the police",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "The rule of law means that ______.",
+        "a": "only leaders must obey the law",
+        "b": "everyone, including government officials, is subject to the law",
+        "c": "courts are above the constitution",
+        "d": "laws apply only during elections",
+        "correct": "b"
+    },
+    {
+        "question": "Equality is important for ______.",
+        "a": "peace",
+        "b": "conflict",
+        "c": "war",
+        "d": "fighting",
+        "correct": "a"
+    },
+    {
+        "question": "Leadership and followership require ______.",
+        "a": "mutual respect",
+        "b": "fighting",
+        "c": "stealing",
+        "d": "littering",
+        "correct": "a"
+    },
+    {
+        "question": "Fundamental human rights are ______.",
+        "a": "privileges reserved for public officers",
+        "b": "basic rights and freedoms belonging to people",
+        "c": "benefits given only to wealthy citizens",
+        "d": "rules made by private companies",
+        "correct": "b"
+    },
+    {
+        "question": "National security protects ______.",
+        "a": "lives and property",
+        "b": "only property",
+        "c": "only lives",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Which institution is mainly responsible for interpreting laws?",
+        "a": "The legislature",
+        "b": "The judiciary",
+        "c": "The police service",
+        "d": "The civil service",
+        "correct": "b"
+    },
+    {
+        "question": "The right to express one's opinions peacefully is called freedom of ______.",
+        "a": "movement",
+        "b": "expression",
+        "c": "property",
+        "d": "association",
+        "correct": "b"
+    },
+    {
+        "question": "The right to belong to or form lawful groups is freedom of ______.",
+        "a": "association",
+        "b": "movement",
+        "c": "religion",
+        "d": "property",
+        "correct": "a"
+    },
+    {
+        "question": "A citizen's right to fair hearing means that the person should ______.",
+        "a": "be punished without a trial",
+        "b": "have an opportunity to present a case before an impartial authority",
+        "c": "be denied legal representation",
+        "d": "be judged by public opinion",
+        "correct": "b"
+    },
+    {
+        "question": "An example of a civic responsibility is ______.",
+        "a": "obeying lawful rules and paying taxes",
+        "b": "destroying public property",
+        "c": "avoiding all community duties",
+        "d": "refusing to respect others' rights",
+        "correct": "a"
+    },
+    {
+        "question": "National defense is important for ______.",
+        "a": "peace",
+        "b": "conflict",
+        "c": "war",
+        "d": "fighting",
+        "correct": "a"
+    },
+    {
+        "question": "Public accountability requires public officers to ______.",
+        "a": "use public funds without records",
+        "b": "explain and take responsibility for their official actions",
+        "c": "avoid answering questions",
+        "d": "serve only their relatives",
+        "correct": "b"
+    },
+    {
+        "question": "A public service is established mainly to ______.",
+        "a": "provide services and implement government policies",
+        "b": "conduct private family businesses",
+        "c": "replace the national courts",
+        "d": "organise political campaigns",
+        "correct": "a"
+    },
+    {
+        "question": "National security includes protecting a country from ______.",
+        "a": "only sporting defeats",
+        "b": "threats to its people, institutions and territorial integrity",
+        "c": "all peaceful criticism",
+        "d": "ordinary classroom activities",
+        "correct": "b"
+    },
+    {
+        "question": "The primary role of the police is to ______.",
+        "a": "make the national budget",
+        "b": "maintain law and order and prevent crime",
+        "c": "interpret the constitution",
+        "d": "conduct foreign relations",
+        "correct": "b"
+    },
+    {
+        "question": "The armed forces are mainly responsible for ______.",
+        "a": "defending the country against external aggression",
+        "b": "collecting school fees",
+        "c": "settling every private disagreement",
+        "d": "issuing court judgments",
+        "correct": "a"
+    },
+    {
+        "type": "caseStudy",
+        "question": "A public servant is accused of diverting funds meant for a road project.",
+        "answer": "· (a) What offence has been committed? (½ mark) — Answer: Corruption/embezzlement of public funds. · (b) State two effects on the community. (½ mark) — Answer: Poor roads; poverty/ underdevelopment."
+    },
+    {
+        "type": "theory",
+        "question": "Explain the term \"Constitution\". (b) Is a Constitution important in a country? Discuss and give your reasons.",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "Differentiate between a rigid Constitution and a flexible Constitution.",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "Explain the concept of law and order. (b) What are fundamental human rights? List them.",
+        "answer": ""
+    },
+    {
+        "question": "The right to peaceful assembly allows citizens to ______.",
+        "a": "gather lawfully to express a common view",
+        "b": "destroy public property",
+        "c": "ignore every court order",
+        "d": "prevent others from voting",
+        "correct": "a"
+    },
+    {
+        "question": "Equality before the law means that ______.",
+        "a": "wealthy people have special laws",
+        "b": "the law should apply equally to all persons",
+        "c": "only public servants are protected",
+        "d": "citizens cannot challenge decisions",
+        "correct": "b"
+    },
+    {
+        "question": "A responsible follower supports good leadership by ______.",
+        "a": "obeying every instruction even when unlawful",
+        "b": "cooperating and offering constructive advice",
+        "c": "refusing to perform duties",
+        "d": "encouraging dishonesty",
+        "correct": "b"
+    }
+],
         "Biology": [
             {
                 "question": "Living things are characterised by ______.",
@@ -6562,785 +6634,785 @@ const sssQuestionBank = {
             }
         ],
         "Chemistry": [
-            {
-                "question": "The periodic table arranges elements by ______.",
-                "a": "atomic number",
-                "b": "colour",
-                "c": "size",
-                "d": "shape",
-                "correct": "a"
-            },
-            {
-                "question": "The periodic table was developed by ______.",
-                "a": "Mendeleev",
-                "b": "Newton",
-                "c": "Darwin",
-                "d": "Einstein",
-                "correct": "a"
-            },
-            {
-                "question": "Groups in the periodic table are ______.",
-                "a": "vertical columns",
-                "b": "horizontal rows",
-                "c": "diagonal lines",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Periods in the periodic table are ______.",
-                "a": "horizontal rows",
-                "b": "vertical columns",
-                "c": "diagonal lines",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Group 1 elements are called ______.",
-                "a": "alkali metals",
-                "b": "halogens",
-                "c": "noble gases",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Group 17 elements are called ______.",
-                "a": "halogens",
-                "b": "alkali metals",
-                "c": "noble gases",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Group 18 elements are called ______.",
-                "a": "noble gases",
-                "b": "halogens",
-                "c": "alkali metals",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Trends in the periodic table include ______.",
-                "a": "atomic radius and electronegativity",
-                "b": "only atomic radius",
-                "c": "only electronegativity",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Atomic radius ______ across a period.",
-                "a": "decreases",
-                "b": "increases",
-                "c": "stays the same",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Atomic radius ______ down a group.",
-                "a": "increases",
-                "b": "decreases",
-                "c": "stays the same",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Ionic bonding involves ______ of electrons.",
-                "a": "transfer",
-                "b": "sharing",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Covalent bonding involves ______ of electrons.",
-                "a": "sharing",
-                "b": "transfer",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Metallic bonding involves ______ electrons.",
-                "a": "delocalised",
-                "b": "shared",
-                "c": "transferred",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Boyle's law states that pressure is ______ proportional to volume at constant temperature.",
-                "a": "inversely",
-                "b": "directly",
-                "c": "equally",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Charles' law states that volume is ______ proportional to temperature at constant pressure.",
-                "a": "directly",
-                "b": "inversely",
-                "c": "equally",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The ideal gas equation is ______.",
-                "a": "PV = nRT",
-                "b": "P = V",
-                "c": "V = T",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A solution is a ______ mixture.",
-                "a": "homogeneous",
-                "b": "heterogeneous",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "The solute is the substance ______.",
-                "a": "dissolved",
-                "b": "dissolving",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "The solvent is the substance ______.",
-                "a": "doing the dissolving",
-                "b": "dissolved",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Types of solutions include ______.",
-                "a": "solid, liquid and gaseous",
-                "b": "only solid",
-                "c": "only liquid",
-                "d": "only gaseous",
-                "correct": "a"
-            },
-            {
-                "question": "The periodic table has ______ groups.",
-                "a": "18",
-                "b": "8",
-                "c": "10",
-                "d": "20",
-                "correct": "a"
-            },
-            {
-                "question": "The periodic table has ______ periods.",
-                "a": "7",
-                "b": "8",
-                "c": "10",
-                "d": "18",
-                "correct": "a"
-            },
-            {
-                "question": "Hydrogen is in Group ______.",
-                "a": "1",
-                "b": "2",
-                "c": "17",
-                "d": "18",
-                "correct": "a"
-            },
-            {
-                "question": "Sodium is in Group ______.",
-                "a": "1",
-                "b": "2",
-                "c": "17",
-                "d": "18",
-                "correct": "a"
-            },
-            {
-                "question": "Chlorine is in Group ______.",
-                "a": "17",
-                "b": "1",
-                "c": "2",
-                "d": "18",
-                "correct": "a"
-            },
-            {
-                "question": "Neon is in Group ______.",
-                "a": "18",
-                "b": "1",
-                "c": "2",
-                "d": "17",
-                "correct": "a"
-            },
-            {
-                "question": "Electronegativity ______ across a period.",
-                "a": "increases",
-                "b": "decreases",
-                "c": "stays the same",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Electronegativity ______ down a group.",
-                "a": "decreases",
-                "b": "increases",
-                "c": "stays the same",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Ionic compounds are formed between ______.",
-                "a": "metals and non-metals",
-                "b": "metals only",
-                "c": "non-metals only",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Covalent compounds are formed between ______.",
-                "a": "non-metals",
-                "b": "metals",
-                "c": "metals and non-metals",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Metallic bonding occurs in ______.",
-                "a": "metals",
-                "b": "non-metals",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Boyle's law is expressed as ______.",
-                "a": "P_1V_1 = P_2V_2",
-                "b": "V_1/T_1 = V_2/T_2",
-                "c": "PV = nRT",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Charles' law is expressed as ______.",
-                "a": "V_1/T_1 = V_2/T_2",
-                "b": "P_1V_1 = P_2V_2",
-                "c": "PV = nRT",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The ideal gas constant is ______.",
-                "a": "R",
-                "b": "P",
-                "c": "V",
-                "d": "T",
-                "correct": "a"
-            },
-            {
-                "question": "A saturated solution ______ dissolve more solute.",
-                "a": "cannot",
-                "b": "can",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "An unsaturated solution ______ dissolve more solute.",
-                "a": "can",
-                "b": "cannot",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Solubility is the ______ of solute in a solvent.",
-                "a": "amount dissolved",
-                "b": "colour",
-                "c": "size",
-                "d": "shape",
-                "correct": "a"
-            },
-            {
-                "question": "The periodic table arranges elements by ______.",
-                "a": "atomic number",
-                "b": "colour",
-                "c": "size",
-                "d": "shape",
-                "correct": "a"
-            },
-            {
-                "question": "Group 1 elements are ______.",
-                "a": "reactive",
-                "b": "unreactive",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Group 18 elements are ______.",
-                "a": "unreactive",
-                "b": "reactive",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Ionic bonds are formed by ______.",
-                "a": "transfer of electrons",
-                "b": "sharing",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Covalent bonds are formed by ______.",
-                "a": "sharing of electrons",
-                "b": "transfer",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Metallic bonds involve ______.",
-                "a": "delocalised electrons",
-                "b": "shared electrons",
-                "c": "transferred electrons",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Boyle's law relates ______.",
-                "a": "pressure and volume",
-                "b": "volume and temperature",
-                "c": "pressure and temperature",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Charles' law relates ______.",
-                "a": "volume and temperature",
-                "b": "pressure and volume",
-                "c": "pressure and temperature",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The ideal gas equation relates ______.",
-                "a": "pressure, volume, temperature and moles",
-                "b": "only pressure",
-                "c": "only volume",
-                "d": "only temperature",
-                "correct": "a"
-            },
-            {
-                "type": "theory",
-                "question": "State Boyle's law and Charles' law.",
-                "answer": "Boyle's law — pressure is inversely proportional to volume at constant temperature (½); Charles' law — volume is directly proportional to temperature at constant pressure (½)."
-            },
-            {
-                "type": "theory",
-                "question": "Differentiate between ionic and covalent bonding.",
-                "answer": "Ionic — transfer of electrons between metals and non-metals (½); covalent — sharing of electrons between non-metals (½)."
-            },
-            {
-                "type": "theory",
-                "question": "List three types of solutions and give one example of each.",
-                "answer": "Solid (alloy), liquid (salt solution), gaseous (air) — ⅓ each."
-            },
-            {
-                "type": "caseStudy",
-                "question": "A student dissolves salt in water until no more salt dissolves.",
-                "answer": "· (a) What type of solution is formed? (½ mark) — Answer: A saturated solution. · (b) State two ways to dissolve more salt. (½ mark) — Answer: Heat the solution; add more water."
-            }
-        ],
+    {
+        "question": "The periodic table arranges elements by ______.",
+        "a": "atomic number",
+        "b": "colour",
+        "c": "size",
+        "d": "shape",
+        "correct": "a"
+    },
+    {
+        "question": "The periodic table was developed by ______.",
+        "a": "Mendeleev",
+        "b": "Newton",
+        "c": "Darwin",
+        "d": "Einstein",
+        "correct": "a"
+    },
+    {
+        "question": "Groups in the periodic table are ______.",
+        "a": "vertical columns",
+        "b": "horizontal rows",
+        "c": "diagonal lines",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Periods in the periodic table are ______.",
+        "a": "horizontal rows",
+        "b": "vertical columns",
+        "c": "diagonal lines",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Group 1 elements are called ______.",
+        "a": "alkali metals",
+        "b": "halogens",
+        "c": "noble gases",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Group 17 elements are called ______.",
+        "a": "halogens",
+        "b": "alkali metals",
+        "c": "noble gases",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Group 18 elements are called ______.",
+        "a": "noble gases",
+        "b": "halogens",
+        "c": "alkali metals",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Trends in the periodic table include ______.",
+        "a": "atomic radius and electronegativity",
+        "b": "only atomic radius",
+        "c": "only electronegativity",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Atomic radius ______ across a period.",
+        "a": "decreases",
+        "b": "increases",
+        "c": "stays the same",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Atomic radius ______ down a group.",
+        "a": "increases",
+        "b": "decreases",
+        "c": "stays the same",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Ionic bonding involves ______ of electrons.",
+        "a": "transfer",
+        "b": "sharing",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Covalent bonding involves ______ of electrons.",
+        "a": "sharing",
+        "b": "transfer",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Metallic bonding involves ______ electrons.",
+        "a": "delocalised",
+        "b": "shared",
+        "c": "transferred",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Boyle's law states that pressure is ______ proportional to volume at constant temperature.",
+        "a": "inversely",
+        "b": "directly",
+        "c": "equally",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Charles' law states that volume is ______ proportional to temperature at constant pressure.",
+        "a": "directly",
+        "b": "inversely",
+        "c": "equally",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "The ideal gas equation is ______.",
+        "a": "PV = nRT",
+        "b": "P = V",
+        "c": "V = T",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A solution is a ______ mixture.",
+        "a": "homogeneous",
+        "b": "heterogeneous",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "The solute is the substance ______.",
+        "a": "dissolved",
+        "b": "dissolving",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "The solvent is the substance ______.",
+        "a": "doing the dissolving",
+        "b": "dissolved",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Types of solutions include ______.",
+        "a": "solid, liquid and gaseous",
+        "b": "only solid",
+        "c": "only liquid",
+        "d": "only gaseous",
+        "correct": "a"
+    },
+    {
+        "question": "The periodic table has ______ groups.",
+        "a": "18",
+        "b": "8",
+        "c": "10",
+        "d": "20",
+        "correct": "a"
+    },
+    {
+        "question": "The periodic table has ______ periods.",
+        "a": "7",
+        "b": "8",
+        "c": "10",
+        "d": "18",
+        "correct": "a"
+    },
+    {
+        "question": "Hydrogen is in Group ______.",
+        "a": "1",
+        "b": "2",
+        "c": "17",
+        "d": "18",
+        "correct": "a"
+    },
+    {
+        "question": "Sodium is in Group ______.",
+        "a": "1",
+        "b": "2",
+        "c": "17",
+        "d": "18",
+        "correct": "a"
+    },
+    {
+        "question": "Chlorine is in Group ______.",
+        "a": "17",
+        "b": "1",
+        "c": "2",
+        "d": "18",
+        "correct": "a"
+    },
+    {
+        "question": "Neon is in Group ______.",
+        "a": "18",
+        "b": "1",
+        "c": "2",
+        "d": "17",
+        "correct": "a"
+    },
+    {
+        "question": "Electronegativity ______ across a period.",
+        "a": "increases",
+        "b": "decreases",
+        "c": "stays the same",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Electronegativity ______ down a group.",
+        "a": "decreases",
+        "b": "increases",
+        "c": "stays the same",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Ionic compounds are formed between ______.",
+        "a": "metals and non-metals",
+        "b": "metals only",
+        "c": "non-metals only",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Covalent compounds are formed between ______.",
+        "a": "non-metals",
+        "b": "metals",
+        "c": "metals and non-metals",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Metallic bonding occurs in ______.",
+        "a": "metals",
+        "b": "non-metals",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Boyle's law is expressed as ______.",
+        "a": "P_1V_1 = P_2V_2",
+        "b": "V_1/T_1 = V_2/T_2",
+        "c": "PV = nRT",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Charles' law is expressed as ______.",
+        "a": "V_1/T_1 = V_2/T_2",
+        "b": "P_1V_1 = P_2V_2",
+        "c": "PV = nRT",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "The ideal gas constant is ______.",
+        "a": "R",
+        "b": "P",
+        "c": "V",
+        "d": "T",
+        "correct": "a"
+    },
+    {
+        "question": "A saturated solution ______ dissolve more solute.",
+        "a": "cannot",
+        "b": "can",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "An unsaturated solution ______ dissolve more solute.",
+        "a": "can",
+        "b": "cannot",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Solubility is the ______ of solute in a solvent.",
+        "a": "amount dissolved",
+        "b": "colour",
+        "c": "size",
+        "d": "shape",
+        "correct": "a"
+    },
+    {
+        "question": "The modern periodic table is arranged in order of increasing ______.",
+        "a": "atomic number",
+        "b": "mass number only",
+        "c": "number of neutrons only",
+        "d": "density",
+        "correct": "a"
+    },
+    {
+        "question": "Group 1 elements are ______.",
+        "a": "reactive",
+        "b": "unreactive",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Group 18 elements are ______.",
+        "a": "unreactive",
+        "b": "reactive",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Ionic bonds are formed by ______.",
+        "a": "transfer of electrons",
+        "b": "sharing",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Covalent bonds are formed by ______.",
+        "a": "sharing of electrons",
+        "b": "transfer",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Metallic bonds involve ______.",
+        "a": "delocalised electrons",
+        "b": "shared electrons",
+        "c": "transferred electrons",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Boyle's law relates ______.",
+        "a": "pressure and volume",
+        "b": "volume and temperature",
+        "c": "pressure and temperature",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Charles' law relates ______.",
+        "a": "volume and temperature",
+        "b": "pressure and volume",
+        "c": "pressure and temperature",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "The ideal gas equation relates ______.",
+        "a": "pressure, volume, temperature and moles",
+        "b": "only pressure",
+        "c": "only volume",
+        "d": "only temperature",
+        "correct": "a"
+    },
+    {
+        "type": "theory",
+        "question": "State Boyle's law and Charles' law.",
+        "answer": "Boyle's law — pressure is inversely proportional to volume at constant temperature (½); Charles' law — volume is directly proportional to temperature at constant pressure (½)."
+    },
+    {
+        "type": "theory",
+        "question": "Differentiate between ionic and covalent bonding.",
+        "answer": "Ionic — transfer of electrons between metals and non-metals (½); covalent — sharing of electrons between non-metals (½)."
+    },
+    {
+        "type": "theory",
+        "question": "List three types of solutions and give one example of each.",
+        "answer": "Solid (alloy), liquid (salt solution), gaseous (air) — ⅓ each."
+    },
+    {
+        "type": "caseStudy",
+        "question": "A student dissolves salt in water until no more salt dissolves.",
+        "answer": "· (a) What type of solution is formed? (½ mark) — Answer: A saturated solution. · (b) State two ways to dissolve more salt. (½ mark) — Answer: Heat the solution; add more water."
+    }
+],
         "Agriculture": [
-            {
-                "question": "Farm fencing is used to ______.",
-                "a": "protect the farm",
-                "b": "decorate the farm",
-                "c": "none",
-                "d": "only mark boundaries",
-                "correct": "a"
-            },
-            {
-                "question": "Types of fencing include ______.",
-                "a": "wire and wooden",
-                "b": "only wire",
-                "c": "only wooden",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Farm irrigation is the ______ supply of water to crops.",
-                "a": "artificial",
-                "b": "natural",
-                "c": "no",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Types of irrigation include ______.",
-                "a": "surface, sprinkler and drip",
-                "b": "only surface",
-                "c": "only sprinkler",
-                "d": "only drip",
-                "correct": "a"
-            },
-            {
-                "question": "Agricultural mechanization means the use of ______ in farming.",
-                "a": "machines",
-                "b": "hands",
-                "c": "animals",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Examples of farm machines include ______.",
-                "a": "tractors and harvesters",
-                "b": "only tractors",
-                "c": "only harvesters",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Farm power sources include ______.",
-                "a": "human, animal and mechanical",
-                "b": "only human",
-                "c": "only animal",
-                "d": "only mechanical",
-                "correct": "a"
-            },
-            {
-                "question": "Crop pests are organisms that ______ crops.",
-                "a": "damage",
-                "b": "help",
-                "c": "water",
-                "d": "grow",
-                "correct": "a"
-            },
-            {
-                "question": "Examples of crop pests include ______.",
-                "a": "insects and rodents",
-                "b": "only insects",
-                "c": "only rodents",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Pest control methods include ______.",
-                "a": "biological and chemical",
-                "b": "only biological",
-                "c": "only chemical",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Crop diseases are caused by ______.",
-                "a": "pathogens",
-                "b": "water",
-                "c": "air",
-                "d": "light",
-                "correct": "a"
-            },
-            {
-                "question": "Disease control methods include ______.",
-                "a": "resistant varieties and fungicides",
-                "b": "only resistant varieties",
-                "c": "only fungicides",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Pasture is ______ for livestock.",
-                "a": "grass",
-                "b": "water",
-                "c": "air",
-                "d": "light",
-                "correct": "a"
-            },
-            {
-                "question": "Forage crops are grown for ______.",
-                "a": "livestock feed",
-                "b": "human food only",
-                "c": "decoration",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Rangeland management involves ______.",
-                "a": "controlling grazing",
-                "b": "only planting grass",
-                "c": "only watering",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Rangeland is a ______ area.",
-                "a": "grazing",
-                "b": "farming",
-                "c": "fishing",
-                "d": "mining",
-                "correct": "a"
-            },
-            {
-                "question": "Fencing helps to ______.",
-                "a": "keep animals in or out",
-                "b": "decorate only",
-                "c": "none",
-                "d": "only mark boundaries",
-                "correct": "a"
-            },
-            {
-                "question": "Irrigation helps crops during ______.",
-                "a": "dry season",
-                "b": "rainy season only",
-                "c": "none",
-                "d": "only winter",
-                "correct": "a"
-            },
-            {
-                "question": "Mechanization helps to ______.",
-                "a": "increase farm output",
-                "b": "reduce output",
-                "c": "none",
-                "d": "only reduce labour",
-                "correct": "a"
-            },
-            {
-                "question": "Farm power sources include ______.",
-                "a": "human, animal and mechanical",
-                "b": "only human",
-                "c": "only animal",
-                "d": "only mechanical",
-                "correct": "a"
-            },
-            {
-                "question": "Pests damage crops by ______.",
-                "a": "eating them",
-                "b": "watering them",
-                "c": "growing them",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Pest control can be ______.",
-                "a": "biological or chemical",
-                "b": "only biological",
-                "c": "only chemical",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Crop diseases reduce ______.",
-                "a": "yield",
-                "b": "water",
-                "c": "air",
-                "d": "light",
-                "correct": "a"
-            },
-            {
-                "question": "Disease control includes ______.",
-                "a": "resistant varieties and fungicides",
-                "b": "only resistant varieties",
-                "c": "only fungicides",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Pasture is important for ______.",
-                "a": "livestock",
-                "b": "crops only",
-                "c": "none",
-                "d": "only decoration",
-                "correct": "a"
-            },
-            {
-                "question": "Forage crops include ______.",
-                "a": "grasses and legumes",
-                "b": "only grasses",
-                "c": "only legumes",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Rangeland management ensures ______.",
-                "a": "sustainable grazing",
-                "b": "overgrazing",
-                "c": "none",
-                "d": "only watering",
-                "correct": "a"
-            },
-            {
-                "question": "Fencing protects crops from ______.",
-                "a": "animals",
-                "b": "water",
-                "c": "air",
-                "d": "light",
-                "correct": "a"
-            },
-            {
-                "question": "Irrigation is important during ______.",
-                "a": "dry season",
-                "b": "rainy season only",
-                "c": "none",
-                "d": "only winter",
-                "correct": "a"
-            },
-            {
-                "question": "Mechanization reduces ______.",
-                "a": "labour",
-                "b": "output",
-                "c": "none",
-                "d": "only cost",
-                "correct": "a"
-            },
-            {
-                "question": "Farm power sources include ______.",
-                "a": "human, animal and mechanical",
-                "b": "only human",
-                "c": "only animal",
-                "d": "only mechanical",
-                "correct": "a"
-            },
-            {
-                "question": "Pests include ______.",
-                "a": "insects and rodents",
-                "b": "only insects",
-                "c": "only rodents",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Pest control methods include ______.",
-                "a": "biological and chemical",
-                "b": "only biological",
-                "c": "only chemical",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Crop diseases are caused by ______.",
-                "a": "pathogens",
-                "b": "water",
-                "c": "air",
-                "d": "light",
-                "correct": "a"
-            },
-            {
-                "question": "Disease control includes ______.",
-                "a": "resistant varieties and fungicides",
-                "b": "only resistant varieties",
-                "c": "only fungicides",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Pasture is ______ for livestock.",
-                "a": "grass",
-                "b": "water",
-                "c": "air",
-                "d": "light",
-                "correct": "a"
-            },
-            {
-                "question": "Forage crops are grown for ______.",
-                "a": "livestock feed",
-                "b": "human food only",
-                "c": "decoration",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Rangeland management involves ______.",
-                "a": "controlling grazing",
-                "b": "only planting grass",
-                "c": "only watering",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Fencing helps to ______.",
-                "a": "keep animals in or out",
-                "b": "decorate only",
-                "c": "none",
-                "d": "only mark boundaries",
-                "correct": "a"
-            },
-            {
-                "question": "Irrigation helps crops during ______.",
-                "a": "dry season",
-                "b": "rainy season only",
-                "c": "none",
-                "d": "only winter",
-                "correct": "a"
-            },
-            {
-                "question": "Mechanization helps to ______.",
-                "a": "increase farm output",
-                "b": "reduce output",
-                "c": "none",
-                "d": "only reduce labour",
-                "correct": "a"
-            },
-            {
-                "question": "Farm power sources include ______.",
-                "a": "human, animal and mechanical",
-                "b": "only human",
-                "c": "only animal",
-                "d": "only mechanical",
-                "correct": "a"
-            },
-            {
-                "question": "Pests damage crops by ______.",
-                "a": "eating them",
-                "b": "watering them",
-                "c": "growing them",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Pest control can be ______.",
-                "a": "biological or chemical",
-                "b": "only biological",
-                "c": "only chemical",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Crop diseases reduce ______.",
-                "a": "yield",
-                "b": "water",
-                "c": "air",
-                "d": "light",
-                "correct": "a"
-            },
-            {
-                "question": "Disease control includes ______.",
-                "a": "resistant varieties and fungicides",
-                "b": "only resistant varieties",
-                "c": "only fungicides",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "type": "theory",
-                "question": "Define agricultural mechanization and state three examples of farm machines.",
-                "answer": "Mechanization is the use of machines in farming (½); examples — tractor, harvester, plough (½)."
-            },
-            {
-                "type": "theory",
-                "question": "List five crop pests and state one control method for each.",
-                "answer": "Insects (insecticides), rodents (traps), birds (scarecrows), weeds (herbicides), nematodes (crop rotation) — ⅕ each."
-            },
-            {
-                "type": "theory",
-                "question": "Explain the difference between pasture and forage crops.",
-                "answer": "Pasture — grass for grazing (½); forage — crops grown for livestock feed (½)."
-            },
-            {
-                "type": "caseStudy",
-                "question": "A farmer notices that insects are destroying his maize farm.",
-                "answer": "· (a) What are these organisms called? (½ mark) — Answer: Crop pests. · (b) Suggest two control methods. (½ mark) — Answer: Use insecticides; biological control (natural enemies)."
-            }
-        ],
+    {
+        "question": "Farm fencing is used to ______.",
+        "a": "protect the farm",
+        "b": "decorate the farm",
+        "c": "none",
+        "d": "only mark boundaries",
+        "correct": "a"
+    },
+    {
+        "question": "Types of fencing include ______.",
+        "a": "wire and wooden",
+        "b": "only wire",
+        "c": "only wooden",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Farm irrigation is the ______ supply of water to crops.",
+        "a": "artificial",
+        "b": "natural",
+        "c": "no",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Types of irrigation include ______.",
+        "a": "surface, sprinkler and drip",
+        "b": "only surface",
+        "c": "only sprinkler",
+        "d": "only drip",
+        "correct": "a"
+    },
+    {
+        "question": "Agricultural mechanization means the use of ______ in farming.",
+        "a": "machines",
+        "b": "hands",
+        "c": "animals",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Examples of farm machines include ______.",
+        "a": "tractors and harvesters",
+        "b": "only tractors",
+        "c": "only harvesters",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Farm power sources include ______.",
+        "a": "human, animal and mechanical",
+        "b": "only human",
+        "c": "only animal",
+        "d": "only mechanical",
+        "correct": "a"
+    },
+    {
+        "question": "Crop pests are organisms that ______ crops.",
+        "a": "damage",
+        "b": "help",
+        "c": "water",
+        "d": "grow",
+        "correct": "a"
+    },
+    {
+        "question": "Examples of crop pests include ______.",
+        "a": "insects and rodents",
+        "b": "only insects",
+        "c": "only rodents",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Pest control methods include ______.",
+        "a": "biological and chemical",
+        "b": "only biological",
+        "c": "only chemical",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Crop diseases are caused by ______.",
+        "a": "pathogens",
+        "b": "water",
+        "c": "air",
+        "d": "light",
+        "correct": "a"
+    },
+    {
+        "question": "Disease control methods include ______.",
+        "a": "resistant varieties and fungicides",
+        "b": "only resistant varieties",
+        "c": "only fungicides",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Pasture is ______ for livestock.",
+        "a": "grass",
+        "b": "water",
+        "c": "air",
+        "d": "light",
+        "correct": "a"
+    },
+    {
+        "question": "Forage crops are grown for ______.",
+        "a": "livestock feed",
+        "b": "human food only",
+        "c": "decoration",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Rangeland management involves ______.",
+        "a": "controlling grazing",
+        "b": "only planting grass",
+        "c": "only watering",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Rangeland is a ______ area.",
+        "a": "grazing",
+        "b": "farming",
+        "c": "fishing",
+        "d": "mining",
+        "correct": "a"
+    },
+    {
+        "question": "Fencing helps to ______.",
+        "a": "keep animals in or out",
+        "b": "decorate only",
+        "c": "none",
+        "d": "only mark boundaries",
+        "correct": "a"
+    },
+    {
+        "question": "Irrigation helps crops during ______.",
+        "a": "dry season",
+        "b": "rainy season only",
+        "c": "none",
+        "d": "only winter",
+        "correct": "a"
+    },
+    {
+        "question": "Mechanization helps to ______.",
+        "a": "increase farm output",
+        "b": "reduce output",
+        "c": "none",
+        "d": "only reduce labour",
+        "correct": "a"
+    },
+    {
+        "question": "A tractor is an example of a ______.",
+        "a": "farm machine",
+        "b": "crop disease",
+        "c": "soil type",
+        "d": "livestock breed",
+        "correct": "a"
+    },
+    {
+        "question": "Pests damage crops by ______.",
+        "a": "eating them",
+        "b": "watering them",
+        "c": "growing them",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Pest control can be ______.",
+        "a": "biological or chemical",
+        "b": "only biological",
+        "c": "only chemical",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Crop diseases reduce ______.",
+        "a": "yield",
+        "b": "water",
+        "c": "air",
+        "d": "light",
+        "correct": "a"
+    },
+    {
+        "question": "Disease control includes ______.",
+        "a": "resistant varieties and fungicides",
+        "b": "only resistant varieties",
+        "c": "only fungicides",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Pasture is important for ______.",
+        "a": "livestock",
+        "b": "crops only",
+        "c": "none",
+        "d": "only decoration",
+        "correct": "a"
+    },
+    {
+        "question": "Forage crops include ______.",
+        "a": "grasses and legumes",
+        "b": "only grasses",
+        "c": "only legumes",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Rangeland management ensures ______.",
+        "a": "sustainable grazing",
+        "b": "overgrazing",
+        "c": "none",
+        "d": "only watering",
+        "correct": "a"
+    },
+    {
+        "question": "Fencing protects crops from ______.",
+        "a": "animals",
+        "b": "water",
+        "c": "air",
+        "d": "light",
+        "correct": "a"
+    },
+    {
+        "question": "Irrigation is important during ______.",
+        "a": "dry season",
+        "b": "rainy season only",
+        "c": "none",
+        "d": "only winter",
+        "correct": "a"
+    },
+    {
+        "question": "Mechanization reduces ______.",
+        "a": "labour",
+        "b": "output",
+        "c": "none",
+        "d": "only cost",
+        "correct": "a"
+    },
+    {
+        "question": "One advantage of agricultural mechanization is that it ______.",
+        "a": "increases manual labour",
+        "b": "saves time and increases farm efficiency",
+        "c": "prevents all crop diseases",
+        "d": "removes the need for farm planning",
+        "correct": "b"
+    },
+    {
+        "question": "Pests include ______.",
+        "a": "insects and rodents",
+        "b": "only insects",
+        "c": "only rodents",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A plough is mainly used for ______.",
+        "a": "harvesting fruits",
+        "b": "turning and loosening the soil",
+        "c": "spraying chemicals",
+        "d": "milking animals",
+        "correct": "b"
+    },
+    {
+        "question": "A harrow is commonly used to ______.",
+        "a": "break soil clods and prepare a fine seedbed",
+        "b": "transport harvested crops by air",
+        "c": "vaccinate livestock",
+        "d": "measure rainfall",
+        "correct": "a"
+    },
+    {
+        "question": "Which of these is a source of mechanical farm power?",
+        "a": "Oxen",
+        "b": "Tractor engine",
+        "c": "Human muscles",
+        "d": "Wind alone",
+        "correct": "b"
+    },
+    {
+        "question": "Animal power on a farm may be provided by ______.",
+        "a": "bullocks",
+        "b": "earthworms",
+        "c": "butterflies",
+        "d": "snails",
+        "correct": "a"
+    },
+    {
+        "question": "The use of machines for farm operations is known as ______.",
+        "a": "irrigation",
+        "b": "mechanization",
+        "c": "pollination",
+        "d": "germination",
+        "correct": "b"
+    },
+    {
+        "question": "A common field pest of maize is the ______.",
+        "a": "maize stem borer",
+        "b": "earthworm",
+        "c": "honeybee",
+        "d": "silkworm",
+        "correct": "a"
+    },
+    {
+        "question": "Aphids damage crops mainly by ______.",
+        "a": "sucking sap from plant tissues",
+        "b": "improving soil fertility",
+        "c": "pollinating every crop",
+        "d": "loosening hard soil",
+        "correct": "a"
+    },
+    {
+        "question": "A cultural method of pest control is ______.",
+        "a": "crop rotation",
+        "b": "using only a tractor",
+        "c": "building a storage shed",
+        "d": "irrigating at night",
+        "correct": "a"
+    },
+    {
+        "question": "Biological pest control involves using ______.",
+        "a": "natural enemies of pests",
+        "b": "only chemical fertilizers",
+        "c": "farm buildings",
+        "d": "harvesting machines",
+        "correct": "a"
+    },
+    {
+        "question": "A pesticide should be used according to ______.",
+        "a": "guesswork",
+        "b": "label instructions and safety precautions",
+        "c": "the colour of its container only",
+        "d": "advice from untrained children",
+        "correct": "b"
+    },
+    {
+        "question": "A fungal disease of crops is ______.",
+        "a": "rust",
+        "b": "maize weevil",
+        "c": "grasshopper attack",
+        "d": "rodent damage",
+        "correct": "a"
+    },
+    {
+        "question": "Crop rotation can help to reduce ______.",
+        "a": "the build-up of some pests and diseases",
+        "b": "the need for sunlight",
+        "c": "the amount of rainfall",
+        "d": "the number of farm workers",
+        "correct": "a"
+    },
+    {
+        "question": "Pasture is land covered with grasses and legumes used for ______.",
+        "a": "grazing livestock",
+        "b": "building roads",
+        "c": "storing machinery",
+        "d": "growing only timber",
+        "correct": "a"
+    },
+    {
+        "question": "A good pasture grass should be ______.",
+        "a": "palatable and nutritious to livestock",
+        "b": "poisonous to animals",
+        "c": "difficult to establish",
+        "d": "unable to regrow after grazing",
+        "correct": "a"
+    },
+    {
+        "type": "theory",
+        "question": "Define agricultural mechanization and state three examples of farm machines.",
+        "answer": "Mechanization is the use of machines in farming (½); examples — tractor, harvester, plough (½)."
+    },
+    {
+        "type": "theory",
+        "question": "List five crop pests and state one control method for each.",
+        "answer": "Insects (insecticides), rodents (traps), birds (scarecrows), weeds (herbicides), nematodes (crop rotation) — ⅕ each."
+    },
+    {
+        "type": "theory",
+        "question": "Explain the difference between pasture and forage crops.",
+        "answer": "Pasture — grass for grazing (½); forage — crops grown for livestock feed (½)."
+    },
+    {
+        "type": "caseStudy",
+        "question": "A farmer notices that insects are destroying his maize farm.",
+        "answer": "· (a) What are these organisms called? (½ mark) — Answer: Crop pests. · (b) Suggest two control methods. (½ mark) — Answer: Use insecticides; biological control (natural enemies)."
+    }
+],
         "Further Maths": [
             {
                 "question": "A function is a ______ between two sets.",
@@ -8512,442 +8584,400 @@ const sssQuestionBank = {
         }
     ],
         "CRS": [
-            {
-                "question": "The division of Israel occurred after the reign of ______.",
-                "a": "Solomon",
-                "b": "David",
-                "c": "Saul",
-                "d": "Moses",
-                "correct": "a"
-            },
-            {
-                "question": "The kingdom divided into ______.",
-                "a": "Israel and Judah",
-                "b": "Egypt and Canaan",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Rehoboam was the son of ______.",
-                "a": "Solomon",
-                "b": "David",
-                "c": "Saul",
-                "d": "Moses",
-                "correct": "a"
-            },
-            {
-                "question": "Jeroboam led the ______ tribes.",
-                "a": "northern",
-                "b": "southern",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Rehoboam ruled the ______ tribes.",
-                "a": "southern",
-                "b": "northern",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "The division was caused by ______.",
-                "a": "Rehoboam's harshness",
-                "b": "war",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elijah was a ______.",
-                "a": "prophet",
-                "b": "king",
-                "c": "priest",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Elijah confronted the prophets of ______.",
-                "a": "Baal",
-                "b": "God",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elijah's contest was on Mount ______.",
-                "a": "Carmel",
-                "b": "Sinai",
-                "c": "Zion",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "God answered Elijah with ______.",
-                "a": "fire",
-                "b": "rain",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elisha was Elijah's ______.",
-                "a": "successor",
-                "b": "brother",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elisha performed ______.",
-                "a": "miracles",
-                "b": "wars",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Prophets were ______ of God.",
-                "a": "messengers",
-                "b": "kings",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Prophets delivered God's ______.",
-                "a": "messages",
-                "b": "laws only",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Rehoboam was the son of ______.",
-                "a": "Solomon",
-                "b": "David",
-                "c": "Saul",
-                "d": "Moses",
-                "correct": "a"
-            },
-            {
-                "question": "Jeroboam led the ______ tribes.",
-                "a": "northern",
-                "b": "southern",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Rehoboam ruled the ______ tribes.",
-                "a": "southern",
-                "b": "northern",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "The division was caused by ______.",
-                "a": "Rehoboam's harshness",
-                "b": "war",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elijah was a ______.",
-                "a": "prophet",
-                "b": "king",
-                "c": "priest",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Elijah confronted the prophets of ______.",
-                "a": "Baal",
-                "b": "God",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elijah's contest was on Mount ______.",
-                "a": "Carmel",
-                "b": "Sinai",
-                "c": "Zion",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "God answered Elijah with ______.",
-                "a": "fire",
-                "b": "rain",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elisha was Elijah's ______.",
-                "a": "successor",
-                "b": "brother",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elisha performed ______.",
-                "a": "miracles",
-                "b": "wars",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Prophets were ______ of God.",
-                "a": "messengers",
-                "b": "kings",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Prophets delivered God's ______.",
-                "a": "messages",
-                "b": "laws only",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "The division of Israel occurred after ______.",
-                "a": "Solomon",
-                "b": "David",
-                "c": "Saul",
-                "d": "Moses",
-                "correct": "a"
-            },
-            {
-                "question": "The kingdom divided into ______.",
-                "a": "Israel and Judah",
-                "b": "Egypt and Canaan",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Rehoboam was the son of ______.",
-                "a": "Solomon",
-                "b": "David",
-                "c": "Saul",
-                "d": "Moses",
-                "correct": "a"
-            },
-            {
-                "question": "Jeroboam led the ______ tribes.",
-                "a": "northern",
-                "b": "southern",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Rehoboam ruled the ______ tribes.",
-                "a": "southern",
-                "b": "northern",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "The division was caused by ______.",
-                "a": "Rehoboam's harshness",
-                "b": "war",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elijah was a ______.",
-                "a": "prophet",
-                "b": "king",
-                "c": "priest",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Elijah confronted the prophets of ______.",
-                "a": "Baal",
-                "b": "God",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elijah's contest was on Mount ______.",
-                "a": "Carmel",
-                "b": "Sinai",
-                "c": "Zion",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "God answered Elijah with ______.",
-                "a": "fire",
-                "b": "rain",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elisha was Elijah's ______.",
-                "a": "successor",
-                "b": "brother",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elisha performed ______.",
-                "a": "miracles",
-                "b": "wars",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Prophets were ______ of God.",
-                "a": "messengers",
-                "b": "kings",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Prophets delivered God's ______.",
-                "a": "messages",
-                "b": "laws only",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Rehoboam was the son of ______.",
-                "a": "Solomon",
-                "b": "David",
-                "c": "Saul",
-                "d": "Moses",
-                "correct": "a"
-            },
-            {
-                "question": "Jeroboam led the ______ tribes.",
-                "a": "northern",
-                "b": "southern",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Rehoboam ruled the ______ tribes.",
-                "a": "southern",
-                "b": "northern",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "The division was caused by ______.",
-                "a": "Rehoboam's harshness",
-                "b": "war",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "question": "Elijah was a ______.",
-                "a": "prophet",
-                "b": "king",
-                "c": "priest",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Elijah confronted the prophets of ______.",
-                "a": "Baal",
-                "b": "God",
-                "c": "none",
-                "d": "both",
-                "correct": "a"
-            },
-            {
-                "type": "theory",
-                "question": "Narrate the division of Israel under Rehoboam and Jeroboam.",
-                "answer": "After Solomon, Rehoboam's harshness caused the northern tribes under Jeroboam to break away, forming Israel (North) and Judah (South) (1 mark)."
-            },
-            {
-                "type": "theory",
-                "question": "Describe Elijah's contest with the prophets of Baal on Mount Carmel.",
-                "answer": "Elijah challenged 450 prophets of Baal; God answered with fire, proving He is the true God (1 mark)."
-            },
-            {
-                "type": "theory",
-                "question": "List five prophets and state one message of each.",
-                "answer": "Elijah (turn to God), Elisha (God's power), Isaiah (repentance), Jeremiah (judgment), Amos (justice) — ⅕ each."
-            },
-            {
-                "type": "caseStudy",
-                "question": "A leader rules harshly and the people revolt.",
-                "answer": "· (a) Which biblical king does this remind you of? (½ mark) — Answer: Rehoboam. · (b) What lesson can leaders learn from this? (½ mark) — Answer: Leaders should listen to the people and rule with fairness."
-            }
-        ],
-        "Literature": [
-{
-                "question": "Literature is the ______ expression of ideas.",
-                "a": "artistic",
-                "b": "scientific",
-                "c": "mathematical",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The forms of literature include ______.",
-                "a": "prose, drama and poetry",
-                "b": "only prose",
-                "c": "only drama",
-                "d": "only poetry",
-                "correct": "a"
-            },
-            {
-                "question": "Prose is written in ______ form.",
-                "a": "paragraph",
-                "b": "verse",
-                "c": "dialogue",
-                "d": "song",
-                "correct": "a"
-            },
-            {
-                "question": "Drama is written to be ______.",
-                "a": "performed",
-                "b": "read only",
-                "c": "sung",
-                "d": "painted",
-                "correct": "a"
-            },
-            {
-                "question": "Poetry is written in ______.",
-                "a": "verse",
-                "b": "paragraph",
-                "c": "dialogue",
-                "d": "song",
-                "correct": "a"
-            },
-            {
-                "question": "Elements of prose include ______.",
-                "a": "plot, character, setting and theme",
-                "b": "only plot",
-                "c": "only character",
-                "d": "only setting",
+    {
+        "question": "The division of Israel occurred after the reign of ______.",
+        "a": "Solomon",
+        "b": "David",
+        "c": "Saul",
+        "d": "Moses",
+        "correct": "a"
+    },
+    {
+        "question": "The kingdom divided into ______.",
+        "a": "Israel and Judah",
+        "b": "Egypt and Canaan",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Rehoboam was the son of ______.",
+        "a": "Solomon",
+        "b": "David",
+        "c": "Saul",
+        "d": "Moses",
+        "correct": "a"
+    },
+    {
+        "question": "Jeroboam led the ______ tribes.",
+        "a": "northern",
+        "b": "southern",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Rehoboam ruled the ______ tribes.",
+        "a": "southern",
+        "b": "northern",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "The division was caused by ______.",
+        "a": "Rehoboam's harshness",
+        "b": "war",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah was a ______.",
+        "a": "prophet",
+        "b": "king",
+        "c": "priest",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah confronted the prophets of ______.",
+        "a": "Baal",
+        "b": "God",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah's contest was on Mount ______.",
+        "a": "Carmel",
+        "b": "Sinai",
+        "c": "Zion",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "God answered Elijah with ______.",
+        "a": "fire",
+        "b": "rain",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elisha was Elijah's ______.",
+        "a": "successor",
+        "b": "brother",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elisha performed ______.",
+        "a": "miracles",
+        "b": "wars",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Prophets were ______ of God.",
+        "a": "messengers",
+        "b": "kings",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Prophets delivered God's ______.",
+        "a": "messages",
+        "b": "laws only",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Rehoboam was the son of ______.",
+        "a": "Solomon",
+        "b": "David",
+        "c": "Saul",
+        "d": "Moses",
+        "correct": "a"
+    },
+    {
+        "question": "Jeroboam led the ______ tribes.",
+        "a": "northern",
+        "b": "southern",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Rehoboam ruled the ______ tribes.",
+        "a": "southern",
+        "b": "northern",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "The division was caused by ______.",
+        "a": "Rehoboam's harshness",
+        "b": "war",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah was a ______.",
+        "a": "prophet",
+        "b": "king",
+        "c": "priest",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah confronted the prophets of ______.",
+        "a": "Baal",
+        "b": "God",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah's contest was on Mount ______.",
+        "a": "Carmel",
+        "b": "Sinai",
+        "c": "Zion",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "God answered Elijah with ______.",
+        "a": "fire",
+        "b": "rain",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elisha was Elijah's ______.",
+        "a": "successor",
+        "b": "brother",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elisha performed ______.",
+        "a": "miracles",
+        "b": "wars",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Prophets were ______ of God.",
+        "a": "messengers",
+        "b": "kings",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Prophets delivered God's ______.",
+        "a": "messages",
+        "b": "laws only",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "The division of Israel occurred after ______.",
+        "a": "Solomon",
+        "b": "David",
+        "c": "Saul",
+        "d": "Moses",
+        "correct": "a"
+    },
+    {
+        "question": "The kingdom divided into ______.",
+        "a": "Israel and Judah",
+        "b": "Egypt and Canaan",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Rehoboam was the son of ______.",
+        "a": "Solomon",
+        "b": "David",
+        "c": "Saul",
+        "d": "Moses",
+        "correct": "a"
+    },
+    {
+        "question": "Jeroboam led the ______ tribes.",
+        "a": "northern",
+        "b": "southern",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Rehoboam ruled the ______ tribes.",
+        "a": "southern",
+        "b": "northern",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "The division was caused by ______.",
+        "a": "Rehoboam's harshness",
+        "b": "war",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah was a ______.",
+        "a": "prophet",
+        "b": "king",
+        "c": "priest",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah confronted the prophets of ______.",
+        "a": "Baal",
+        "b": "God",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah's contest was on Mount ______.",
+        "a": "Carmel",
+        "b": "Sinai",
+        "c": "Zion",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "God answered Elijah with ______.",
+        "a": "fire",
+        "b": "rain",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elisha was Elijah's ______.",
+        "a": "successor",
+        "b": "brother",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elisha performed ______.",
+        "a": "miracles",
+        "b": "wars",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Prophets were ______ of God.",
+        "a": "messengers",
+        "b": "kings",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Prophets delivered God's ______.",
+        "a": "messages",
+        "b": "laws only",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Rehoboam was the son of ______.",
+        "a": "Solomon",
+        "b": "David",
+        "c": "Saul",
+        "d": "Moses",
+        "correct": "a"
+    },
+    {
+        "question": "Jeroboam led the ______ tribes.",
+        "a": "northern",
+        "b": "southern",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Rehoboam ruled the ______ tribes.",
+        "a": "southern",
+        "b": "northern",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "The division was caused by ______.",
+        "a": "Rehoboam's harshness",
+        "b": "war",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah was a ______.",
+        "a": "prophet",
+        "b": "king",
+        "c": "priest",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Elijah confronted the prophets of ______.",
+        "a": "Baal",
+        "b": "God",
+        "c": "none",
+        "d": "both",
+        "correct": "a"
+    },
+    {
+        "type": "theory",
+        "question": "Narrate the call of Samuel (1 Samuel 3) and state three lessons Christians can learn from his response to God's call.",
+        "answer": "Samuel heard God calling him at night while serving under Eli. At first he thought Eli was calling, but Eli instructed him to answer the Lord. Samuel responded, 'Speak, for your servant is listening.' God revealed His message to Samuel, who faithfully delivered it. Lessons: listen to God; obey promptly; be humble and willing to serve; speak God's truth faithfully."
+    },
+    {
+        "type": "theory",
+        "question": "Discuss the call of Elijah and Elisha as prophets of God.",
+        "answer": "Elijah was called to proclaim God's word to Israel, confront idolatry and challenge King Ahab and the prophets of Baal. God later directed Elijah to anoint Elisha as his successor. Elisha was ploughing with oxen when Elijah placed his mantle on him. Elisha left his former occupation, followed Elijah and later received his prophetic mantle. Key points: divine initiative, obedience, commitment, succession and faithful service."
+    },
+    {
+        "type": "theory",
+        "question": "Examine the kingship of Saul in Israel. State three reasons for his rejection by God and three lessons for leaders today.",
+        "answer": "Saul was Israel's first king, anointed by Samuel. Reasons for rejection include offering the sacrifice without waiting for Samuel, disobeying God's command concerning the Amalekites, and acting in pride/self-will rather than obeying God. Lessons: leaders must obey God and lawful authority, remain humble, and accept responsibility for their actions."
+    },
+    {
+        "type": "theory",
+        "question": "Discuss the reign of David as king of Israel, highlighting three of his achievements and two of his weaknesses.",
+        "answer": "Achievements: united the tribes of Israel; established Jerusalem as the political/religious centre; expanded and secured Israel's territory; showed leadership and composed psalms (any three). Weaknesses: committed adultery with Bathsheba and arranged Uriah's death; showed poor judgement in family matters (any two)."
+    },
+    {
+        "type": "caseStudy",
+        "question": "A leader rules harshly and the people revolt.",
+        "answer": "· (a) Which biblical king does this remind you of? (½ mark) — Answer: Rehoboam. · (b) What lesson can leaders learn from this? (½ mark) — Answer: Leaders should listen to the people and rule with fairness."
+    }
+]                "d": "only setting",
                 "correct": "a"
             },
             {
@@ -9292,761 +9322,785 @@ const sssQuestionBank = {
             }
         ],
         "Marketing": [
-            {
-                "question": "Marketing is the ______ of goods and services to consumers.",
-                "a": "distribution and promotion",
-                "b": "production only",
-                "c": "consumption only",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The scope of marketing includes ______.",
-                "a": "product, price, place and promotion",
-                "b": "only product",
-                "c": "only price",
-                "d": "only place",
-                "correct": "a"
-            },
-            {
-                "question": "Functions of marketing include ______.",
-                "a": "buying, selling and transporting",
-                "b": "only buying",
-                "c": "only selling",
-                "d": "only transporting",
-                "correct": "a"
-            },
-            {
-                "question": "A market is a place where ______ meet.",
-                "a": "buyers and sellers",
-                "b": "only buyers",
-                "c": "only sellers",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Types of markets include ______.",
-                "a": "local, national and international",
-                "b": "only local",
-                "c": "only national",
-                "d": "only international",
-                "correct": "a"
-            },
-            {
-                "question": "The marketing mix consists of ______.",
-                "a": "product, price, place and promotion",
-                "b": "only product",
-                "c": "only price",
-                "d": "only place",
-                "correct": "a"
-            },
-            {
-                "question": "Product refers to ______.",
-                "a": "goods or services offered for sale",
-                "b": "only goods",
-                "c": "only services",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Price is the ______ of a product.",
-                "a": "amount charged",
-                "b": "colour",
-                "c": "size",
-                "d": "shape",
-                "correct": "a"
-            },
-            {
-                "question": "Place refers to ______.",
-                "a": "where the product is sold",
-                "b": "the colour",
-                "c": "the size",
-                "d": "the shape",
-                "correct": "a"
-            },
-            {
-                "question": "Promotion refers to ______.",
-                "a": "activities to increase sales",
-                "b": "reducing price only",
-                "c": "none",
-                "d": "only advertising",
-                "correct": "a"
-            },
-            {
-                "question": "Consumer behaviour is the study of ______.",
-                "a": "how consumers buy",
-                "b": "only what consumers buy",
-                "c": "only when they buy",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising is a form of ______.",
-                "a": "promotion",
-                "b": "production",
-                "c": "consumption",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Sales promotion includes ______.",
-                "a": "discounts and coupons",
-                "b": "only discounts",
-                "c": "only coupons",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising helps to ______.",
-                "a": "create awareness",
-                "b": "hide products",
-                "c": "destroy products",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A market can be ______.",
-                "a": "physical or virtual",
-                "b": "only physical",
-                "c": "only virtual",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing helps to ______.",
-                "a": "satisfy consumer needs",
-                "b": "cause division",
-                "c": "fight",
-                "d": "steal",
-                "correct": "a"
-            },
-            {
-                "question": "The four Ps of marketing are ______.",
-                "a": "product, price, place, promotion",
-                "b": "people, product, price, place",
-                "c": "none",
-                "d": "only product",
-                "correct": "a"
-            },
-            {
-                "question": "A product can be ______.",
-                "a": "tangible or intangible",
-                "b": "only tangible",
-                "c": "only intangible",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Price affects ______.",
-                "a": "demand",
-                "b": "colour",
-                "c": "size",
-                "d": "shape",
-                "correct": "a"
-            },
-            {
-                "question": "Promotion includes ______.",
-                "a": "advertising, sales promotion and public relations",
-                "b": "only advertising",
-                "c": "only sales promotion",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Consumer behaviour is influenced by ______.",
-                "a": "income, culture and needs",
-                "b": "only income",
-                "c": "only culture",
-                "d": "only needs",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising is done through ______.",
-                "a": "radio, TV and newspapers",
-                "b": "only radio",
-                "c": "only TV",
-                "d": "only newspapers",
-                "correct": "a"
-            },
-            {
-                "question": "Sales promotion aims to ______.",
-                "a": "increase sales",
-                "b": "reduce sales",
-                "c": "none",
-                "d": "only reduce price",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing research helps to ______.",
-                "a": "understand consumers",
-                "b": "fight",
-                "c": "steal",
-                "d": "litter",
-                "correct": "a"
-            },
-            {
-                "question": "A market can be classified by ______.",
-                "a": "size and location",
-                "b": "only size",
-                "c": "only location",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing is important because it ______.",
-                "a": "creates employment",
-                "b": "causes division",
-                "c": "causes war",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A product's price should cover ______.",
-                "a": "cost and profit",
-                "b": "only cost",
-                "c": "only profit",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Place (distribution) ensures ______.",
-                "a": "products reach consumers",
-                "b": "products are hidden",
-                "c": "none",
-                "d": "only storage",
-                "correct": "a"
-            },
-            {
-                "question": "Promotion informs consumers about ______.",
-                "a": "products",
-                "b": "only prices",
-                "c": "only places",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Consumer behaviour includes ______.",
-                "a": "buying decisions",
-                "b": "only buying",
-                "c": "only selling",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising can be ______.",
-                "a": "informative or persuasive",
-                "b": "only informative",
-                "c": "only persuasive",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Sales promotion can be directed at ______.",
-                "a": "consumers and traders",
-                "b": "only consumers",
-                "c": "only traders",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing helps in ______.",
-                "a": "wealth creation",
-                "b": "division",
-                "c": "war",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A market with many sellers is ______.",
-                "a": "competitive",
-                "b": "monopoly",
-                "c": "none",
-                "d": "only local",
-                "correct": "a"
-            },
-            {
-                "question": "A market with one seller is ______.",
-                "a": "monopoly",
-                "b": "competitive",
-                "c": "none",
-                "d": "only local",
-                "correct": "a"
-            },
-            {
-                "question": "Consumer needs are ______.",
-                "a": "wants backed by ability to pay",
-                "b": "only wants",
-                "c": "only needs",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing mix elements are ______.",
-                "a": "controllable variables",
-                "b": "uncontrollable",
-                "c": "none",
-                "d": "only price",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising is paid for by ______.",
-                "a": "the advertiser",
-                "b": "consumers",
-                "c": "government only",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Sales promotion is ______.",
-                "a": "short-term incentives",
-                "b": "long-term",
-                "c": "none",
-                "d": "only advertising",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing research collects ______.",
-                "a": "data on consumers",
-                "b": "only prices",
-                "c": "only products",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A product's life cycle includes ______.",
-                "a": "introduction, growth, maturity and decline",
-                "b": "only introduction",
-                "c": "only growth",
-                "d": "only maturity",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing is a ______ activity.",
-                "a": "business",
-                "b": "social only",
-                "c": "none",
-                "d": "only government",
-                "correct": "a"
-            },
-            {
-                "question": "A brand is a ______.",
-                "a": "name or symbol of a product",
-                "b": "only name",
-                "c": "only symbol",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Packaging protects ______.",
-                "a": "products",
-                "b": "only consumers",
-                "c": "only sellers",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Marketing helps to ______.",
-                "a": "satisfy consumer needs profitably",
-                "b": "cause division",
-                "c": "fight",
-                "d": "steal",
-                "correct": "a"
-            },
-            {
-                "question": "Advertising should be ______.",
-                "a": "truthful",
-                "b": "false",
-                "c": "misleading",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "type": "theory",
-                "question": "Define marketing and state its scope.",
-                "answer": "Marketing is the distribution and promotion of goods/services to consumers (½); scope — product, price, place, promotion (½)."
-            },
-            {
-                "type": "theory",
-                "question": "List five functions of marketing.",
-                "answer": "Buying, selling, transporting, storing, promoting (1 mark for any five)."
-            },
-            {
-                "type": "theory",
-                "question": "Explain the four Ps of the marketing mix.",
-                "answer": "Product (goods/services), price (amount charged), place (distribution), promotion (awareness) — ¼ each."
-            },
-            {
-                "type": "caseStudy",
-                "question": "A company wants to launch a new soft drink in Nigeria.",
-                "answer": "· (a) List the four Ps the company must consider. (½ mark) — Answer: Product, price, place, promotion. · (b) State two ways the company can promote the drink. (½ mark) — Answer: Advertising on radio/TV; sales promotions/discounts."
-            }
-        ],
+    {
+        "question": "Marketing is the ______ of goods and services to consumers.",
+        "a": "distribution and promotion",
+        "b": "production only",
+        "c": "consumption only",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "The scope of marketing includes ______.",
+        "a": "product, price, place and promotion",
+        "b": "only product",
+        "c": "only price",
+        "d": "only place",
+        "correct": "a"
+    },
+    {
+        "question": "Functions of marketing include ______.",
+        "a": "buying, selling and transporting",
+        "b": "only buying",
+        "c": "only selling",
+        "d": "only transporting",
+        "correct": "a"
+    },
+    {
+        "question": "A market is a place where ______ meet.",
+        "a": "buyers and sellers",
+        "b": "only buyers",
+        "c": "only sellers",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Types of markets include ______.",
+        "a": "local, national and international",
+        "b": "only local",
+        "c": "only national",
+        "d": "only international",
+        "correct": "a"
+    },
+    {
+        "question": "The marketing mix consists of ______.",
+        "a": "product, price, place and promotion",
+        "b": "only product",
+        "c": "only price",
+        "d": "only place",
+        "correct": "a"
+    },
+    {
+        "question": "Product refers to ______.",
+        "a": "goods or services offered for sale",
+        "b": "only goods",
+        "c": "only services",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Price is the ______ of a product.",
+        "a": "amount charged",
+        "b": "colour",
+        "c": "size",
+        "d": "shape",
+        "correct": "a"
+    },
+    {
+        "question": "Place refers to ______.",
+        "a": "where the product is sold",
+        "b": "the colour",
+        "c": "the size",
+        "d": "the shape",
+        "correct": "a"
+    },
+    {
+        "question": "Promotion refers to ______.",
+        "a": "activities to increase sales",
+        "b": "reducing price only",
+        "c": "none",
+        "d": "only advertising",
+        "correct": "a"
+    },
+    {
+        "question": "Consumer behaviour is the study of ______.",
+        "a": "how consumers buy",
+        "b": "only what consumers buy",
+        "c": "only when they buy",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Advertising is a form of ______.",
+        "a": "promotion",
+        "b": "production",
+        "c": "consumption",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Sales promotion includes ______.",
+        "a": "discounts and coupons",
+        "b": "only discounts",
+        "c": "only coupons",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Advertising helps to ______.",
+        "a": "create awareness",
+        "b": "hide products",
+        "c": "destroy products",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A market can be ______.",
+        "a": "physical or virtual",
+        "b": "only physical",
+        "c": "only virtual",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing helps to ______.",
+        "a": "satisfy consumer needs",
+        "b": "cause division",
+        "c": "fight",
+        "d": "steal",
+        "correct": "a"
+    },
+    {
+        "question": "The four Ps of marketing are ______.",
+        "a": "product, price, place, promotion",
+        "b": "people, product, price, place",
+        "c": "none",
+        "d": "only product",
+        "correct": "a"
+    },
+    {
+        "question": "A product can be ______.",
+        "a": "tangible or intangible",
+        "b": "only tangible",
+        "c": "only intangible",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Price affects ______.",
+        "a": "demand",
+        "b": "colour",
+        "c": "size",
+        "d": "shape",
+        "correct": "a"
+    },
+    {
+        "question": "Promotion includes ______.",
+        "a": "advertising, sales promotion and public relations",
+        "b": "only advertising",
+        "c": "only sales promotion",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Consumer behaviour is influenced by ______.",
+        "a": "income, culture and needs",
+        "b": "only income",
+        "c": "only culture",
+        "d": "only needs",
+        "correct": "a"
+    },
+    {
+        "question": "Advertising is done through ______.",
+        "a": "radio, TV and newspapers",
+        "b": "only radio",
+        "c": "only TV",
+        "d": "only newspapers",
+        "correct": "a"
+    },
+    {
+        "question": "Sales promotion aims to ______.",
+        "a": "increase sales",
+        "b": "reduce sales",
+        "c": "none",
+        "d": "only reduce price",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing research helps to ______.",
+        "a": "understand consumers",
+        "b": "fight",
+        "c": "steal",
+        "d": "litter",
+        "correct": "a"
+    },
+    {
+        "question": "A market can be classified by ______.",
+        "a": "size and location",
+        "b": "only size",
+        "c": "only location",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing is important because it ______.",
+        "a": "creates employment",
+        "b": "causes division",
+        "c": "causes war",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A product's price should cover ______.",
+        "a": "cost and profit",
+        "b": "only cost",
+        "c": "only profit",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Place (distribution) ensures ______.",
+        "a": "products reach consumers",
+        "b": "products are hidden",
+        "c": "none",
+        "d": "only storage",
+        "correct": "a"
+    },
+    {
+        "question": "Promotion informs consumers about ______.",
+        "a": "products",
+        "b": "only prices",
+        "c": "only places",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Consumer behaviour includes ______.",
+        "a": "buying decisions",
+        "b": "only buying",
+        "c": "only selling",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Advertising can be ______.",
+        "a": "informative or persuasive",
+        "b": "only informative",
+        "c": "only persuasive",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Sales promotion can be directed at ______.",
+        "a": "consumers and traders",
+        "b": "only consumers",
+        "c": "only traders",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing helps in ______.",
+        "a": "wealth creation",
+        "b": "division",
+        "c": "war",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A market with many sellers is ______.",
+        "a": "competitive",
+        "b": "monopoly",
+        "c": "none",
+        "d": "only local",
+        "correct": "a"
+    },
+    {
+        "question": "A market with one seller is ______.",
+        "a": "monopoly",
+        "b": "competitive",
+        "c": "none",
+        "d": "only local",
+        "correct": "a"
+    },
+    {
+        "question": "Consumer needs are ______.",
+        "a": "wants backed by ability to pay",
+        "b": "only wants",
+        "c": "only needs",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing mix elements are ______.",
+        "a": "controllable variables",
+        "b": "uncontrollable",
+        "c": "none",
+        "d": "only price",
+        "correct": "a"
+    },
+    {
+        "question": "Advertising is paid for by ______.",
+        "a": "the advertiser",
+        "b": "consumers",
+        "c": "government only",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Sales promotion is ______.",
+        "a": "short-term incentives",
+        "b": "long-term",
+        "c": "none",
+        "d": "only advertising",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing research collects ______.",
+        "a": "data on consumers",
+        "b": "only prices",
+        "c": "only products",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A product's life cycle includes ______.",
+        "a": "introduction, growth, maturity and decline",
+        "b": "only introduction",
+        "c": "only growth",
+        "d": "only maturity",
+        "correct": "a"
+    },
+    {
+        "question": "Marketing is a ______ activity.",
+        "a": "business",
+        "b": "social only",
+        "c": "none",
+        "d": "only government",
+        "correct": "a"
+    },
+    {
+        "question": "A brand is a ______.",
+        "a": "name or symbol of a product",
+        "b": "only name",
+        "c": "only symbol",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Packaging protects ______.",
+        "a": "products",
+        "b": "only consumers",
+        "c": "only sellers",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Market segmentation means ______.",
+        "a": "dividing a market into groups with similar needs",
+        "b": "selling only one product",
+        "c": "removing customers from a market",
+        "d": "fixing one price for every product",
+        "correct": "a"
+    },
+    {
+        "question": "Advertising should be ______.",
+        "a": "truthful",
+        "b": "false",
+        "c": "misleading",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "type": "theory",
+        "question": "Define marketing and state its scope.",
+        "answer": "Marketing is the distribution and promotion of goods/services to consumers (½); scope — product, price, place, promotion (½)."
+    },
+    {
+        "type": "theory",
+        "question": "List five functions of marketing.",
+        "answer": "Buying, selling, transporting, storing, promoting (1 mark for any five)."
+    },
+    {
+        "type": "theory",
+        "question": "Explain the four Ps of the marketing mix.",
+        "answer": "Product (goods/services), price (amount charged), place (distribution), promotion (awareness) — ¼ each."
+    },
+    {
+        "type": "caseStudy",
+        "question": "A company wants to launch a new soft drink in Nigeria.",
+        "answer": "· (a) List the four Ps the company must consider. (½ mark) — Answer: Product, price, place, promotion. · (b) State two ways the company can promote the drink. (½ mark) — Answer: Advertising on radio/TV; sales promotions/discounts."
+    }
+],
         "Digital Technologies": [
-            {
-                "question": "Hexadecimal uses ______ digits.",
-                "a": "sixteen",
-                "b": "two",
-                "c": "ten",
-                "d": "eight",
-                "correct": "a"
-            },
-            {
-                "question": "A logic gate is a ______ circuit.",
-                "a": "digital",
-                "b": "analogue",
-                "c": "none",
-                "d": "only electrical",
-                "correct": "a"
-            },
-            {
-                "question": "The AND gate outputs 1 when ______.",
-                "a": "all inputs are 1",
-                "b": "any input is 1",
-                "c": "no input is 1",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The OR gate outputs 1 when ______.",
-                "a": "any input is 1",
-                "b": "all inputs are 1",
-                "c": "no input is 1",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The NOT gate ______ the input.",
-                "a": "inverts",
-                "b": "copies",
-                "c": "none",
-                "d": "doubles",
-                "correct": "a"
-            },
-            {
-                "question": "A truth table shows ______.",
-                "a": "all possible inputs and outputs",
-                "b": "only inputs",
-                "c": "only outputs",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A computer network is a ______ of computers.",
-                "a": "connection",
-                "b": "single",
-                "c": "type",
-                "d": "game",
-                "correct": "a"
-            },
-            {
-                "question": "Types of networks include ______.",
-                "a": "LAN, WAN and MAN",
-                "b": "only LAN",
-                "c": "only WAN",
-                "d": "only MAN",
-                "correct": "a"
-            },
-            {
-                "question": "LAN stands for ______.",
-                "a": "Local Area Network",
-                "b": "Large Area Network",
-                "c": "Long Area Network",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "WAN stands for ______.",
-                "a": "Wide Area Network",
-                "b": "World Area Network",
-                "c": "none",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Network devices include ______.",
-                "a": "routers, switches and hubs",
-                "b": "only routers",
-                "c": "only switches",
-                "d": "only hubs",
-                "correct": "a"
-            },
-            {
-                "question": "The internet is a ______ network.",
-                "a": "global",
-                "b": "local",
-                "c": "none",
-                "d": "only private",
-                "correct": "a"
-            },
-            {
-                "question": "The internet is used for ______.",
-                "a": "communication and information",
-                "b": "only communication",
-                "c": "only information",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Online safety means ______.",
-                "a": "protecting yourself online",
-                "b": "sharing personal details",
-                "c": "meeting strangers",
-                "d": "clicking all links",
-                "correct": "a"
-            },
-            {
-                "question": "A password should be ______.",
-                "a": "secret",
-                "b": "shared",
-                "c": "public",
-                "d": "simple",
-                "correct": "a"
-            },
-            {
-                "question": "Cyberbullying is ______.",
-                "a": "bullying online",
-                "b": "playing online",
-                "c": "typing",
-                "d": "printing",
-                "correct": "a"
-            },
-            {
-                "question": "Safe online practice includes ______.",
-                "a": "never sharing passwords",
-                "b": "sharing personal details",
-                "c": "meeting strangers",
-                "d": "clicking all links",
-                "correct": "a"
-            },
-            {
-                "question": "Word processing is used for ______.",
-                "a": "typing and editing text",
-                "b": "calculations",
-                "c": "drawing",
-                "d": "games",
-                "correct": "a"
-            },
-            {
-                "question": "Advanced features of word processing include ______.",
-                "a": "mail merge and tables",
-                "b": "only typing",
-                "c": "only editing",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A spreadsheet is used for ______.",
-                "a": "calculations and data analysis",
-                "b": "drawing",
-                "c": "typing letters",
-                "d": "gaming",
-                "correct": "a"
-            },
-            {
-                "question": "A formula in a spreadsheet begins with ______.",
-                "a": "=",
-                "b": "+",
-                "c": "–",
-                "d": "*",
-                "correct": "a"
-            },
-            {
-                "question": "The SUM function is used to ______.",
-                "a": "add numbers",
-                "b": "subtract",
-                "c": "multiply",
-                "d": "divide",
-                "correct": "a"
-            },
-            {
-                "question": "The AVERAGE function calculates the ______.",
-                "a": "mean",
-                "b": "sum",
-                "c": "product",
-                "d": "difference",
-                "correct": "a"
-            },
-            {
-                "question": "A database is an organised collection of ______.",
-                "a": "data",
-                "b": "food",
-                "c": "clothes",
-                "d": "cars",
-                "correct": "a"
-            },
-            {
-                "question": "A database management system is ______.",
-                "a": "software for managing databases",
-                "b": "hardware",
-                "c": "none",
-                "d": "only a table",
-                "correct": "a"
-            },
-            {
-                "question": "Computer programming is the process of writing ______.",
-                "a": "instructions for computers",
-                "b": "only games",
-                "c": "only websites",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A program is a set of ______.",
-                "a": "instructions",
-                "b": "data",
-                "c": "files",
-                "d": "folders",
-                "correct": "a"
-            },
-            {
-                "question": "A programming language is used to ______.",
-                "a": "write programs",
-                "b": "only play games",
-                "c": "only browse",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Examples of programming languages include ______.",
-                "a": "Python, Java and C++",
-                "b": "only Python",
-                "c": "only Java",
-                "d": "only C++",
-                "correct": "a"
-            },
-            {
-                "question": "An algorithm is a ______ of steps.",
-                "a": "sequence",
-                "b": "single",
-                "c": "none",
-                "d": "only loop",
-                "correct": "a"
-            },
-            {
-                "question": "Binary 1010 in decimal is ______.",
-                "a": "10",
-                "b": "8",
-                "c": "12",
-                "d": "5",
-                "correct": "a"
-            },
-            {
-                "question": "Decimal 10 in binary is ______.",
-                "a": "1010",
-                "b": "1100",
-                "c": "1000",
-                "d": "1110",
-                "correct": "a"
-            },
-            {
-                "question": "Hexadecimal uses letters ______.",
-                "a": "A–F",
-                "b": "A–Z",
-                "c": "A–B",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A logic gate with one input is the ______.",
-                "a": "NOT gate",
-                "b": "AND gate",
-                "c": "OR gate",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A network allows computers to ______.",
-                "a": "share resources",
-                "b": "fight",
-                "c": "steal",
-                "d": "litter",
-                "correct": "a"
-            },
-            {
-                "question": "A router is used to ______.",
-                "a": "connect networks",
-                "b": "print",
-                "c": "type",
-                "d": "scan",
-                "correct": "a"
-            },
-            {
-                "question": "The internet is a network of ______.",
-                "a": "networks",
-                "b": "single computers",
-                "c": "none",
-                "d": "only phones",
-                "correct": "a"
-            },
-            {
-                "question": "Online ethics means ______.",
-                "a": "acceptable behaviour online",
-                "b": "bullying",
-                "c": "stealing",
-                "d": "lying",
-                "correct": "a"
-            },
-            {
-                "question": "A database table consists of ______.",
-                "a": "rows and columns",
-                "b": "only rows",
-                "c": "only columns",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A record in a database is a ______.",
-                "a": "row of data",
-                "b": "column of data",
-                "c": "table",
-                "d": "file",
-                "correct": "a"
-            },
-            {
-                "question": "A field in a database is a ______.",
-                "a": "column of data",
-                "b": "row of data",
-                "c": "table",
-                "d": "file",
-                "correct": "a"
-            },
-            {
-                "question": "Programming helps to ______.",
-                "a": "solve problems",
-                "b": "fight",
-                "c": "steal",
-                "d": "litter",
-                "correct": "a"
-            },
-            {
-                "question": "Digital technology helps in ______.",
-                "a": "communication and work",
-                "b": "fighting",
-                "c": "stealing",
-                "d": "littering",
-                "correct": "a"
-            },
-            {
-                "type": "theory",
-                "question": "Convert the following decimal numbers to binary and vice versa: (a) 45₁₀ (b) 1101₂ (c) 100₁₀ (d) 10110₂.",
-                "answer": ""
-            },
-            {
-                "type": "theory",
-                "question": "What is a spreadsheet? Mention three spreadsheet packages you know.",
-                "answer": ""
-            },
-            {
-                "type": "theory",
-                "question": "Define a computer network. List and explain the types of networks.",
-                "answer": ""
-            },
-            {
-                "type": "theory",
-                "question": "What is the Internet? List and explain five uses of the Internet.",
-                "answer": ""
-            }
-        ]
+    {
+        "question": "Hexadecimal uses ______ digits.",
+        "a": "sixteen",
+        "b": "two",
+        "c": "ten",
+        "d": "eight",
+        "correct": "a"
+    },
+    {
+        "question": "A logic gate is a ______ circuit.",
+        "a": "digital",
+        "b": "analogue",
+        "c": "none",
+        "d": "only electrical",
+        "correct": "a"
+    },
+    {
+        "question": "The AND gate outputs 1 when ______.",
+        "a": "all inputs are 1",
+        "b": "any input is 1",
+        "c": "no input is 1",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "The OR gate outputs 1 when ______.",
+        "a": "any input is 1",
+        "b": "all inputs are 1",
+        "c": "no input is 1",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "The NOT gate ______ the input.",
+        "a": "inverts",
+        "b": "copies",
+        "c": "none",
+        "d": "doubles",
+        "correct": "a"
+    },
+    {
+        "question": "A truth table shows ______.",
+        "a": "all possible inputs and outputs",
+        "b": "only inputs",
+        "c": "only outputs",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A computer network is a ______ of computers.",
+        "a": "connection",
+        "b": "single",
+        "c": "type",
+        "d": "game",
+        "correct": "a"
+    },
+    {
+        "question": "Types of networks include ______.",
+        "a": "LAN, WAN and MAN",
+        "b": "only LAN",
+        "c": "only WAN",
+        "d": "only MAN",
+        "correct": "a"
+    },
+    {
+        "question": "LAN stands for ______.",
+        "a": "Local Area Network",
+        "b": "Large Area Network",
+        "c": "Long Area Network",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "WAN stands for ______.",
+        "a": "Wide Area Network",
+        "b": "World Area Network",
+        "c": "none",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Network devices include ______.",
+        "a": "routers, switches and hubs",
+        "b": "only routers",
+        "c": "only switches",
+        "d": "only hubs",
+        "correct": "a"
+    },
+    {
+        "question": "The internet is a ______ network.",
+        "a": "global",
+        "b": "local",
+        "c": "none",
+        "d": "only private",
+        "correct": "a"
+    },
+    {
+        "question": "The internet is used for ______.",
+        "a": "communication and information",
+        "b": "only communication",
+        "c": "only information",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Online safety means ______.",
+        "a": "protecting yourself online",
+        "b": "sharing personal details",
+        "c": "meeting strangers",
+        "d": "clicking all links",
+        "correct": "a"
+    },
+    {
+        "question": "A password should be ______.",
+        "a": "secret",
+        "b": "shared",
+        "c": "public",
+        "d": "simple",
+        "correct": "a"
+    },
+    {
+        "question": "Cyberbullying is ______.",
+        "a": "bullying online",
+        "b": "playing online",
+        "c": "typing",
+        "d": "printing",
+        "correct": "a"
+    },
+    {
+        "question": "Safe online practice includes ______.",
+        "a": "never sharing passwords",
+        "b": "sharing personal details",
+        "c": "meeting strangers",
+        "d": "clicking all links",
+        "correct": "a"
+    },
+    {
+        "question": "Word processing is used for ______.",
+        "a": "typing and editing text",
+        "b": "calculations",
+        "c": "drawing",
+        "d": "games",
+        "correct": "a"
+    },
+    {
+        "question": "Advanced features of word processing include ______.",
+        "a": "mail merge and tables",
+        "b": "only typing",
+        "c": "only editing",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A spreadsheet is used for ______.",
+        "a": "calculations and data analysis",
+        "b": "drawing",
+        "c": "typing letters",
+        "d": "gaming",
+        "correct": "a"
+    },
+    {
+        "question": "A formula in a spreadsheet begins with ______.",
+        "a": "=",
+        "b": "+",
+        "c": "–",
+        "d": "*",
+        "correct": "a"
+    },
+    {
+        "question": "The SUM function is used to ______.",
+        "a": "add numbers",
+        "b": "subtract",
+        "c": "multiply",
+        "d": "divide",
+        "correct": "a"
+    },
+    {
+        "question": "The AVERAGE function calculates the ______.",
+        "a": "mean",
+        "b": "sum",
+        "c": "product",
+        "d": "difference",
+        "correct": "a"
+    },
+    {
+        "question": "A database is an organised collection of ______.",
+        "a": "data",
+        "b": "food",
+        "c": "clothes",
+        "d": "cars",
+        "correct": "a"
+    },
+    {
+        "question": "A database management system is ______.",
+        "a": "software for managing databases",
+        "b": "hardware",
+        "c": "none",
+        "d": "only a table",
+        "correct": "a"
+    },
+    {
+        "question": "Computer programming is the process of writing ______.",
+        "a": "instructions for computers",
+        "b": "only games",
+        "c": "only websites",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A program is a set of ______.",
+        "a": "instructions",
+        "b": "data",
+        "c": "files",
+        "d": "folders",
+        "correct": "a"
+    },
+    {
+        "question": "A programming language is used to ______.",
+        "a": "write programs",
+        "b": "only play games",
+        "c": "only browse",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "Examples of programming languages include ______.",
+        "a": "Python, Java and C++",
+        "b": "only Python",
+        "c": "only Java",
+        "d": "only C++",
+        "correct": "a"
+    },
+    {
+        "question": "An algorithm is a ______ of steps.",
+        "a": "sequence",
+        "b": "single",
+        "c": "none",
+        "d": "only loop",
+        "correct": "a"
+    },
+    {
+        "question": "Binary 1010 in decimal is ______.",
+        "a": "10",
+        "b": "8",
+        "c": "12",
+        "d": "5",
+        "correct": "a"
+    },
+    {
+        "question": "Decimal 10 in binary is ______.",
+        "a": "1010",
+        "b": "1100",
+        "c": "1000",
+        "d": "1110",
+        "correct": "a"
+    },
+    {
+        "question": "Hexadecimal uses letters ______.",
+        "a": "A–F",
+        "b": "A–Z",
+        "c": "A–B",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A logic gate with one input is the ______.",
+        "a": "NOT gate",
+        "b": "AND gate",
+        "c": "OR gate",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A network allows computers to ______.",
+        "a": "share resources",
+        "b": "fight",
+        "c": "steal",
+        "d": "litter",
+        "correct": "a"
+    },
+    {
+        "question": "A router is used to ______.",
+        "a": "connect networks",
+        "b": "print",
+        "c": "type",
+        "d": "scan",
+        "correct": "a"
+    },
+    {
+        "question": "The internet is a network of ______.",
+        "a": "networks",
+        "b": "single computers",
+        "c": "none",
+        "d": "only phones",
+        "correct": "a"
+    },
+    {
+        "question": "Online ethics means ______.",
+        "a": "acceptable behaviour online",
+        "b": "bullying",
+        "c": "stealing",
+        "d": "lying",
+        "correct": "a"
+    },
+    {
+        "question": "A database table consists of ______.",
+        "a": "rows and columns",
+        "b": "only rows",
+        "c": "only columns",
+        "d": "none",
+        "correct": "a"
+    },
+    {
+        "question": "A record in a database is a ______.",
+        "a": "row of data",
+        "b": "column of data",
+        "c": "table",
+        "d": "file",
+        "correct": "a"
+    },
+    {
+        "question": "A field in a database is a ______.",
+        "a": "column of data",
+        "b": "row of data",
+        "c": "table",
+        "d": "file",
+        "correct": "a"
+    },
+    {
+        "question": "Programming helps to ______.",
+        "a": "solve problems",
+        "b": "fight",
+        "c": "steal",
+        "d": "litter",
+        "correct": "a"
+    },
+    {
+        "question": "Digital technology helps in ______.",
+        "a": "communication and work",
+        "b": "fighting",
+        "c": "stealing",
+        "d": "littering",
+        "correct": "a"
+    },
+    {
+        "type": "theory",
+        "question": "Convert the following decimal numbers to binary and vice versa: (a) 45₁₀ (b) 1101₂ (c) 100₁₀ (d) 10110₂.",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "What is a spreadsheet? Mention three spreadsheet packages you know.",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "Define a computer network. List and explain the types of networks.",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "What is the Internet? List and explain five uses of the Internet.",
+        "answer": ""
+    },
+    {
+        "question": "The binary number 1111 is equal to which decimal number?",
+        "a": "13",
+        "b": "14",
+        "c": "15",
+        "d": "16",
+        "correct": "c"
+    },
+    {
+        "question": "Which spreadsheet function is used to find the highest value in a range?",
+        "a": "MIN",
+        "b": "MAX",
+        "c": "COUNT",
+        "d": "AVERAGE",
+        "correct": "b"
+    },
+    {
+        "question": "A device that directs data between different networks is a ______.",
+        "a": "router",
+        "b": "keyboard",
+        "c": "scanner",
+        "d": "speaker",
+        "correct": "a"
+    }
+]
     },
     "SS 3": {
         "CRS": [
