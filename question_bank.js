@@ -21150,6 +21150,26 @@ const questionBank = {
     "c": "Both sides",
     "d": "Neither side",
     "correct": "b"
+  },
+  {
+    "type": "theory",
+    "question": "Define financial accounting in your own understanding.",
+    "answer": "Financial accounting is the process of identifying, recording, classifying, summarising and reporting the financial transactions of a business to provide useful information to interested users. Marking guide (5 marks): Meaning of financial accounting (2); recording and classifying transactions (1); summarising/reporting financial information (1); usefulness to users/decision-making (1)."
+  },
+  {
+    "type": "theory",
+    "question": "List five uses or importance of accounting that you know.",
+    "answer": "Any five: (1) keeping proper records of business transactions; (2) determining profit or loss; (3) showing the financial position of a business; (4) helping management make decisions; (5) assisting in preparing and paying taxes; (6) helping owners monitor cash, assets and liabilities; (7) providing information to banks, creditors and investors; (8) helping to detect errors and prevent fraud. Marking guide: 1 mark for each correct use, maximum 5 marks."
+  },
+  {
+    "type": "theory",
+    "question": "What is the accounting equation? Write it correctly and explain its three elements.",
+    "answer": "The accounting equation shows the relationship between the assets, liabilities and owner's capital of a business. Assets = Liabilities + Capital (or Owner's Equity). Assets are resources owned by the business; liabilities are amounts owed to outsiders; capital is the owner's investment or claim in the business. Marking guide (5 marks): Definition (1); correct equation (2); explanation of assets (1); explanation of liabilities and capital (1)."
+  },
+  {
+    "type": "caseStudy",
+    "question": "Case Study: Amina started a small provisions business with ₦500,000 cash as her capital. She used ₦150,000 to buy shop furniture and shelves for cash. She then bought goods worth ₦200,000 on credit from a supplier. Later, she paid the supplier ₦50,000 from the business cash. She records all these transactions in the business books. Answer the following questions: (a) State the amount of capital introduced by Amina. (b) Identify two assets owned by the business after the transactions. (c) Calculate the amount still owed to the supplier. (d) Using the accounting equation, state the relationship between the business's assets, liabilities and capital. (e) Name the book in which cash and bank receipts and payments are recorded.",
+    "answer": "· (a) ₦500,000. · (b) Any two: cash balance, shop furniture/shelves, and goods/stock. · (c) ₦150,000 (₦200,000 less ₦50,000 paid). · (d) Assets = Liabilities + Capital (Owner's Equity). · (e) Cash book."
   }
 ],
     "Marketing": [
