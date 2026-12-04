@@ -647,6 +647,7 @@ function showQuestion() {
     });
 
     box.innerHTML = html;
+    if (localStorage.getItem("examPhase") === "objective") persistObjectiveState();
     updateNumbers();
     updateNavigation();
 }
