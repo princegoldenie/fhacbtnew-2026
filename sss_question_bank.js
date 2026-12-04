@@ -781,396 +781,408 @@ const sssQuestionBank = {
                 "answer": "· (a) Mean score (½ mark) — Answer: 400 \\div 5 = 80. · (b) Median score (½ mark) — Answer: 80."
             }
         ],
-        "CHS": [
-            {
-                "question": "Citizenship is ______ membership of a country.",
-                "a": "legal",
-                "b": "temporary",
-                "c": "foreign",
-                "d": "visiting",
-                "correct": "a"
-            },
-            {
-                "question": "Citizenship is important because it gives a person ______.",
-                "a": "rights and duties",
-                "b": "wealth only",
-                "c": "power only",
-                "d": "fame only",
-                "correct": "a"
-            },
-            {
-                "question": "Qualities of a good citizen include ______.",
-                "a": "honesty and discipline",
-                "b": "corruption",
-                "c": "laziness",
-                "d": "stealing",
-                "correct": "a"
-            },
-            {
-                "question": "A good citizen is ______.",
-                "a": "law-abiding",
-                "b": "law-breaking",
-                "c": "lazy",
-                "d": "dishonest",
-                "correct": "a"
-            },
-            {
-                "question": "Duties of citizens include ______.",
-                "a": "paying taxes",
-                "b": "breaking laws",
-                "c": "littering",
-                "d": "stealing",
-                "correct": "a"
-            },
-            {
-                "question": "Responsibilities of citizens include ______.",
-                "a": "obeying laws",
-                "b": "fighting",
-                "c": "stealing",
-                "d": "littering",
-                "correct": "a"
-            },
-            {
-                "question": "The national flag is a ______.",
-                "a": "national symbol",
-                "b": "food",
-                "c": "cloth only",
-                "d": "car",
-                "correct": "a"
-            },
-            {
-                "question": "The Nigerian flag has ______ colours.",
-                "a": "two",
-                "b": "three",
-                "c": "four",
-                "d": "five",
-                "correct": "a"
-            },
-            {
-                "question": "The national anthem is a ______.",
-                "a": "national symbol",
-                "b": "song only",
-                "c": "game",
-                "d": "dance",
-                "correct": "a"
-            },
-            {
-                "question": "The coat of arms is a ______.",
-                "a": "national symbol",
-                "b": "food",
-                "c": "car",
-                "d": "cloth",
-                "correct": "a"
-            },
-            {
-                "question": "National symbols are important because they ______.",
-                "a": "promote unity and identity",
-                "b": "cause division",
-                "c": "waste money",
-                "d": "cause war",
-                "correct": "a"
-            },
-            {
-                "question": "Democracy is ______.",
-                "a": "government by the people",
-                "b": "one-man rule",
-                "c": "military rule",
-                "d": "dictatorship",
-                "correct": "a"
-            },
-            {
-                "question": "The rule of law means ______.",
-                "a": "everyone is equal before the law",
-                "b": "some are above the law",
-                "c": "no law",
-                "d": "only leaders are above the law",
-                "correct": "a"
-            },
-            {
-                "question": "Peace is ______.",
-                "a": "absence of conflict",
-                "b": "presence of war",
-                "c": "fighting",
-                "d": "conflict",
-                "correct": "a"
-            },
-            {
-                "question": "Conflict resolution means ______.",
-                "a": "settling disputes peacefully",
-                "b": "fighting",
-                "c": "war",
-                "d": "violence",
-                "correct": "a"
-            },
-            {
-                "question": "Human rights are ______.",
-                "a": "basic entitlements",
-                "b": "privileges for some",
-                "c": "gifts",
-                "d": "favours",
-                "correct": "a"
-            },
-            {
-                "question": "The right to life is a ______.",
-                "a": "human right",
-                "b": "privilege",
-                "c": "gift",
-                "d": "favour",
-                "correct": "a"
-            },
-            {
-                "question": "Human dignity means ______.",
-                "a": "respect for every person",
-                "b": "disrespect",
-                "c": "hatred",
-                "d": "division",
-                "correct": "a"
-            },
-            {
-                "question": "Corruption is ______.",
-                "a": "dishonest behaviour",
-                "b": "honesty",
-                "c": "fairness",
-                "d": "truth",
-                "correct": "a"
-            },
-            {
-                "question": "Corruption leads to ______.",
-                "a": "poverty",
-                "b": "wealth",
-                "c": "peace",
-                "d": "unity",
-                "correct": "a"
-            },
-            {
-                "question": "Patriotism is ______.",
-                "a": "love for one's country",
-                "b": "hate for one's country",
-                "c": "leaving one's country",
-                "d": "fighting one's country",
-                "correct": "a"
-            },
-            {
-                "question": "National unity means ______.",
-                "a": "oneness",
-                "b": "division",
-                "c": "conflict",
-                "d": "war",
-                "correct": "a"
-            },
-            {
-                "question": "A citizen can participate in government by ______.",
-                "a": "voting",
-                "b": "fighting",
-                "c": "stealing",
-                "d": "littering",
-                "correct": "a"
-            },
-            {
-                "question": "The constitution is the ______ law of a country.",
-                "a": "supreme",
-                "b": "lowest",
-                "c": "minor",
-                "d": "ordinary",
-                "correct": "a"
-            },
-            {
-                "question": "Paying taxes is a ______ of citizens.",
-                "a": "duty",
-                "b": "crime",
-                "c": "sin",
-                "d": "mistake",
-                "correct": "a"
-            },
-            {
-                "question": "Voting is a ______ right.",
-                "a": "civic",
-                "b": "criminal",
-                "c": "private",
-                "d": "family",
-                "correct": "a"
-            },
-            {
-                "question": "The police are responsible for ______.",
-                "a": "maintaining law and order",
-                "b": "cooking",
-                "c": "farming",
-                "d": "teaching",
-                "correct": "a"
-            },
-            {
-                "question": "The courts interpret ______.",
-                "a": "laws",
-                "b": "weather",
-                "c": "food",
-                "d": "fashion",
-                "correct": "a"
-            },
-            {
-                "question": "Tolerance means ______.",
-                "a": "accepting differences",
-                "b": "fighting others",
-                "c": "rejecting others",
-                "d": "hating others",
-                "correct": "a"
-            },
-            {
-                "question": "Respect for elders is a ______.",
-                "a": "value",
-                "b": "crime",
-                "c": "sin",
-                "d": "mistake",
-                "correct": "a"
-            },
-            {
-                "question": "Discipline means ______.",
-                "a": "self-control",
-                "b": "laziness",
-                "c": "fighting",
-                "d": "stealing",
-                "correct": "a"
-            },
-            {
-                "question": "Integrity means ______.",
-                "a": "moral uprightness",
-                "b": "corruption",
-                "c": "dishonesty",
-                "d": "laziness",
-                "correct": "a"
-            },
-            {
-                "question": "A citizen should protect ______ property.",
-                "a": "public",
-                "b": "private only",
-                "c": "no",
-                "d": "stolen",
-                "correct": "a"
-            },
-            {
-                "question": "Democracy promotes ______.",
-                "a": "participation",
-                "b": "dictatorship",
-                "c": "one-man rule",
-                "d": "military rule",
-                "correct": "a"
-            },
-            {
-                "question": "Social justice means ______.",
-                "a": "fairness in society",
-                "b": "corruption",
-                "c": "dishonesty",
-                "d": "laziness",
-                "correct": "a"
-            },
-            {
-                "question": "A leader should be ______.",
-                "a": "accountable",
-                "b": "corrupt",
-                "c": "dishonest",
-                "d": "selfish",
-                "correct": "a"
-            },
-            {
-                "question": "Good governance means ______.",
-                "a": "transparent and accountable leadership",
-                "b": "corruption",
-                "c": "bad leadership",
-                "d": "dictatorship",
-                "correct": "a"
-            },
-            {
-                "question": "National consciousness means ______.",
-                "a": "awareness of one's nation",
-                "b": "ignorance",
-                "c": "hatred",
-                "d": "division",
-                "correct": "a"
-            },
-            {
-                "question": "Child abuse is a violation of ______.",
-                "a": "human rights",
-                "b": "law",
-                "c": "good health",
-                "d": "education only",
-                "correct": "a"
-            },
-            {
-                "question": "Peaceful coexistence means ______.",
-                "a": "living together in harmony",
-                "b": "fighting",
-                "c": "conflict",
-                "d": "war",
-                "correct": "a"
-            },
-            {
-                "question": "The family is the ______ unit of society.",
-                "a": "basic",
-                "b": "largest",
-                "c": "smallest",
-                "d": "highest",
-                "correct": "a"
-            },
-            {
-                "question": "Citizens can help the community by ______.",
-                "a": "volunteering",
-                "b": "littering",
-                "c": "fighting",
-                "d": "stealing",
-                "correct": "a"
-            },
-            {
-                "question": "National values include ______.",
-                "a": "honesty and discipline",
-                "b": "corruption",
-                "c": "laziness",
-                "d": "stealing",
-                "correct": "a"
-            },
-            {
-                "question": "Human rights include the right to ______.",
-                "a": "education",
-                "b": "steal",
-                "c": "fight",
-                "d": "litter",
-                "correct": "a"
-            },
-            {
-                "question": "Respect for the rule of law promotes ______.",
-                "a": "order",
-                "b": "chaos",
-                "c": "conflict",
-                "d": "war",
-                "correct": "a"
-            },
-            {
-                "question": "Patriotism promotes ______.",
-                "a": "national unity",
-                "b": "division",
-                "c": "war",
-                "d": "conflict",
-                "correct": "a"
-            },
-            {
-                "type": "theory",
-                "question": "Define citizenship and state three qualities of a good citizen.",
-                "answer": "Citizenship is legal membership of a country (½); qualities — honesty, discipline, patriotism (½)."
-            },
-            {
-                "type": "theory",
-                "question": "List five national symbols and state the importance of any two.",
-                "answer": "Flag, anthem, coat of arms, pledge, currency (½); any two explained (½)."
-            },
-            {
-                "type": "theory",
-                "question": "Explain the difference between human rights and responsibilities.",
-                "answer": "Human rights are basic entitlements (½); responsibilities are duties owed to society (½)."
-            },
-            {
-                "type": "caseStudy",
-                "question": "A local government official diverted funds meant for building a school.",
-                "answer": "· (a) What offence has been committed? (½ mark) — Answer: Corruption/embezzlement of public funds. · (b) State two effects on the community. (½ mark) — Answer: Children learn in poor conditions; poverty/underdevelopment."
-            }
-        ],
+        "CHS":     [
+        {
+            "question": "Citizenship is ______ membership of a country.",
+            "a": "legal",
+            "b": "temporary",
+            "c": "foreign",
+            "d": "visiting",
+            "correct": "a"
+        },
+        {
+            "question": "Citizenship is important because it gives a person ______.",
+            "a": "rights and duties",
+            "b": "wealth only",
+            "c": "power only",
+            "d": "fame only",
+            "correct": "a"
+        },
+        {
+            "question": "Qualities of a good citizen include ______.",
+            "a": "honesty and discipline",
+            "b": "corruption",
+            "c": "laziness",
+            "d": "stealing",
+            "correct": "a"
+        },
+        {
+            "question": "A good citizen is ______.",
+            "a": "law-abiding",
+            "b": "law-breaking",
+            "c": "lazy",
+            "d": "dishonest",
+            "correct": "a"
+        },
+        {
+            "question": "Duties of citizens include ______.",
+            "a": "paying taxes",
+            "b": "breaking laws",
+            "c": "littering",
+            "d": "stealing",
+            "correct": "a"
+        },
+        {
+            "question": "Responsibilities of citizens include ______.",
+            "a": "obeying laws",
+            "b": "fighting",
+            "c": "stealing",
+            "d": "littering",
+            "correct": "a"
+        },
+        {
+            "question": "The national flag is a ______.",
+            "a": "national symbol",
+            "b": "food",
+            "c": "cloth only",
+            "d": "car",
+            "correct": "a"
+        },
+        {
+            "question": "The Nigerian flag has ______ colours.",
+            "a": "two",
+            "b": "three",
+            "c": "four",
+            "d": "five",
+            "correct": "a"
+        },
+        {
+            "question": "The national anthem is a ______.",
+            "a": "national symbol",
+            "b": "song only",
+            "c": "game",
+            "d": "dance",
+            "correct": "a"
+        },
+        {
+            "question": "The coat of arms is a ______.",
+            "a": "national symbol",
+            "b": "food",
+            "c": "car",
+            "d": "cloth",
+            "correct": "a"
+        },
+        {
+            "question": "National symbols are important because they ______.",
+            "a": "promote unity and identity",
+            "b": "cause division",
+            "c": "waste money",
+            "d": "cause war",
+            "correct": "a"
+        },
+        {
+            "question": "Democracy is ______.",
+            "a": "government by the people",
+            "b": "one-man rule",
+            "c": "military rule",
+            "d": "dictatorship",
+            "correct": "a"
+        },
+        {
+            "question": "The rule of law means ______.",
+            "a": "everyone is equal before the law",
+            "b": "some are above the law",
+            "c": "no law",
+            "d": "only leaders are above the law",
+            "correct": "a"
+        },
+        {
+            "question": "Peace is ______.",
+            "a": "absence of conflict",
+            "b": "presence of war",
+            "c": "fighting",
+            "d": "conflict",
+            "correct": "a"
+        },
+        {
+            "question": "Conflict resolution means ______.",
+            "a": "settling disputes peacefully",
+            "b": "fighting",
+            "c": "war",
+            "d": "violence",
+            "correct": "a"
+        },
+        {
+            "question": "Human rights are ______.",
+            "a": "basic entitlements",
+            "b": "privileges for some",
+            "c": "gifts",
+            "d": "favours",
+            "correct": "a"
+        },
+        {
+            "question": "The right to life is a ______.",
+            "a": "human right",
+            "b": "privilege",
+            "c": "gift",
+            "d": "favour",
+            "correct": "a"
+        },
+        {
+            "question": "Human dignity means ______.",
+            "a": "respect for every person",
+            "b": "disrespect",
+            "c": "hatred",
+            "d": "division",
+            "correct": "a"
+        },
+        {
+            "question": "Corruption is ______.",
+            "a": "dishonest behaviour",
+            "b": "honesty",
+            "c": "fairness",
+            "d": "truth",
+            "correct": "a"
+        },
+        {
+            "question": "Corruption leads to ______.",
+            "a": "poverty",
+            "b": "wealth",
+            "c": "peace",
+            "d": "unity",
+            "correct": "a"
+        },
+        {
+            "question": "Patriotism is ______.",
+            "a": "love for one's country",
+            "b": "hate for one's country",
+            "c": "leaving one's country",
+            "d": "fighting one's country",
+            "correct": "a"
+        },
+        {
+            "question": "National unity means ______.",
+            "a": "oneness",
+            "b": "division",
+            "c": "conflict",
+            "d": "war",
+            "correct": "a"
+        },
+        {
+            "question": "A citizen can participate in government by ______.",
+            "a": "voting",
+            "b": "fighting",
+            "c": "stealing",
+            "d": "littering",
+            "correct": "a"
+        },
+        {
+            "question": "The constitution is the ______ law of a country.",
+            "a": "supreme",
+            "b": "lowest",
+            "c": "minor",
+            "d": "ordinary",
+            "correct": "a"
+        },
+        {
+            "question": "Paying taxes is a ______ of citizens.",
+            "a": "duty",
+            "b": "crime",
+            "c": "sin",
+            "d": "mistake",
+            "correct": "a"
+        },
+        {
+            "question": "Voting is a ______ right.",
+            "a": "civic",
+            "b": "criminal",
+            "c": "private",
+            "d": "family",
+            "correct": "a"
+        },
+        {
+            "question": "The police are responsible for ______.",
+            "a": "maintaining law and order",
+            "b": "cooking",
+            "c": "farming",
+            "d": "teaching",
+            "correct": "a"
+        },
+        {
+            "question": "The courts interpret ______.",
+            "a": "laws",
+            "b": "weather",
+            "c": "food",
+            "d": "fashion",
+            "correct": "a"
+        },
+        {
+            "question": "Tolerance means ______.",
+            "a": "accepting differences",
+            "b": "fighting others",
+            "c": "rejecting others",
+            "d": "hating others",
+            "correct": "a"
+        },
+        {
+            "question": "Respect for elders is a ______.",
+            "a": "value",
+            "b": "crime",
+            "c": "sin",
+            "d": "mistake",
+            "correct": "a"
+        },
+        {
+            "question": "Discipline means ______.",
+            "a": "self-control",
+            "b": "laziness",
+            "c": "fighting",
+            "d": "stealing",
+            "correct": "a"
+        },
+        {
+            "question": "Integrity means ______.",
+            "a": "moral uprightness",
+            "b": "corruption",
+            "c": "dishonesty",
+            "d": "laziness",
+            "correct": "a"
+        },
+        {
+            "question": "A citizen should protect ______ property.",
+            "a": "public",
+            "b": "private only",
+            "c": "no",
+            "d": "stolen",
+            "correct": "a"
+        },
+        {
+            "question": "Democracy promotes ______.",
+            "a": "participation",
+            "b": "dictatorship",
+            "c": "one-man rule",
+            "d": "military rule",
+            "correct": "a"
+        },
+        {
+            "question": "Social justice means ______.",
+            "a": "fairness in society",
+            "b": "corruption",
+            "c": "dishonesty",
+            "d": "laziness",
+            "correct": "a"
+        },
+        {
+            "question": "A leader should be ______.",
+            "a": "accountable",
+            "b": "corrupt",
+            "c": "dishonest",
+            "d": "selfish",
+            "correct": "a"
+        },
+        {
+            "question": "Good governance means ______.",
+            "a": "transparent and accountable leadership",
+            "b": "corruption",
+            "c": "bad leadership",
+            "d": "dictatorship",
+            "correct": "a"
+        },
+        {
+            "question": "National consciousness means ______.",
+            "a": "awareness of one's nation",
+            "b": "ignorance",
+            "c": "hatred",
+            "d": "division",
+            "correct": "a"
+        },
+        {
+            "question": "Child abuse is a violation of ______.",
+            "a": "human rights",
+            "b": "law",
+            "c": "good health",
+            "d": "education only",
+            "correct": "a"
+        },
+        {
+            "question": "Peaceful coexistence means ______.",
+            "a": "living together in harmony",
+            "b": "fighting",
+            "c": "conflict",
+            "d": "war",
+            "correct": "a"
+        },
+        {
+            "question": "The family is the ______ unit of society.",
+            "a": "basic",
+            "b": "largest",
+            "c": "smallest",
+            "d": "highest",
+            "correct": "a"
+        },
+        {
+            "question": "Citizens can help the community by ______.",
+            "a": "volunteering",
+            "b": "littering",
+            "c": "fighting",
+            "d": "stealing",
+            "correct": "a"
+        },
+        {
+            "question": "National values include ______.",
+            "a": "honesty and discipline",
+            "b": "corruption",
+            "c": "laziness",
+            "d": "stealing",
+            "correct": "a"
+        },
+        {
+            "question": "Human rights include the right to ______.",
+            "a": "education",
+            "b": "steal",
+            "c": "fight",
+            "d": "litter",
+            "correct": "a"
+        },
+        {
+            "question": "Respect for the rule of law promotes ______.",
+            "a": "order",
+            "b": "chaos",
+            "c": "conflict",
+            "d": "war",
+            "correct": "a"
+        },
+        {
+            "question": "Patriotism promotes ______.",
+            "a": "national unity",
+            "b": "division",
+            "c": "war",
+            "d": "conflict",
+            "correct": "a"
+        },
+        {
+            "question": "Which document states the fundamental rights of citizens in Nigeria?",
+            "a": "The Constitution",
+            "b": "A school timetable",
+            "c": "A market receipt",
+            "d": "A birth announcement",
+            "correct": "a"
+        },
+        {
+            "question": "What is the main purpose of national symbols?",
+            "a": "To promote national identity and unity",
+            "b": "To encourage division",
+            "c": "To replace the constitution",
+            "d": "To prevent cultural activities",
+            "correct": "a"
+        },
+        {
+            "question": "Which action best demonstrates respect for cultural diversity?",
+            "a": "Treating people fairly regardless of their ethnic background",
+            "b": "Mocking another person's language",
+            "c": "Rejecting all cultural differences",
+            "d": "Preventing others from practising their traditions",
+            "correct": "a"
+        },
+        {
+            "question": "A responsible citizen should report a crime to ______.",
+            "a": "the appropriate authorities",
+            "b": "street traders only",
+            "c": "foreign tourists",
+            "d": "unrelated school pupils",
+            "correct": "a"
+        }
+    ],
         "Biology": [
             {
                 "question": "Living things are characterised by ______.",
@@ -5071,396 +5083,408 @@ const sssQuestionBank = {
         "answer": "· (a) List the four Ps the company must consider. (½ mark) — Answer: Product, price, place, promotion. · (b) State two ways the company can promote the drink. (½ mark) — Answer: Advertising on radio/TV; sales promotions/discounts."
     }
 ],
-        "Digital Technologies": [
-            {
-                "question": "Data representation in computers uses ______.",
-                "a": "binary, decimal and hexadecimal",
-                "b": "only binary",
-                "c": "only decimal",
-                "d": "only hexadecimal",
-                "correct": "a"
-            },
-            {
-                "question": "Binary uses ______ digits.",
-                "a": "two",
-                "b": "ten",
-                "c": "sixteen",
-                "d": "eight",
-                "correct": "a"
-            },
-            {
-                "question": "Decimal uses ______ digits.",
-                "a": "ten",
-                "b": "two",
-                "c": "sixteen",
-                "d": "eight",
-                "correct": "a"
-            },
-            {
-                "question": "Hexadecimal uses ______ digits.",
-                "a": "sixteen",
-                "b": "two",
-                "c": "ten",
-                "d": "eight",
-                "correct": "a"
-            },
-            {
-                "question": "A logic gate is a ______ circuit.",
-                "a": "digital",
-                "b": "analogue",
-                "c": "none",
-                "d": "only electrical",
-                "correct": "a"
-            },
-            {
-                "question": "The AND gate outputs 1 when ______.",
-                "a": "all inputs are 1",
-                "b": "any input is 1",
-                "c": "no input is 1",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The OR gate outputs 1 when ______.",
-                "a": "any input is 1",
-                "b": "all inputs are 1",
-                "c": "no input is 1",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "The NOT gate ______ the input.",
-                "a": "inverts",
-                "b": "copies",
-                "c": "none",
-                "d": "doubles",
-                "correct": "a"
-            },
-            {
-                "question": "A truth table shows ______.",
-                "a": "all possible inputs and outputs",
-                "b": "only inputs",
-                "c": "only outputs",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A computer network is a ______ of computers.",
-                "a": "connection",
-                "b": "single",
-                "c": "type",
-                "d": "game",
-                "correct": "a"
-            },
-            {
-                "question": "Types of networks include ______.",
-                "a": "LAN, WAN and MAN",
-                "b": "only LAN",
-                "c": "only WAN",
-                "d": "only MAN",
-                "correct": "a"
-            },
-            {
-                "question": "LAN stands for ______.",
-                "a": "Local Area Network",
-                "b": "Large Area Network",
-                "c": "Long Area Network",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "WAN stands for ______.",
-                "a": "Wide Area Network",
-                "b": "World Area Network",
-                "c": "none",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Network devices include ______.",
-                "a": "routers, switches and hubs",
-                "b": "only routers",
-                "c": "only switches",
-                "d": "only hubs",
-                "correct": "a"
-            },
-            {
-                "question": "The internet is a ______ network.",
-                "a": "global",
-                "b": "local",
-                "c": "none",
-                "d": "only private",
-                "correct": "a"
-            },
-            {
-                "question": "The internet is used for ______.",
-                "a": "communication and information",
-                "b": "only communication",
-                "c": "only information",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Online safety means ______.",
-                "a": "protecting yourself online",
-                "b": "sharing personal details",
-                "c": "meeting strangers",
-                "d": "clicking all links",
-                "correct": "a"
-            },
-            {
-                "question": "A password should be ______.",
-                "a": "secret",
-                "b": "shared",
-                "c": "public",
-                "d": "simple",
-                "correct": "a"
-            },
-            {
-                "question": "Cyberbullying is ______.",
-                "a": "bullying online",
-                "b": "playing online",
-                "c": "typing",
-                "d": "printing",
-                "correct": "a"
-            },
-            {
-                "question": "Safe online practice includes ______.",
-                "a": "never sharing passwords",
-                "b": "sharing personal details",
-                "c": "meeting strangers",
-                "d": "clicking all links",
-                "correct": "a"
-            },
-            {
-                "question": "Word processing is used for ______.",
-                "a": "typing and editing text",
-                "b": "calculations",
-                "c": "drawing",
-                "d": "games",
-                "correct": "a"
-            },
-            {
-                "question": "Advanced features of word processing include ______.",
-                "a": "mail merge and tables",
-                "b": "only typing",
-                "c": "only editing",
-                "d": "none",
-                "correct": "a"
-            },
-                        {
-                "question": "Raw facts and figures are called ______.",
-                "a": "data",
-                "b": "information",
-                "c": "software",
-                "d": "hardware",
-                "correct": "a"
-            },
-                        {
-                "question": "A computer system is made up of hardware, software and ______.",
-                "a": "food",
-                "b": "peopleware",
-                "c": "water",
-                "d": "furniture",
-                "correct": "b"
-            },
-                        {
-                "question": "Which pair contains an input device and an output device, in that order?",
-                "a": "Monitor and keyboard",
-                "b": "Printer and mouse",
-                "c": "Keyboard and monitor",
-                "d": "Speaker and scanner",
-                "correct": "c"
-            },
-                        {
-                "question": "Which of these is an example of application software?",
-                "a": "Microsoft Word",
-                "b": "A keyboard",
-                "c": "A monitor",
-                "d": "A mouse",
-                "correct": "a"
-            },
-            {
-                "question": "A database is an organised collection of ______.",
-                "a": "data",
-                "b": "food",
-                "c": "clothes",
-                "d": "cars",
-                "correct": "a"
-            },
-            {
-                "question": "A database management system is ______.",
-                "a": "software for managing databases",
-                "b": "hardware",
-                "c": "none",
-                "d": "only a table",
-                "correct": "a"
-            },
-            {
-                "question": "Computer programming is the process of writing ______.",
-                "a": "instructions for computers",
-                "b": "only games",
-                "c": "only websites",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A program is a set of ______.",
-                "a": "instructions",
-                "b": "data",
-                "c": "files",
-                "d": "folders",
-                "correct": "a"
-            },
-            {
-                "question": "A programming language is used to ______.",
-                "a": "write programs",
-                "b": "only play games",
-                "c": "only browse",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "Examples of programming languages include ______.",
-                "a": "Python, Java and C++",
-                "b": "only Python",
-                "c": "only Java",
-                "d": "only C++",
-                "correct": "a"
-            },
-            {
-                "question": "An algorithm is a ______ of steps.",
-                "a": "sequence",
-                "b": "single",
-                "c": "none",
-                "d": "only loop",
-                "correct": "a"
-            },
-            {
-                "question": "Binary 1010 in decimal is ______.",
-                "a": "10",
-                "b": "8",
-                "c": "12",
-                "d": "5",
-                "correct": "a"
-            },
-            {
-                "question": "Decimal 10 in binary is ______.",
-                "a": "1010",
-                "b": "1100",
-                "c": "1000",
-                "d": "1110",
-                "correct": "a"
-            },
-            {
-                "question": "Hexadecimal uses letters ______.",
-                "a": "A–F",
-                "b": "A–Z",
-                "c": "A–B",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A logic gate with one input is the ______.",
-                "a": "NOT gate",
-                "b": "AND gate",
-                "c": "OR gate",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A network allows computers to ______.",
-                "a": "share resources",
-                "b": "fight",
-                "c": "steal",
-                "d": "litter",
-                "correct": "a"
-            },
-            {
-                "question": "A router is used to ______.",
-                "a": "connect networks",
-                "b": "print",
-                "c": "type",
-                "d": "scan",
-                "correct": "a"
-            },
-            {
-                "question": "The internet is a network of ______.",
-                "a": "networks",
-                "b": "single computers",
-                "c": "none",
-                "d": "only phones",
-                "correct": "a"
-            },
-            {
-                "question": "Online ethics means ______.",
-                "a": "acceptable behaviour online",
-                "b": "bullying",
-                "c": "stealing",
-                "d": "lying",
-                "correct": "a"
-            },
-            {
-                "question": "A database table consists of ______.",
-                "a": "rows and columns",
-                "b": "only rows",
-                "c": "only columns",
-                "d": "none",
-                "correct": "a"
-            },
-            {
-                "question": "A record in a database is a ______.",
-                "a": "row of data",
-                "b": "column of data",
-                "c": "table",
-                "d": "file",
-                "correct": "a"
-            },
-            {
-                "question": "A field in a database is a ______.",
-                "a": "column of data",
-                "b": "row of data",
-                "c": "table",
-                "d": "file",
-                "correct": "a"
-            },
-            {
-                "question": "Programming helps to ______.",
-                "a": "solve problems",
-                "b": "fight",
-                "c": "steal",
-                "d": "litter",
-                "correct": "a"
-            },
-            {
-                "question": "Digital technology helps in ______.",
-                "a": "communication and work",
-                "b": "fighting",
-                "c": "stealing",
-                "d": "littering",
-                "correct": "a"
-            },
-            {
-                "type": "caseStudy",
-                "question": "A student wants to calculate the total and average of his test scores using a spreadsheet.",
-                "answer": "· (a) Formula to add scores in cells A1 to A5 (½ mark) — Answer: =SUM(A1:A5) · (b) Formula to find the average (½ mark) — Answer: =AVERAGE(A1:A5)"
-            },
-            {
-                "type": "theory",
-                "question": "Explain the following: (a) Data (b) Information (c) Computer (d) Hardware (e) Software.",
-                "answer": ""
-            },
-            {
-                "type": "theory",
-                "question": "Explain and illustrate the data cycle process with a diagram.",
-                "answer": ""
-            },
-            {
-                "type": "theory",
-                "question": "Differentiate between hardware and software, giving examples of each.",
-                "answer": ""
-            }
-        ]
+        "Digital Technologies":     [
+        {
+            "question": "Data representation in computers uses ______.",
+            "a": "binary, decimal and hexadecimal",
+            "b": "only binary",
+            "c": "only decimal",
+            "d": "only hexadecimal",
+            "correct": "a"
+        },
+        {
+            "question": "Binary uses ______ digits.",
+            "a": "two",
+            "b": "ten",
+            "c": "sixteen",
+            "d": "eight",
+            "correct": "a"
+        },
+        {
+            "question": "Decimal uses ______ digits.",
+            "a": "ten",
+            "b": "two",
+            "c": "sixteen",
+            "d": "eight",
+            "correct": "a"
+        },
+        {
+            "question": "Hexadecimal uses ______ digits.",
+            "a": "sixteen",
+            "b": "two",
+            "c": "ten",
+            "d": "eight",
+            "correct": "a"
+        },
+        {
+            "question": "A logic gate is a ______ circuit.",
+            "a": "digital",
+            "b": "analogue",
+            "c": "none",
+            "d": "only electrical",
+            "correct": "a"
+        },
+        {
+            "question": "The AND gate outputs 1 when ______.",
+            "a": "all inputs are 1",
+            "b": "any input is 1",
+            "c": "no input is 1",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "The OR gate outputs 1 when ______.",
+            "a": "any input is 1",
+            "b": "all inputs are 1",
+            "c": "no input is 1",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "The NOT gate ______ the input.",
+            "a": "inverts",
+            "b": "copies",
+            "c": "none",
+            "d": "doubles",
+            "correct": "a"
+        },
+        {
+            "question": "A truth table shows ______.",
+            "a": "all possible inputs and outputs",
+            "b": "only inputs",
+            "c": "only outputs",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A computer network is a ______ of computers.",
+            "a": "connection",
+            "b": "single",
+            "c": "type",
+            "d": "game",
+            "correct": "a"
+        },
+        {
+            "question": "Types of networks include ______.",
+            "a": "LAN, WAN and MAN",
+            "b": "only LAN",
+            "c": "only WAN",
+            "d": "only MAN",
+            "correct": "a"
+        },
+        {
+            "question": "LAN stands for ______.",
+            "a": "Local Area Network",
+            "b": "Large Area Network",
+            "c": "Long Area Network",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "WAN stands for ______.",
+            "a": "Wide Area Network",
+            "b": "World Area Network",
+            "c": "none",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Network devices include ______.",
+            "a": "routers, switches and hubs",
+            "b": "only routers",
+            "c": "only switches",
+            "d": "only hubs",
+            "correct": "a"
+        },
+        {
+            "question": "The internet is a ______ network.",
+            "a": "global",
+            "b": "local",
+            "c": "none",
+            "d": "only private",
+            "correct": "a"
+        },
+        {
+            "question": "The internet is used for ______.",
+            "a": "communication and information",
+            "b": "only communication",
+            "c": "only information",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Online safety means ______.",
+            "a": "protecting yourself online",
+            "b": "sharing personal details",
+            "c": "meeting strangers",
+            "d": "clicking all links",
+            "correct": "a"
+        },
+        {
+            "question": "A password should be ______.",
+            "a": "secret",
+            "b": "shared",
+            "c": "public",
+            "d": "simple",
+            "correct": "a"
+        },
+        {
+            "question": "Cyberbullying is ______.",
+            "a": "bullying online",
+            "b": "playing online",
+            "c": "typing",
+            "d": "printing",
+            "correct": "a"
+        },
+        {
+            "question": "Safe online practice includes ______.",
+            "a": "never sharing passwords",
+            "b": "sharing personal details",
+            "c": "meeting strangers",
+            "d": "clicking all links",
+            "correct": "a"
+        },
+        {
+            "question": "Word processing is used for ______.",
+            "a": "typing and editing text",
+            "b": "calculations",
+            "c": "drawing",
+            "d": "games",
+            "correct": "a"
+        },
+        {
+            "question": "Advanced features of word processing include ______.",
+            "a": "mail merge and tables",
+            "b": "only typing",
+            "c": "only editing",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Raw facts and figures are called ______.",
+            "a": "data",
+            "b": "information",
+            "c": "software",
+            "d": "hardware",
+            "correct": "a"
+        },
+        {
+            "question": "A computer system is made up of hardware, software and ______.",
+            "a": "food",
+            "b": "peopleware",
+            "c": "water",
+            "d": "furniture",
+            "correct": "b"
+        },
+        {
+            "question": "Which pair contains an input device and an output device, in that order?",
+            "a": "Monitor and keyboard",
+            "b": "Printer and mouse",
+            "c": "Keyboard and monitor",
+            "d": "Speaker and scanner",
+            "correct": "c"
+        },
+        {
+            "question": "Which of these is an example of application software?",
+            "a": "Microsoft Word",
+            "b": "A keyboard",
+            "c": "A monitor",
+            "d": "A mouse",
+            "correct": "a"
+        },
+        {
+            "question": "A database is an organised collection of ______.",
+            "a": "data",
+            "b": "food",
+            "c": "clothes",
+            "d": "cars",
+            "correct": "a"
+        },
+        {
+            "question": "A database management system is ______.",
+            "a": "software for managing databases",
+            "b": "hardware",
+            "c": "none",
+            "d": "only a table",
+            "correct": "a"
+        },
+        {
+            "question": "Computer programming is the process of writing ______.",
+            "a": "instructions for computers",
+            "b": "only games",
+            "c": "only websites",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A program is a set of ______.",
+            "a": "instructions",
+            "b": "data",
+            "c": "files",
+            "d": "folders",
+            "correct": "a"
+        },
+        {
+            "question": "A programming language is used to ______.",
+            "a": "write programs",
+            "b": "only play games",
+            "c": "only browse",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Examples of programming languages include ______.",
+            "a": "Python, Java and C++",
+            "b": "only Python",
+            "c": "only Java",
+            "d": "only C++",
+            "correct": "a"
+        },
+        {
+            "question": "An algorithm is a ______ of steps.",
+            "a": "sequence",
+            "b": "single",
+            "c": "none",
+            "d": "only loop",
+            "correct": "a"
+        },
+        {
+            "question": "Binary 1010 in decimal is ______.",
+            "a": "10",
+            "b": "8",
+            "c": "12",
+            "d": "5",
+            "correct": "a"
+        },
+        {
+            "question": "Decimal 10 in binary is ______.",
+            "a": "1010",
+            "b": "1100",
+            "c": "1000",
+            "d": "1110",
+            "correct": "a"
+        },
+        {
+            "question": "Hexadecimal uses letters ______.",
+            "a": "A–F",
+            "b": "A–Z",
+            "c": "A–B",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A logic gate with one input is the ______.",
+            "a": "NOT gate",
+            "b": "AND gate",
+            "c": "OR gate",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A network allows computers to ______.",
+            "a": "share resources",
+            "b": "fight",
+            "c": "steal",
+            "d": "litter",
+            "correct": "a"
+        },
+        {
+            "question": "A router is used to ______.",
+            "a": "connect networks",
+            "b": "print",
+            "c": "type",
+            "d": "scan",
+            "correct": "a"
+        },
+        {
+            "question": "The internet is a network of ______.",
+            "a": "networks",
+            "b": "single computers",
+            "c": "none",
+            "d": "only phones",
+            "correct": "a"
+        },
+        {
+            "question": "Online ethics means ______.",
+            "a": "acceptable behaviour online",
+            "b": "bullying",
+            "c": "stealing",
+            "d": "lying",
+            "correct": "a"
+        },
+        {
+            "question": "A database table consists of ______.",
+            "a": "rows and columns",
+            "b": "only rows",
+            "c": "only columns",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A record in a database is a ______.",
+            "a": "row of data",
+            "b": "column of data",
+            "c": "table",
+            "d": "file",
+            "correct": "a"
+        },
+        {
+            "question": "A field in a database is a ______.",
+            "a": "column of data",
+            "b": "row of data",
+            "c": "table",
+            "d": "file",
+            "correct": "a"
+        },
+        {
+            "question": "Programming helps to ______.",
+            "a": "solve problems",
+            "b": "fight",
+            "c": "steal",
+            "d": "litter",
+            "correct": "a"
+        },
+        {
+            "question": "Digital technology helps in ______.",
+            "a": "communication and work",
+            "b": "fighting",
+            "c": "stealing",
+            "d": "littering",
+            "correct": "a"
+        },
+        {
+            "question": "Which type of software controls the basic operations of a computer?",
+            "a": "System software",
+            "b": "Application software",
+            "c": "Presentation software",
+            "d": "Spreadsheet software",
+            "correct": "a"
+        },
+        {
+            "question": "Which storage device uses flash memory and has no moving parts?",
+            "a": "Solid-state drive",
+            "b": "DVD",
+            "c": "Magnetic tape",
+            "d": "Floppy disk",
+            "correct": "a"
+        },
+        {
+            "question": "What is the main purpose of a computer antivirus program?",
+            "a": "To detect and remove malicious software",
+            "b": "To increase screen brightness",
+            "c": "To print documents",
+            "d": "To create spreadsheets",
+            "correct": "a"
+        },
+        {
+            "question": "Which practice best protects a user account from unauthorised access?",
+            "a": "Using a strong, unique password",
+            "b": "Sharing the password with friends",
+            "c": "Using the same password everywhere",
+            "d": "Leaving the account signed in on public computers",
+            "correct": "a"
+        }
+    ]
     },
     "SS 2": {
         "English Language": [
@@ -5853,396 +5877,408 @@ const sssQuestionBank = {
         "correct": "b"
     }
 ],
-        "CHS": [
-    {
-        "question": "A good follower should be ______.",
-        "a": "loyal and obedient",
-        "b": "disloyal",
-        "c": "disobedient",
-        "d": "lazy",
-        "correct": "a"
-    },
-    {
-        "question": "Leadership and followership are ______.",
-        "a": "complementary",
-        "b": "opposed",
-        "c": "the same",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "Public service is work done for ______.",
-        "a": "the government",
-        "b": "private companies only",
-        "c": "individuals only",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "Accountability means ______.",
-        "a": "being answerable for one's actions",
-        "b": "hiding actions",
-        "c": "stealing",
-        "d": "lying",
-        "correct": "a"
-    },
-    {
-        "question": "Public servants should be ______.",
-        "a": "accountable and transparent",
-        "b": "corrupt",
-        "c": "dishonest",
-        "d": "lazy",
-        "correct": "a"
-    },
-    {
-        "question": "National security is the protection of ______.",
-        "a": "a country from threats",
-        "b": "only the army",
-        "c": "only the police",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "National defense is the protection of a country from ______.",
-        "a": "external attacks",
-        "b": "internal only",
-        "c": "none",
-        "d": "only natural disasters",
-        "correct": "a"
-    },
-    {
-        "question": "The armed forces are responsible for ______.",
-        "a": "national defense",
-        "b": "cooking",
-        "c": "farming",
-        "d": "teaching",
-        "correct": "a"
-    },
-    {
-        "question": "The police are responsible for ______.",
-        "a": "internal security",
-        "b": "external defense",
-        "c": "cooking",
-        "d": "farming",
-        "correct": "a"
-    },
-    {
-        "question": "Social justice means ______.",
-        "a": "fairness in society",
-        "b": "corruption",
-        "c": "dishonesty",
-        "d": "laziness",
-        "correct": "a"
-    },
-    {
-        "question": "Equality means ______.",
-        "a": "equal rights for all",
-        "b": "only for the rich",
-        "c": "only for men",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "A good leader should be ______.",
-        "a": "accountable",
-        "b": "corrupt",
-        "c": "dishonest",
-        "d": "selfish",
-        "correct": "a"
-    },
-    {
-        "question": "A constitution is best described as ______.",
-        "a": "a country's supreme set of laws and principles",
-        "b": "a list of market prices",
-        "c": "a private family agreement",
-        "d": "a school timetable",
-        "correct": "a"
-    },
-    {
-        "question": "Public service should be ______.",
-        "a": "transparent",
-        "b": "corrupt",
-        "c": "hidden",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "National security is important for ______.",
-        "a": "peace and development",
-        "b": "division",
-        "c": "war",
-        "d": "conflict",
-        "correct": "a"
-    },
-    {
-        "question": "Social justice promotes ______.",
-        "a": "peace",
-        "b": "conflict",
-        "c": "war",
-        "d": "fighting",
-        "correct": "a"
-    },
-    {
-        "question": "Equality promotes ______.",
-        "a": "fairness",
-        "b": "corruption",
-        "c": "dishonesty",
-        "d": "laziness",
-        "correct": "a"
-    },
-    {
-        "question": "Leadership is important for ______.",
-        "a": "national development",
-        "b": "division",
-        "c": "war",
-        "d": "conflict",
-        "correct": "a"
-    },
-    {
-        "question": "Followership is important for ______.",
-        "a": "national development",
-        "b": "division",
-        "c": "war",
-        "d": "conflict",
-        "correct": "a"
-    },
-    {
-        "question": "The main purpose of a constitution is to ______.",
-        "a": "abolish all public institutions",
-        "b": "provide a framework for governing a country",
-        "c": "prevent citizens from voting",
-        "d": "replace every court",
-        "correct": "b"
-    },
-    {
-        "question": "National defense protects a country from ______.",
-        "a": "external attacks",
-        "b": "internal only",
-        "c": "none",
-        "d": "only natural disasters",
-        "correct": "a"
-    },
-    {
-        "question": "Social justice ensures ______.",
-        "a": "fairness",
-        "b": "corruption",
-        "c": "dishonesty",
-        "d": "laziness",
-        "correct": "a"
-    },
-    {
-        "question": "Equality ensures ______.",
-        "a": "equal rights",
-        "b": "inequality",
-        "c": "corruption",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "A rigid constitution is one that ______.",
-        "a": "can be changed by an ordinary law",
-        "b": "cannot be amended at all",
-        "c": "requires a special procedure for amendment",
-        "d": "is written by one citizen",
-        "correct": "c"
-    },
-    {
-        "question": "A flexible constitution can generally be amended through ______.",
-        "a": "the same process as ordinary laws",
-        "b": "military orders only",
-        "c": "a referendum in every case",
-        "d": "the approval of foreign governments",
-        "correct": "a"
-    },
-    {
-        "question": "Public service is important for ______.",
-        "a": "development",
-        "b": "division",
-        "c": "war",
-        "d": "conflict",
-        "correct": "a"
-    },
-    {
-        "question": "National security is the responsibility of ______.",
-        "a": "everyone",
-        "b": "only the army",
-        "c": "only the police",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "The rule of law means that ______.",
-        "a": "only leaders must obey the law",
-        "b": "everyone, including government officials, is subject to the law",
-        "c": "courts are above the constitution",
-        "d": "laws apply only during elections",
-        "correct": "b"
-    },
-    {
-        "question": "Equality is important for ______.",
-        "a": "peace",
-        "b": "conflict",
-        "c": "war",
-        "d": "fighting",
-        "correct": "a"
-    },
-    {
-        "question": "Leadership and followership require ______.",
-        "a": "mutual respect",
-        "b": "fighting",
-        "c": "stealing",
-        "d": "littering",
-        "correct": "a"
-    },
-    {
-        "question": "Fundamental human rights are ______.",
-        "a": "privileges reserved for public officers",
-        "b": "basic rights and freedoms belonging to people",
-        "c": "benefits given only to wealthy citizens",
-        "d": "rules made by private companies",
-        "correct": "b"
-    },
-    {
-        "question": "National security protects ______.",
-        "a": "lives and property",
-        "b": "only property",
-        "c": "only lives",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "Which institution is mainly responsible for interpreting laws?",
-        "a": "The legislature",
-        "b": "The judiciary",
-        "c": "The police service",
-        "d": "The civil service",
-        "correct": "b"
-    },
-    {
-        "question": "The right to express one's opinions peacefully is called freedom of ______.",
-        "a": "movement",
-        "b": "expression",
-        "c": "property",
-        "d": "association",
-        "correct": "b"
-    },
-    {
-        "question": "The right to belong to or form lawful groups is freedom of ______.",
-        "a": "association",
-        "b": "movement",
-        "c": "religion",
-        "d": "property",
-        "correct": "a"
-    },
-    {
-        "question": "A citizen's right to fair hearing means that the person should ______.",
-        "a": "be punished without a trial",
-        "b": "have an opportunity to present a case before an impartial authority",
-        "c": "be denied legal representation",
-        "d": "be judged by public opinion",
-        "correct": "b"
-    },
-    {
-        "question": "An example of a civic responsibility is ______.",
-        "a": "obeying lawful rules and paying taxes",
-        "b": "destroying public property",
-        "c": "avoiding all community duties",
-        "d": "refusing to respect others' rights",
-        "correct": "a"
-    },
-    {
-        "question": "National defense is important for ______.",
-        "a": "peace",
-        "b": "conflict",
-        "c": "war",
-        "d": "fighting",
-        "correct": "a"
-    },
-    {
-        "question": "Public accountability requires public officers to ______.",
-        "a": "use public funds without records",
-        "b": "explain and take responsibility for their official actions",
-        "c": "avoid answering questions",
-        "d": "serve only their relatives",
-        "correct": "b"
-    },
-    {
-        "question": "A public service is established mainly to ______.",
-        "a": "provide services and implement government policies",
-        "b": "conduct private family businesses",
-        "c": "replace the national courts",
-        "d": "organise political campaigns",
-        "correct": "a"
-    },
-    {
-        "question": "National security includes protecting a country from ______.",
-        "a": "only sporting defeats",
-        "b": "threats to its people, institutions and territorial integrity",
-        "c": "all peaceful criticism",
-        "d": "ordinary classroom activities",
-        "correct": "b"
-    },
-    {
-        "question": "The primary role of the police is to ______.",
-        "a": "make the national budget",
-        "b": "maintain law and order and prevent crime",
-        "c": "interpret the constitution",
-        "d": "conduct foreign relations",
-        "correct": "b"
-    },
-    {
-        "question": "The armed forces are mainly responsible for ______.",
-        "a": "defending the country against external aggression",
-        "b": "collecting school fees",
-        "c": "settling every private disagreement",
-        "d": "issuing court judgments",
-        "correct": "a"
-    },
-    {
-        "type": "caseStudy",
-        "question": "A public servant is accused of diverting funds meant for a road project.",
-        "answer": "· (a) What offence has been committed? (½ mark) — Answer: Corruption/embezzlement of public funds. · (b) State two effects on the community. (½ mark) — Answer: Poor roads; poverty/ underdevelopment."
-    },
-    {
-        "type": "theory",
-        "question": "Explain the term \"Constitution\". (b) Is a Constitution important in a country? Discuss and give your reasons.",
-        "answer": ""
-    },
-    {
-        "type": "theory",
-        "question": "Differentiate between a rigid Constitution and a flexible Constitution.",
-        "answer": ""
-    },
-    {
-        "type": "theory",
-        "question": "Explain the concept of law and order. (b) What are fundamental human rights? List them.",
-        "answer": ""
-    },
-    {
-        "question": "The right to peaceful assembly allows citizens to ______.",
-        "a": "gather lawfully to express a common view",
-        "b": "destroy public property",
-        "c": "ignore every court order",
-        "d": "prevent others from voting",
-        "correct": "a"
-    },
-    {
-        "question": "Equality before the law means that ______.",
-        "a": "wealthy people have special laws",
-        "b": "the law should apply equally to all persons",
-        "c": "only public servants are protected",
-        "d": "citizens cannot challenge decisions",
-        "correct": "b"
-    },
-    {
-        "question": "A responsible follower supports good leadership by ______.",
-        "a": "obeying every instruction even when unlawful",
-        "b": "cooperating and offering constructive advice",
-        "c": "refusing to perform duties",
-        "d": "encouraging dishonesty",
-        "correct": "b"
-    }
-],
+        "CHS":     [
+        {
+            "question": "A good follower should be ______.",
+            "a": "loyal and obedient",
+            "b": "disloyal",
+            "c": "disobedient",
+            "d": "lazy",
+            "correct": "a"
+        },
+        {
+            "question": "Leadership and followership are ______.",
+            "a": "complementary",
+            "b": "opposed",
+            "c": "the same",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Public service is work done for ______.",
+            "a": "the government",
+            "b": "private companies only",
+            "c": "individuals only",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Accountability means ______.",
+            "a": "being answerable for one's actions",
+            "b": "hiding actions",
+            "c": "stealing",
+            "d": "lying",
+            "correct": "a"
+        },
+        {
+            "question": "Public servants should be ______.",
+            "a": "accountable and transparent",
+            "b": "corrupt",
+            "c": "dishonest",
+            "d": "lazy",
+            "correct": "a"
+        },
+        {
+            "question": "National security is the protection of ______.",
+            "a": "a country from threats",
+            "b": "only the army",
+            "c": "only the police",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "National defense is the protection of a country from ______.",
+            "a": "external attacks",
+            "b": "internal only",
+            "c": "none",
+            "d": "only natural disasters",
+            "correct": "a"
+        },
+        {
+            "question": "The armed forces are responsible for ______.",
+            "a": "national defense",
+            "b": "cooking",
+            "c": "farming",
+            "d": "teaching",
+            "correct": "a"
+        },
+        {
+            "question": "The police are responsible for ______.",
+            "a": "internal security",
+            "b": "external defense",
+            "c": "cooking",
+            "d": "farming",
+            "correct": "a"
+        },
+        {
+            "question": "Social justice means ______.",
+            "a": "fairness in society",
+            "b": "corruption",
+            "c": "dishonesty",
+            "d": "laziness",
+            "correct": "a"
+        },
+        {
+            "question": "Equality means ______.",
+            "a": "equal rights for all",
+            "b": "only for the rich",
+            "c": "only for men",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A good leader should be ______.",
+            "a": "accountable",
+            "b": "corrupt",
+            "c": "dishonest",
+            "d": "selfish",
+            "correct": "a"
+        },
+        {
+            "question": "A constitution is best described as ______.",
+            "a": "a country's supreme set of laws and principles",
+            "b": "a list of market prices",
+            "c": "a private family agreement",
+            "d": "a school timetable",
+            "correct": "a"
+        },
+        {
+            "question": "Public service should be ______.",
+            "a": "transparent",
+            "b": "corrupt",
+            "c": "hidden",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "National security is important for ______.",
+            "a": "peace and development",
+            "b": "division",
+            "c": "war",
+            "d": "conflict",
+            "correct": "a"
+        },
+        {
+            "question": "Social justice promotes ______.",
+            "a": "peace",
+            "b": "conflict",
+            "c": "war",
+            "d": "fighting",
+            "correct": "a"
+        },
+        {
+            "question": "Equality promotes ______.",
+            "a": "fairness",
+            "b": "corruption",
+            "c": "dishonesty",
+            "d": "laziness",
+            "correct": "a"
+        },
+        {
+            "question": "Leadership is important for ______.",
+            "a": "national development",
+            "b": "division",
+            "c": "war",
+            "d": "conflict",
+            "correct": "a"
+        },
+        {
+            "question": "Followership is important for ______.",
+            "a": "national development",
+            "b": "division",
+            "c": "war",
+            "d": "conflict",
+            "correct": "a"
+        },
+        {
+            "question": "The main purpose of a constitution is to ______.",
+            "a": "abolish all public institutions",
+            "b": "provide a framework for governing a country",
+            "c": "prevent citizens from voting",
+            "d": "replace every court",
+            "correct": "b"
+        },
+        {
+            "question": "National defense protects a country from ______.",
+            "a": "external attacks",
+            "b": "internal only",
+            "c": "none",
+            "d": "only natural disasters",
+            "correct": "a"
+        },
+        {
+            "question": "Social justice ensures ______.",
+            "a": "fairness",
+            "b": "corruption",
+            "c": "dishonesty",
+            "d": "laziness",
+            "correct": "a"
+        },
+        {
+            "question": "Equality ensures ______.",
+            "a": "equal rights",
+            "b": "inequality",
+            "c": "corruption",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A rigid constitution is one that ______.",
+            "a": "can be changed by an ordinary law",
+            "b": "cannot be amended at all",
+            "c": "requires a special procedure for amendment",
+            "d": "is written by one citizen",
+            "correct": "c"
+        },
+        {
+            "question": "A flexible constitution can generally be amended through ______.",
+            "a": "the same process as ordinary laws",
+            "b": "military orders only",
+            "c": "a referendum in every case",
+            "d": "the approval of foreign governments",
+            "correct": "a"
+        },
+        {
+            "question": "Public service is important for ______.",
+            "a": "development",
+            "b": "division",
+            "c": "war",
+            "d": "conflict",
+            "correct": "a"
+        },
+        {
+            "question": "National security is the responsibility of ______.",
+            "a": "everyone",
+            "b": "only the army",
+            "c": "only the police",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "The rule of law means that ______.",
+            "a": "only leaders must obey the law",
+            "b": "everyone, including government officials, is subject to the law",
+            "c": "courts are above the constitution",
+            "d": "laws apply only during elections",
+            "correct": "b"
+        },
+        {
+            "question": "Equality is important for ______.",
+            "a": "peace",
+            "b": "conflict",
+            "c": "war",
+            "d": "fighting",
+            "correct": "a"
+        },
+        {
+            "question": "Leadership and followership require ______.",
+            "a": "mutual respect",
+            "b": "fighting",
+            "c": "stealing",
+            "d": "littering",
+            "correct": "a"
+        },
+        {
+            "question": "Fundamental human rights are ______.",
+            "a": "privileges reserved for public officers",
+            "b": "basic rights and freedoms belonging to people",
+            "c": "benefits given only to wealthy citizens",
+            "d": "rules made by private companies",
+            "correct": "b"
+        },
+        {
+            "question": "National security protects ______.",
+            "a": "lives and property",
+            "b": "only property",
+            "c": "only lives",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Which institution is mainly responsible for interpreting laws?",
+            "a": "The legislature",
+            "b": "The judiciary",
+            "c": "The police service",
+            "d": "The civil service",
+            "correct": "b"
+        },
+        {
+            "question": "The right to express one's opinions peacefully is called freedom of ______.",
+            "a": "movement",
+            "b": "expression",
+            "c": "property",
+            "d": "association",
+            "correct": "b"
+        },
+        {
+            "question": "The right to belong to or form lawful groups is freedom of ______.",
+            "a": "association",
+            "b": "movement",
+            "c": "religion",
+            "d": "property",
+            "correct": "a"
+        },
+        {
+            "question": "A citizen's right to fair hearing means that the person should ______.",
+            "a": "be punished without a trial",
+            "b": "have an opportunity to present a case before an impartial authority",
+            "c": "be denied legal representation",
+            "d": "be judged by public opinion",
+            "correct": "b"
+        },
+        {
+            "question": "An example of a civic responsibility is ______.",
+            "a": "obeying lawful rules and paying taxes",
+            "b": "destroying public property",
+            "c": "avoiding all community duties",
+            "d": "refusing to respect others' rights",
+            "correct": "a"
+        },
+        {
+            "question": "National defense is important for ______.",
+            "a": "peace",
+            "b": "conflict",
+            "c": "war",
+            "d": "fighting",
+            "correct": "a"
+        },
+        {
+            "question": "Public accountability requires public officers to ______.",
+            "a": "use public funds without records",
+            "b": "explain and take responsibility for their official actions",
+            "c": "avoid answering questions",
+            "d": "serve only their relatives",
+            "correct": "b"
+        },
+        {
+            "question": "A public service is established mainly to ______.",
+            "a": "provide services and implement government policies",
+            "b": "conduct private family businesses",
+            "c": "replace the national courts",
+            "d": "organise political campaigns",
+            "correct": "a"
+        },
+        {
+            "question": "National security includes protecting a country from ______.",
+            "a": "only sporting defeats",
+            "b": "threats to its people, institutions and territorial integrity",
+            "c": "all peaceful criticism",
+            "d": "ordinary classroom activities",
+            "correct": "b"
+        },
+        {
+            "question": "The primary role of the police is to ______.",
+            "a": "make the national budget",
+            "b": "maintain law and order and prevent crime",
+            "c": "interpret the constitution",
+            "d": "conduct foreign relations",
+            "correct": "b"
+        },
+        {
+            "question": "The armed forces are mainly responsible for ______.",
+            "a": "defending the country against external aggression",
+            "b": "collecting school fees",
+            "c": "settling every private disagreement",
+            "d": "issuing court judgments",
+            "correct": "a"
+        },
+        {
+            "question": "The right to peaceful assembly allows citizens to ______.",
+            "a": "gather lawfully to express a common view",
+            "b": "destroy public property",
+            "c": "ignore every court order",
+            "d": "prevent others from voting",
+            "correct": "a"
+        },
+        {
+            "question": "Equality before the law means that ______.",
+            "a": "wealthy people have special laws",
+            "b": "the law should apply equally to all persons",
+            "c": "only public servants are protected",
+            "d": "citizens cannot challenge decisions",
+            "correct": "b"
+        },
+        {
+            "question": "A responsible follower supports good leadership by ______.",
+            "a": "obeying every instruction even when unlawful",
+            "b": "cooperating and offering constructive advice",
+            "c": "refusing to perform duties",
+            "d": "encouraging dishonesty",
+            "correct": "b"
+        },
+        {
+            "question": "The separation of powers helps to prevent ______.",
+            "a": "abuse of governmental power",
+            "b": "citizenship education",
+            "c": "cultural exchange",
+            "d": "public participation",
+            "correct": "a"
+        },
+        {
+            "question": "Which institution is primarily responsible for interpreting laws in Nigeria?",
+            "a": "The Judiciary",
+            "b": "The Executive",
+            "c": "The Legislature",
+            "d": "The Civil Service Commission",
+            "correct": "a"
+        },
+        {
+            "question": "A peaceful way of resolving disagreement between communities is ______.",
+            "a": "dialogue and mediation",
+            "b": "revenge",
+            "c": "violent intimidation",
+            "d": "destruction of property",
+            "correct": "a"
+        },
+        {
+            "question": "Which of these is a responsibility of a good citizen during elections?",
+            "a": "Voting peacefully and obeying electoral rules",
+            "b": "Buying votes",
+            "c": "Destroying ballot papers",
+            "d": "Threatening election officials",
+            "correct": "a"
+        }
+    ],
         "Biology": [
             {
                 "question": "Living things are characterised by ______.",
@@ -9753,396 +9789,408 @@ const sssQuestionBank = {
         "answer": "· (a) List the four Ps the company must consider. (½ mark) — Answer: Product, price, place, promotion. · (b) State two ways the company can promote the drink. (½ mark) — Answer: Advertising on radio/TV; sales promotions/discounts."
     }
 ],
-        "Digital Technologies": [
-    {
-        "question": "Hexadecimal uses ______ digits.",
-        "a": "sixteen",
-        "b": "two",
-        "c": "ten",
-        "d": "eight",
-        "correct": "a"
-    },
-    {
-        "question": "A logic gate is a ______ circuit.",
-        "a": "digital",
-        "b": "analogue",
-        "c": "none",
-        "d": "only electrical",
-        "correct": "a"
-    },
-    {
-        "question": "The AND gate outputs 1 when ______.",
-        "a": "all inputs are 1",
-        "b": "any input is 1",
-        "c": "no input is 1",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "The OR gate outputs 1 when ______.",
-        "a": "any input is 1",
-        "b": "all inputs are 1",
-        "c": "no input is 1",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "The NOT gate ______ the input.",
-        "a": "inverts",
-        "b": "copies",
-        "c": "none",
-        "d": "doubles",
-        "correct": "a"
-    },
-    {
-        "question": "A truth table shows ______.",
-        "a": "all possible inputs and outputs",
-        "b": "only inputs",
-        "c": "only outputs",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "A computer network is a ______ of computers.",
-        "a": "connection",
-        "b": "single",
-        "c": "type",
-        "d": "game",
-        "correct": "a"
-    },
-    {
-        "question": "Types of networks include ______.",
-        "a": "LAN, WAN and MAN",
-        "b": "only LAN",
-        "c": "only WAN",
-        "d": "only MAN",
-        "correct": "a"
-    },
-    {
-        "question": "LAN stands for ______.",
-        "a": "Local Area Network",
-        "b": "Large Area Network",
-        "c": "Long Area Network",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "WAN stands for ______.",
-        "a": "Wide Area Network",
-        "b": "World Area Network",
-        "c": "none",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "Network devices include ______.",
-        "a": "routers, switches and hubs",
-        "b": "only routers",
-        "c": "only switches",
-        "d": "only hubs",
-        "correct": "a"
-    },
-    {
-        "question": "The internet is a ______ network.",
-        "a": "global",
-        "b": "local",
-        "c": "none",
-        "d": "only private",
-        "correct": "a"
-    },
-    {
-        "question": "The internet is used for ______.",
-        "a": "communication and information",
-        "b": "only communication",
-        "c": "only information",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "Online safety means ______.",
-        "a": "protecting yourself online",
-        "b": "sharing personal details",
-        "c": "meeting strangers",
-        "d": "clicking all links",
-        "correct": "a"
-    },
-    {
-        "question": "A password should be ______.",
-        "a": "secret",
-        "b": "shared",
-        "c": "public",
-        "d": "simple",
-        "correct": "a"
-    },
-    {
-        "question": "Cyberbullying is ______.",
-        "a": "bullying online",
-        "b": "playing online",
-        "c": "typing",
-        "d": "printing",
-        "correct": "a"
-    },
-    {
-        "question": "Safe online practice includes ______.",
-        "a": "never sharing passwords",
-        "b": "sharing personal details",
-        "c": "meeting strangers",
-        "d": "clicking all links",
-        "correct": "a"
-    },
-    {
-        "question": "Word processing is used for ______.",
-        "a": "typing and editing text",
-        "b": "calculations",
-        "c": "drawing",
-        "d": "games",
-        "correct": "a"
-    },
-    {
-        "question": "Advanced features of word processing include ______.",
-        "a": "mail merge and tables",
-        "b": "only typing",
-        "c": "only editing",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "A spreadsheet is used for ______.",
-        "a": "calculations and data analysis",
-        "b": "drawing",
-        "c": "typing letters",
-        "d": "gaming",
-        "correct": "a"
-    },
-    {
-        "question": "A formula in a spreadsheet begins with ______.",
-        "a": "=",
-        "b": "+",
-        "c": "–",
-        "d": "*",
-        "correct": "a"
-    },
-    {
-        "question": "The SUM function is used to ______.",
-        "a": "add numbers",
-        "b": "subtract",
-        "c": "multiply",
-        "d": "divide",
-        "correct": "a"
-    },
-    {
-        "question": "The AVERAGE function calculates the ______.",
-        "a": "mean",
-        "b": "sum",
-        "c": "product",
-        "d": "difference",
-        "correct": "a"
-    },
-    {
-        "question": "A database is an organised collection of ______.",
-        "a": "data",
-        "b": "food",
-        "c": "clothes",
-        "d": "cars",
-        "correct": "a"
-    },
-    {
-        "question": "A database management system is ______.",
-        "a": "software for managing databases",
-        "b": "hardware",
-        "c": "none",
-        "d": "only a table",
-        "correct": "a"
-    },
-    {
-        "question": "Computer programming is the process of writing ______.",
-        "a": "instructions for computers",
-        "b": "only games",
-        "c": "only websites",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "A program is a set of ______.",
-        "a": "instructions",
-        "b": "data",
-        "c": "files",
-        "d": "folders",
-        "correct": "a"
-    },
-    {
-        "question": "A programming language is used to ______.",
-        "a": "write programs",
-        "b": "only play games",
-        "c": "only browse",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "Examples of programming languages include ______.",
-        "a": "Python, Java and C++",
-        "b": "only Python",
-        "c": "only Java",
-        "d": "only C++",
-        "correct": "a"
-    },
-    {
-        "question": "An algorithm is a ______ of steps.",
-        "a": "sequence",
-        "b": "single",
-        "c": "none",
-        "d": "only loop",
-        "correct": "a"
-    },
-    {
-        "question": "Binary 1010 in decimal is ______.",
-        "a": "10",
-        "b": "8",
-        "c": "12",
-        "d": "5",
-        "correct": "a"
-    },
-    {
-        "question": "Decimal 10 in binary is ______.",
-        "a": "1010",
-        "b": "1100",
-        "c": "1000",
-        "d": "1110",
-        "correct": "a"
-    },
-    {
-        "question": "Hexadecimal uses letters ______.",
-        "a": "A–F",
-        "b": "A–Z",
-        "c": "A–B",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "A logic gate with one input is the ______.",
-        "a": "NOT gate",
-        "b": "AND gate",
-        "c": "OR gate",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "A network allows computers to ______.",
-        "a": "share resources",
-        "b": "fight",
-        "c": "steal",
-        "d": "litter",
-        "correct": "a"
-    },
-    {
-        "question": "A router is used to ______.",
-        "a": "connect networks",
-        "b": "print",
-        "c": "type",
-        "d": "scan",
-        "correct": "a"
-    },
-    {
-        "question": "The internet is a network of ______.",
-        "a": "networks",
-        "b": "single computers",
-        "c": "none",
-        "d": "only phones",
-        "correct": "a"
-    },
-    {
-        "question": "Online ethics means ______.",
-        "a": "acceptable behaviour online",
-        "b": "bullying",
-        "c": "stealing",
-        "d": "lying",
-        "correct": "a"
-    },
-    {
-        "question": "A database table consists of ______.",
-        "a": "rows and columns",
-        "b": "only rows",
-        "c": "only columns",
-        "d": "none",
-        "correct": "a"
-    },
-    {
-        "question": "A record in a database is a ______.",
-        "a": "row of data",
-        "b": "column of data",
-        "c": "table",
-        "d": "file",
-        "correct": "a"
-    },
-    {
-        "question": "A field in a database is a ______.",
-        "a": "column of data",
-        "b": "row of data",
-        "c": "table",
-        "d": "file",
-        "correct": "a"
-    },
-    {
-        "question": "Programming helps to ______.",
-        "a": "solve problems",
-        "b": "fight",
-        "c": "steal",
-        "d": "litter",
-        "correct": "a"
-    },
-    {
-        "question": "Digital technology helps in ______.",
-        "a": "communication and work",
-        "b": "fighting",
-        "c": "stealing",
-        "d": "littering",
-        "correct": "a"
-    },
-    {
-        "type": "theory",
-        "question": "Convert the following decimal numbers to binary and vice versa: (a) 45₁₀ (b) 1101₂ (c) 100₁₀ (d) 10110₂.",
-        "answer": ""
-    },
-    {
-        "type": "theory",
-        "question": "What is a spreadsheet? Mention three spreadsheet packages you know.",
-        "answer": ""
-    },
-    {
-        "type": "theory",
-        "question": "Define a computer network. List and explain the types of networks.",
-        "answer": ""
-    },
-    {
-        "type": "theory",
-        "question": "What is the Internet? List and explain five uses of the Internet.",
-        "answer": ""
-    },
-    {
-        "question": "The binary number 1111 is equal to which decimal number?",
-        "a": "13",
-        "b": "14",
-        "c": "15",
-        "d": "16",
-        "correct": "c"
-    },
-    {
-        "question": "Which spreadsheet function is used to find the highest value in a range?",
-        "a": "MIN",
-        "b": "MAX",
-        "c": "COUNT",
-        "d": "AVERAGE",
-        "correct": "b"
-    },
-    {
-        "question": "A device that directs data between different networks is a ______.",
-        "a": "router",
-        "b": "keyboard",
-        "c": "scanner",
-        "d": "speaker",
-        "correct": "a"
-    }
-]
+        "Digital Technologies":     [
+        {
+            "question": "Hexadecimal uses ______ digits.",
+            "a": "sixteen",
+            "b": "two",
+            "c": "ten",
+            "d": "eight",
+            "correct": "a"
+        },
+        {
+            "question": "A logic gate is a ______ circuit.",
+            "a": "digital",
+            "b": "analogue",
+            "c": "none",
+            "d": "only electrical",
+            "correct": "a"
+        },
+        {
+            "question": "The AND gate outputs 1 when ______.",
+            "a": "all inputs are 1",
+            "b": "any input is 1",
+            "c": "no input is 1",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "The OR gate outputs 1 when ______.",
+            "a": "any input is 1",
+            "b": "all inputs are 1",
+            "c": "no input is 1",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "The NOT gate ______ the input.",
+            "a": "inverts",
+            "b": "copies",
+            "c": "none",
+            "d": "doubles",
+            "correct": "a"
+        },
+        {
+            "question": "A truth table shows ______.",
+            "a": "all possible inputs and outputs",
+            "b": "only inputs",
+            "c": "only outputs",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A computer network is a ______ of computers.",
+            "a": "connection",
+            "b": "single",
+            "c": "type",
+            "d": "game",
+            "correct": "a"
+        },
+        {
+            "question": "Types of networks include ______.",
+            "a": "LAN, WAN and MAN",
+            "b": "only LAN",
+            "c": "only WAN",
+            "d": "only MAN",
+            "correct": "a"
+        },
+        {
+            "question": "LAN stands for ______.",
+            "a": "Local Area Network",
+            "b": "Large Area Network",
+            "c": "Long Area Network",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "WAN stands for ______.",
+            "a": "Wide Area Network",
+            "b": "World Area Network",
+            "c": "none",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Network devices include ______.",
+            "a": "routers, switches and hubs",
+            "b": "only routers",
+            "c": "only switches",
+            "d": "only hubs",
+            "correct": "a"
+        },
+        {
+            "question": "The internet is a ______ network.",
+            "a": "global",
+            "b": "local",
+            "c": "none",
+            "d": "only private",
+            "correct": "a"
+        },
+        {
+            "question": "The internet is used for ______.",
+            "a": "communication and information",
+            "b": "only communication",
+            "c": "only information",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Online safety means ______.",
+            "a": "protecting yourself online",
+            "b": "sharing personal details",
+            "c": "meeting strangers",
+            "d": "clicking all links",
+            "correct": "a"
+        },
+        {
+            "question": "A password should be ______.",
+            "a": "secret",
+            "b": "shared",
+            "c": "public",
+            "d": "simple",
+            "correct": "a"
+        },
+        {
+            "question": "Cyberbullying is ______.",
+            "a": "bullying online",
+            "b": "playing online",
+            "c": "typing",
+            "d": "printing",
+            "correct": "a"
+        },
+        {
+            "question": "Safe online practice includes ______.",
+            "a": "never sharing passwords",
+            "b": "sharing personal details",
+            "c": "meeting strangers",
+            "d": "clicking all links",
+            "correct": "a"
+        },
+        {
+            "question": "Word processing is used for ______.",
+            "a": "typing and editing text",
+            "b": "calculations",
+            "c": "drawing",
+            "d": "games",
+            "correct": "a"
+        },
+        {
+            "question": "Advanced features of word processing include ______.",
+            "a": "mail merge and tables",
+            "b": "only typing",
+            "c": "only editing",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A spreadsheet is used for ______.",
+            "a": "calculations and data analysis",
+            "b": "drawing",
+            "c": "typing letters",
+            "d": "gaming",
+            "correct": "a"
+        },
+        {
+            "question": "A formula in a spreadsheet begins with ______.",
+            "a": "=",
+            "b": "+",
+            "c": "–",
+            "d": "*",
+            "correct": "a"
+        },
+        {
+            "question": "The SUM function is used to ______.",
+            "a": "add numbers",
+            "b": "subtract",
+            "c": "multiply",
+            "d": "divide",
+            "correct": "a"
+        },
+        {
+            "question": "The AVERAGE function calculates the ______.",
+            "a": "mean",
+            "b": "sum",
+            "c": "product",
+            "d": "difference",
+            "correct": "a"
+        },
+        {
+            "question": "A database is an organised collection of ______.",
+            "a": "data",
+            "b": "food",
+            "c": "clothes",
+            "d": "cars",
+            "correct": "a"
+        },
+        {
+            "question": "A database management system is ______.",
+            "a": "software for managing databases",
+            "b": "hardware",
+            "c": "none",
+            "d": "only a table",
+            "correct": "a"
+        },
+        {
+            "question": "Computer programming is the process of writing ______.",
+            "a": "instructions for computers",
+            "b": "only games",
+            "c": "only websites",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A program is a set of ______.",
+            "a": "instructions",
+            "b": "data",
+            "c": "files",
+            "d": "folders",
+            "correct": "a"
+        },
+        {
+            "question": "A programming language is used to ______.",
+            "a": "write programs",
+            "b": "only play games",
+            "c": "only browse",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "Examples of programming languages include ______.",
+            "a": "Python, Java and C++",
+            "b": "only Python",
+            "c": "only Java",
+            "d": "only C++",
+            "correct": "a"
+        },
+        {
+            "question": "An algorithm is a ______ of steps.",
+            "a": "sequence",
+            "b": "single",
+            "c": "none",
+            "d": "only loop",
+            "correct": "a"
+        },
+        {
+            "question": "Binary 1010 in decimal is ______.",
+            "a": "10",
+            "b": "8",
+            "c": "12",
+            "d": "5",
+            "correct": "a"
+        },
+        {
+            "question": "Decimal 10 in binary is ______.",
+            "a": "1010",
+            "b": "1100",
+            "c": "1000",
+            "d": "1110",
+            "correct": "a"
+        },
+        {
+            "question": "Hexadecimal uses letters ______.",
+            "a": "A–F",
+            "b": "A–Z",
+            "c": "A–B",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A logic gate with one input is the ______.",
+            "a": "NOT gate",
+            "b": "AND gate",
+            "c": "OR gate",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A network allows computers to ______.",
+            "a": "share resources",
+            "b": "fight",
+            "c": "steal",
+            "d": "litter",
+            "correct": "a"
+        },
+        {
+            "question": "A router is used to ______.",
+            "a": "connect networks",
+            "b": "print",
+            "c": "type",
+            "d": "scan",
+            "correct": "a"
+        },
+        {
+            "question": "The internet is a network of ______.",
+            "a": "networks",
+            "b": "single computers",
+            "c": "none",
+            "d": "only phones",
+            "correct": "a"
+        },
+        {
+            "question": "Online ethics means ______.",
+            "a": "acceptable behaviour online",
+            "b": "bullying",
+            "c": "stealing",
+            "d": "lying",
+            "correct": "a"
+        },
+        {
+            "question": "A database table consists of ______.",
+            "a": "rows and columns",
+            "b": "only rows",
+            "c": "only columns",
+            "d": "none",
+            "correct": "a"
+        },
+        {
+            "question": "A record in a database is a ______.",
+            "a": "row of data",
+            "b": "column of data",
+            "c": "table",
+            "d": "file",
+            "correct": "a"
+        },
+        {
+            "question": "A field in a database is a ______.",
+            "a": "column of data",
+            "b": "row of data",
+            "c": "table",
+            "d": "file",
+            "correct": "a"
+        },
+        {
+            "question": "Programming helps to ______.",
+            "a": "solve problems",
+            "b": "fight",
+            "c": "steal",
+            "d": "litter",
+            "correct": "a"
+        },
+        {
+            "question": "Digital technology helps in ______.",
+            "a": "communication and work",
+            "b": "fighting",
+            "c": "stealing",
+            "d": "littering",
+            "correct": "a"
+        },
+        {
+            "question": "The binary number 1111 is equal to which decimal number?",
+            "a": "13",
+            "b": "14",
+            "c": "15",
+            "d": "16",
+            "correct": "c"
+        },
+        {
+            "question": "Which spreadsheet function is used to find the highest value in a range?",
+            "a": "MIN",
+            "b": "MAX",
+            "c": "COUNT",
+            "d": "AVERAGE",
+            "correct": "b"
+        },
+        {
+            "question": "A device that directs data between different networks is a ______.",
+            "a": "router",
+            "b": "keyboard",
+            "c": "scanner",
+            "d": "speaker",
+            "correct": "a"
+        },
+        {
+            "question": "Which protocol is commonly used to transfer web pages securely?",
+            "a": "HTTPS",
+            "b": "FTP",
+            "c": "HTTP only",
+            "d": "SMTP",
+            "correct": "a"
+        },
+        {
+            "question": "In a relational database, a primary key is used to ______.",
+            "a": "uniquely identify each record",
+            "b": "format a document",
+            "c": "connect a monitor",
+            "d": "design a presentation",
+            "correct": "a"
+        },
+        {
+            "question": "Which logic gate produces an output of 1 only when both inputs are 1?",
+            "a": "AND gate",
+            "b": "OR gate",
+            "c": "NOT gate",
+            "d": "XOR gate",
+            "correct": "a"
+        },
+        {
+            "question": "Which of these is an example of cloud storage?",
+            "a": "Google Drive",
+            "b": "A computer keyboard",
+            "c": "A printed textbook",
+            "d": "A desktop monitor",
+            "correct": "a"
+        }
+    ]
     },
     "SS 3": {
         "CRS": [
@@ -13265,393 +13313,408 @@ const sssQuestionBank = {
                 "answer": "(a) Fraction remaining after 30 days: 1/8 (three half-lives). (b) One use: cancer treatment / carbon dating / sterilisation."
             }
         ],
-        "Digital Technologies": [
-            {
-                "question": "A computer network is a ______ of computers.",
-                "a": "type",
-                "b": "game",
-                "c": "single",
-                "d": "connection",
-                "correct": "d"
-            },
-            {
-                "question": "LAN stands for ______.",
-                "a": "none",
-                "b": "Large Area Network",
-                "c": "Local Area Network",
-                "d": "Long Area Network",
-                "correct": "c"
-            },
-            {
-                "question": "WAN stands for ______.",
-                "a": "World Area Network",
-                "b": "Wide Area Network",
-                "c": "none",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "MAN stands for ______.",
-                "a": "Metropolitan Area Network",
-                "b": "none",
-                "c": "none",
-                "d": "Main Area Network",
-                "correct": "a"
-            },
-            {
-                "question": "Network devices include ______.",
-                "a": "only switches",
-                "b": "only hubs",
-                "c": "only routers",
-                "d": "routers, switches and hubs",
-                "correct": "d"
-            },
-            {
-                "question": "The internet is a ______ network.",
-                "a": "only private",
-                "b": "local",
-                "c": "global",
-                "d": "none",
-                "correct": "c"
-            },
-            {
-                "question": "Internet technologies include ______.",
-                "a": "only email",
-                "b": "email and web browsers",
-                "c": "only web browsers",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "E-commerce is the ______ of goods and services online.",
-                "a": "buying and selling",
-                "b": "only selling",
-                "c": "none",
-                "d": "only buying",
-                "correct": "a"
-            },
-            {
-                "question": "Examples of e-commerce platforms include ______.",
-                "a": "only Amazon",
-                "b": "none",
-                "c": "only Jumia",
-                "d": "Jumia and Amazon",
-                "correct": "d"
-            },
-            {
-                "question": "Cyber security protects against ______.",
-                "a": "cars",
-                "b": "food",
-                "c": "cyber threats",
-                "d": "clothes",
-                "correct": "c"
-            },
-            {
-                "question": "Cyber threats include ______.",
-                "a": "only viruses",
-                "b": "viruses and hacking",
-                "c": "only hacking",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "Cyber security solutions include ______.",
-                "a": "antivirus and firewalls",
-                "b": "only firewalls",
-                "c": "none",
-                "d": "only antivirus",
-                "correct": "a"
-            },
-            {
-                "question": "A database is an organised collection of ______.",
-                "a": "clothes",
-                "b": "cars",
-                "c": "food",
-                "d": "data",
-                "correct": "d"
-            },
-            {
-                "question": "A database management system is ______.",
-                "a": "only a table",
-                "b": "hardware",
-                "c": "software for managing databases",
-                "d": "none",
-                "correct": "c"
-            },
-            {
-                "question": "A database table consists of ______.",
-                "a": "only rows",
-                "b": "rows and columns",
-                "c": "only columns",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "A record in a database is a ______.",
-                "a": "row of data",
-                "b": "table",
-                "c": "file",
-                "d": "column of data",
-                "correct": "a"
-            },
-            {
-                "question": "A field in a database is a ______.",
-                "a": "table",
-                "b": "file",
-                "c": "row of data",
-                "d": "column of data",
-                "correct": "d"
-            },
-            {
-                "question": "Computer programming is the process of writing ______.",
-                "a": "none",
-                "b": "only games",
-                "c": "instructions for computers",
-                "d": "only websites",
-                "correct": "c"
-            },
-            {
-                "question": "A program is a set of ______.",
-                "a": "data",
-                "b": "instructions",
-                "c": "files",
-                "d": "folders",
-                "correct": "b"
-            },
-            {
-                "question": "Programming languages include ______.",
-                "a": "Python, Java and C++",
-                "b": "only Java",
-                "c": "only C++",
-                "d": "only Python",
-                "correct": "a"
-            },
-            {
-                "question": "An algorithm is a ______ of steps.",
-                "a": "none",
-                "b": "only loop",
-                "c": "single",
-                "d": "sequence",
-                "correct": "d"
-            },
-            {
-                "question": "Web design uses ______.",
-                "a": "none",
-                "b": "only HTML",
-                "c": "HTML and CSS",
-                "d": "only CSS",
-                "correct": "c"
-            },
-            {
-                "question": "HTML stands for ______.",
-                "a": "High Text Markup Language",
-                "b": "HyperText Markup Language",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "CSS stands for ______.",
-                "a": "Cascading Style Sheets",
-                "b": "none",
-                "c": "both",
-                "d": "Computer Style Sheets",
-                "correct": "a"
-            },
-            {
-                "question": "Emerging technologies include ______.",
-                "a": "only blockchain",
-                "b": "none",
-                "c": "only AI",
-                "d": "AI and blockchain",
-                "correct": "d"
-            },
-            {
-                "question": "AI stands for ______.",
-                "a": "both",
-                "b": "Automatic Intelligence",
-                "c": "Artificial Intelligence",
-                "d": "none",
-                "correct": "c"
-            },
-            {
-                "question": "Blockchain is used in ______.",
-                "a": "only banking",
-                "b": "cryptocurrency",
-                "c": "none",
-                "d": "both",
-                "correct": "b"
-            },
-            {
-                "question": "Binary uses ______ digits.",
-                "a": "two",
-                "b": "sixteen",
-                "c": "eight",
-                "d": "ten",
-                "correct": "a"
-            },
-            {
-                "question": "Decimal uses ______ digits.",
-                "a": "sixteen",
-                "b": "eight",
-                "c": "two",
-                "d": "ten",
-                "correct": "d"
-            },
-            {
-                "question": "Hexadecimal uses ______ digits.",
-                "a": "eight",
-                "b": "two",
-                "c": "sixteen",
-                "d": "ten",
-                "correct": "c"
-            },
-            {
-                "question": "A logic gate is a ______ circuit.",
-                "a": "analogue",
-                "b": "digital",
-                "c": "none",
-                "d": "only electrical",
-                "correct": "b"
-            },
-            {
-                "question": "The AND gate outputs 1 when ______.",
-                "a": "all inputs are 1",
-                "b": "no input is 1",
-                "c": "none",
-                "d": "any input is 1",
-                "correct": "a"
-            },
-            {
-                "question": "The OR gate outputs 1 when ______.",
-                "a": "no input is 1",
-                "b": "none",
-                "c": "all inputs are 1",
-                "d": "any input is 1",
-                "correct": "d"
-            },
-            {
-                "question": "The NOT gate ______ the input.",
-                "a": "doubles",
-                "b": "copies",
-                "c": "inverts",
-                "d": "none",
-                "correct": "c"
-            },
-            {
-                "question": "A truth table shows ______.",
-                "a": "only inputs",
-                "b": "all possible inputs and outputs",
-                "c": "only outputs",
-                "d": "none",
-                "correct": "b"
-            },
-            {
-                "question": "A router is used to ______.",
-                "a": "connect networks",
-                "b": "type",
-                "c": "scan",
-                "d": "print",
-                "correct": "a"
-            },
-            {
-                "question": "A firewall is used to ______.",
-                "a": "type",
-                "b": "scan",
-                "c": "print",
-                "d": "block unauthorized access",
-                "correct": "d"
-            },
-            {
-                "question": "Antivirus software protects against ______.",
-                "a": "drawing",
-                "b": "typing",
-                "c": "viruses",
-                "d": "printing",
-                "correct": "c"
-            },
-            {
-                "question": "A password should be ______.",
-                "a": "shared",
-                "b": "secret",
-                "c": "public",
-                "d": "simple",
-                "correct": "b"
-            },
-            {
-                "question": "Cyberbullying is ______.",
-                "a": "bullying online",
-                "b": "typing",
-                "c": "printing",
-                "d": "playing online",
-                "correct": "a"
-            },
-            {
-                "question": "Safe online practice includes ______.",
-                "a": "meeting strangers",
-                "b": "clicking all links",
-                "c": "sharing personal details",
-                "d": "never sharing passwords",
-                "correct": "d"
-            },
-            {
-                "question": "Spreadsheet formulas begin with ______.",
-                "a": "*",
-                "b": "+",
-                "c": "=",
-                "d": "–",
-                "correct": "c"
-            },
-            {
-                "question": "The SUM function is used to ______.",
-                "a": "subtract",
-                "b": "add numbers",
-                "c": "multiply",
-                "d": "divide",
-                "correct": "b"
-            },
-            {
-                "question": "The AVERAGE function calculates the ______.",
-                "a": "mean",
-                "b": "product",
-                "c": "difference",
-                "d": "sum",
-                "correct": "a"
-            },
-            {
-                "question": "Digital technology helps in ______.",
-                "a": "stealing",
-                "b": "littering",
-                "c": "fighting",
-                "d": "communication and work",
-                "correct": "d"
-            },
-            {
-                "type": "caseStudy",
-                "question": "You were asked to create a detailed proposal or project on education improvement in Nigeria.",
-                "answer": "(a) What type of software will you use? — Word processing software (e.g. Microsoft Word). (b) Mention your step-by-step process from starting until saving the document."
-            },
-            {
-                "type": "theory",
-                "question": "Define computer network and explain the following network types with examples: (a) LAN (b) MAN (c) WAN (d) PAN."
-            },
-            {
-                "type": "theory",
-                "question": "What is e-commerce? Explain the following types: (a) B2B (b) B2C (c) C2C."
-            },
-            {
-                "type": "theory",
-                "question": "Mention three emerging technologies you know."
-            },
-            {
-                "question": "A personal area network (PAN) connects devices within ______.",
-                "a": "a short range around one person",
-                "b": "a whole continent",
-                "c": "a global satellite system",
-                "d": "an entire country",
-                "correct": "a"
-            }
-        ]
+        "Digital Technologies":     [
+        {
+            "question": "A computer network is a ______ of computers.",
+            "a": "type",
+            "b": "game",
+            "c": "single",
+            "d": "connection",
+            "correct": "d"
+        },
+        {
+            "question": "LAN stands for ______.",
+            "a": "none",
+            "b": "Large Area Network",
+            "c": "Local Area Network",
+            "d": "Long Area Network",
+            "correct": "c"
+        },
+        {
+            "question": "WAN stands for ______.",
+            "a": "World Area Network",
+            "b": "Wide Area Network",
+            "c": "none",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "MAN stands for ______.",
+            "a": "Metropolitan Area Network",
+            "b": "none",
+            "c": "none",
+            "d": "Main Area Network",
+            "correct": "a"
+        },
+        {
+            "question": "Network devices include ______.",
+            "a": "only switches",
+            "b": "only hubs",
+            "c": "only routers",
+            "d": "routers, switches and hubs",
+            "correct": "d"
+        },
+        {
+            "question": "The internet is a ______ network.",
+            "a": "only private",
+            "b": "local",
+            "c": "global",
+            "d": "none",
+            "correct": "c"
+        },
+        {
+            "question": "Internet technologies include ______.",
+            "a": "only email",
+            "b": "email and web browsers",
+            "c": "only web browsers",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "E-commerce is the ______ of goods and services online.",
+            "a": "buying and selling",
+            "b": "only selling",
+            "c": "none",
+            "d": "only buying",
+            "correct": "a"
+        },
+        {
+            "question": "Examples of e-commerce platforms include ______.",
+            "a": "only Amazon",
+            "b": "none",
+            "c": "only Jumia",
+            "d": "Jumia and Amazon",
+            "correct": "d"
+        },
+        {
+            "question": "Cyber security protects against ______.",
+            "a": "cars",
+            "b": "food",
+            "c": "cyber threats",
+            "d": "clothes",
+            "correct": "c"
+        },
+        {
+            "question": "Cyber threats include ______.",
+            "a": "only viruses",
+            "b": "viruses and hacking",
+            "c": "only hacking",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "Cyber security solutions include ______.",
+            "a": "antivirus and firewalls",
+            "b": "only firewalls",
+            "c": "none",
+            "d": "only antivirus",
+            "correct": "a"
+        },
+        {
+            "question": "A database is an organised collection of ______.",
+            "a": "clothes",
+            "b": "cars",
+            "c": "food",
+            "d": "data",
+            "correct": "d"
+        },
+        {
+            "question": "A database management system is ______.",
+            "a": "only a table",
+            "b": "hardware",
+            "c": "software for managing databases",
+            "d": "none",
+            "correct": "c"
+        },
+        {
+            "question": "A database table consists of ______.",
+            "a": "only rows",
+            "b": "rows and columns",
+            "c": "only columns",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "A record in a database is a ______.",
+            "a": "row of data",
+            "b": "table",
+            "c": "file",
+            "d": "column of data",
+            "correct": "a"
+        },
+        {
+            "question": "A field in a database is a ______.",
+            "a": "table",
+            "b": "file",
+            "c": "row of data",
+            "d": "column of data",
+            "correct": "d"
+        },
+        {
+            "question": "Computer programming is the process of writing ______.",
+            "a": "none",
+            "b": "only games",
+            "c": "instructions for computers",
+            "d": "only websites",
+            "correct": "c"
+        },
+        {
+            "question": "A program is a set of ______.",
+            "a": "data",
+            "b": "instructions",
+            "c": "files",
+            "d": "folders",
+            "correct": "b"
+        },
+        {
+            "question": "Programming languages include ______.",
+            "a": "Python, Java and C++",
+            "b": "only Java",
+            "c": "only C++",
+            "d": "only Python",
+            "correct": "a"
+        },
+        {
+            "question": "An algorithm is a ______ of steps.",
+            "a": "none",
+            "b": "only loop",
+            "c": "single",
+            "d": "sequence",
+            "correct": "d"
+        },
+        {
+            "question": "Web design uses ______.",
+            "a": "none",
+            "b": "only HTML",
+            "c": "HTML and CSS",
+            "d": "only CSS",
+            "correct": "c"
+        },
+        {
+            "question": "HTML stands for ______.",
+            "a": "High Text Markup Language",
+            "b": "HyperText Markup Language",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "CSS stands for ______.",
+            "a": "Cascading Style Sheets",
+            "b": "none",
+            "c": "both",
+            "d": "Computer Style Sheets",
+            "correct": "a"
+        },
+        {
+            "question": "Emerging technologies include ______.",
+            "a": "only blockchain",
+            "b": "none",
+            "c": "only AI",
+            "d": "AI and blockchain",
+            "correct": "d"
+        },
+        {
+            "question": "AI stands for ______.",
+            "a": "both",
+            "b": "Automatic Intelligence",
+            "c": "Artificial Intelligence",
+            "d": "none",
+            "correct": "c"
+        },
+        {
+            "question": "Blockchain is used in ______.",
+            "a": "only banking",
+            "b": "cryptocurrency",
+            "c": "none",
+            "d": "both",
+            "correct": "b"
+        },
+        {
+            "question": "Binary uses ______ digits.",
+            "a": "two",
+            "b": "sixteen",
+            "c": "eight",
+            "d": "ten",
+            "correct": "a"
+        },
+        {
+            "question": "Decimal uses ______ digits.",
+            "a": "sixteen",
+            "b": "eight",
+            "c": "two",
+            "d": "ten",
+            "correct": "d"
+        },
+        {
+            "question": "Hexadecimal uses ______ digits.",
+            "a": "eight",
+            "b": "two",
+            "c": "sixteen",
+            "d": "ten",
+            "correct": "c"
+        },
+        {
+            "question": "A logic gate is a ______ circuit.",
+            "a": "analogue",
+            "b": "digital",
+            "c": "none",
+            "d": "only electrical",
+            "correct": "b"
+        },
+        {
+            "question": "The AND gate outputs 1 when ______.",
+            "a": "all inputs are 1",
+            "b": "no input is 1",
+            "c": "none",
+            "d": "any input is 1",
+            "correct": "a"
+        },
+        {
+            "question": "The OR gate outputs 1 when ______.",
+            "a": "no input is 1",
+            "b": "none",
+            "c": "all inputs are 1",
+            "d": "any input is 1",
+            "correct": "d"
+        },
+        {
+            "question": "The NOT gate ______ the input.",
+            "a": "doubles",
+            "b": "copies",
+            "c": "inverts",
+            "d": "none",
+            "correct": "c"
+        },
+        {
+            "question": "A truth table shows ______.",
+            "a": "only inputs",
+            "b": "all possible inputs and outputs",
+            "c": "only outputs",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "A router is used to ______.",
+            "a": "connect networks",
+            "b": "type",
+            "c": "scan",
+            "d": "print",
+            "correct": "a"
+        },
+        {
+            "question": "A firewall is used to ______.",
+            "a": "type",
+            "b": "scan",
+            "c": "print",
+            "d": "block unauthorized access",
+            "correct": "d"
+        },
+        {
+            "question": "Antivirus software protects against ______.",
+            "a": "drawing",
+            "b": "typing",
+            "c": "viruses",
+            "d": "printing",
+            "correct": "c"
+        },
+        {
+            "question": "A password should be ______.",
+            "a": "shared",
+            "b": "secret",
+            "c": "public",
+            "d": "simple",
+            "correct": "b"
+        },
+        {
+            "question": "Cyberbullying is ______.",
+            "a": "bullying online",
+            "b": "typing",
+            "c": "printing",
+            "d": "playing online",
+            "correct": "a"
+        },
+        {
+            "question": "Safe online practice includes ______.",
+            "a": "meeting strangers",
+            "b": "clicking all links",
+            "c": "sharing personal details",
+            "d": "never sharing passwords",
+            "correct": "d"
+        },
+        {
+            "question": "Spreadsheet formulas begin with ______.",
+            "a": "*",
+            "b": "+",
+            "c": "=",
+            "d": "–",
+            "correct": "c"
+        },
+        {
+            "question": "The SUM function is used to ______.",
+            "a": "subtract",
+            "b": "add numbers",
+            "c": "multiply",
+            "d": "divide",
+            "correct": "b"
+        },
+        {
+            "question": "The AVERAGE function calculates the ______.",
+            "a": "mean",
+            "b": "product",
+            "c": "difference",
+            "d": "sum",
+            "correct": "a"
+        },
+        {
+            "question": "Digital technology helps in ______.",
+            "a": "stealing",
+            "b": "littering",
+            "c": "fighting",
+            "d": "communication and work",
+            "correct": "d"
+        },
+        {
+            "question": "A personal area network (PAN) connects devices within ______.",
+            "a": "a short range around one person",
+            "b": "a whole continent",
+            "c": "a global satellite system",
+            "d": "an entire country",
+            "correct": "a"
+        },
+        {
+            "question": "Which cybersecurity method adds a second verification step after a password?",
+            "a": "Multi-factor authentication",
+            "b": "File compression",
+            "c": "Screen resolution",
+            "d": "Disk formatting",
+            "correct": "a"
+        },
+        {
+            "question": "What is the main function of encryption?",
+            "a": "To convert information into a form that unauthorised people cannot easily read",
+            "b": "To delete every computer file",
+            "c": "To increase internet speed",
+            "d": "To print confidential documents",
+            "correct": "a"
+        },
+        {
+            "question": "Which data structure follows the Last In, First Out principle?",
+            "a": "Stack",
+            "b": "Queue",
+            "c": "Tree",
+            "d": "Graph",
+            "correct": "a"
+        },
+        {
+            "question": "Which of these is an example of an algorithm?",
+            "a": "A step-by-step procedure for solving a problem",
+            "b": "A computer's power cable",
+            "c": "A type of monitor",
+            "d": "A printed photograph",
+            "correct": "a"
+        }
+    ]
     }
 };
 
@@ -14444,393 +14507,408 @@ sssQuestionBank["SS 2"]["Physics"] = ss2ss3Physics;
 sssQuestionBank["SS 3"]["Physics"] = ss2ss3Physics;
 
 // SSS 3 Citizenship & Heritage Studies (common paper for Art and Science)
-sssQuestionBank["SS 3"]["CHS"] = [
-  {
-    "question": "The Nigerian constitution is the ______ law of the country.",
-    "a": "lowest",
-    "b": "minor",
-    "c": "ordinary",
-    "d": "supreme",
-    "correct": "d"
-  },
-  {
-    "question": "The constitution defines the ______ of government.",
-    "a": "size",
-    "b": "shape",
-    "c": "powers",
-    "d": "colour",
-    "correct": "c"
-  },
-  {
-    "question": "Fundamental human rights are ______.",
-    "a": "favours",
-    "b": "basic entitlements",
-    "c": "privileges for some",
-    "d": "gifts",
-    "correct": "b"
-  },
-  {
-    "question": "The right to life is a ______.",
-    "a": "human right",
-    "b": "privilege",
-    "c": "gift",
-    "d": "favour",
-    "correct": "a"
-  },
-  {
-    "question": "The rule of law means ______.",
-    "a": "some are above the law",
-    "b": "no law",
-    "c": "only leaders are above the law",
-    "d": "everyone is equal before the law",
-    "correct": "d"
-  },
-  {
-    "question": "Democracy is ______.",
-    "a": "military rule",
-    "b": "dictatorship",
-    "c": "government by the people",
-    "d": "one-man rule",
-    "correct": "c"
-  },
-  {
-    "question": "Duties of citizens include ______.",
-    "a": "stealing",
-    "b": "paying taxes",
-    "c": "breaking laws",
-    "d": "littering",
-    "correct": "b"
-  },
-  {
-    "question": "Responsibilities of citizens include ______.",
-    "a": "obeying laws",
-    "b": "fighting",
-    "c": "stealing",
-    "d": "littering",
-    "correct": "a"
-  },
-  {
-    "question": "National integration means ______.",
-    "a": "dividing people",
-    "b": "none",
-    "c": "both",
-    "d": "bringing people together",
-    "correct": "d"
-  },
-  {
-    "question": "National unity is important for ______.",
-    "a": "war",
-    "b": "poverty",
-    "c": "development",
-    "d": "conflict",
-    "correct": "c"
-  },
-  {
-    "question": "Corruption is ______.",
-    "a": "truth",
-    "b": "dishonest behaviour",
-    "c": "honesty",
-    "d": "fairness",
-    "correct": "b"
-  },
-  {
-    "question": "Corruption causes ______.",
-    "a": "poverty",
-    "b": "wealth",
-    "c": "peace",
-    "d": "unity",
-    "correct": "a"
-  },
-  {
-    "question": "Anti-corruption agencies in Nigeria include ______.",
-    "a": "only EFCC",
-    "b": "only ICPC",
-    "c": "none",
-    "d": "EFCC and ICPC",
-    "correct": "d"
-  },
-  {
-    "question": "EFCC stands for ______.",
-    "a": "none",
-    "b": "both",
-    "c": "Economic and Financial Crimes Commission",
-    "d": "Economic Fraud Control Commission",
-    "correct": "c"
-  },
-  {
-    "question": "ICPC stands for ______.",
-    "a": "both",
-    "b": "Independent Corrupt Practices and Other Related Offences Commission",
-    "c": "International Crime Prevention Commission",
-    "d": "none",
-    "correct": "b"
-  },
-  {
-    "question": "National identity is promoted by ______.",
-    "a": "national symbols",
-    "b": "corruption",
-    "c": "division",
-    "d": "war",
-    "correct": "a"
-  },
-  {
-    "question": "The Nigerian flag has ______ colours.",
-    "a": "three",
-    "b": "four",
-    "c": "five",
-    "d": "two",
-    "correct": "d"
-  },
-  {
-    "question": "The national anthem is a ______.",
-    "a": "game",
-    "b": "dance",
-    "c": "national symbol",
-    "d": "song only",
-    "correct": "c"
-  },
-  {
-    "question": "Agencies promoting good governance include ______.",
-    "a": "none",
-    "b": "the judiciary and the media",
-    "c": "only the judiciary",
-    "d": "only the media",
-    "correct": "b"
-  },
-  {
-    "question": "The judiciary interprets ______.",
-    "a": "laws",
-    "b": "weather",
-    "c": "food",
-    "d": "fashion",
-    "correct": "a"
-  },
-  {
-    "question": "The media helps to ______.",
-    "a": "cause division",
-    "b": "fight",
-    "c": "steal",
-    "d": "hold government accountable",
-    "correct": "d"
-  },
-  {
-    "question": "Good governance means ______.",
-    "a": "bad leadership",
-    "b": "dictatorship",
-    "c": "transparent and accountable leadership",
-    "d": "corruption",
-    "correct": "c"
-  },
-  {
-    "question": "A good citizen is ______.",
-    "a": "dishonest",
-    "b": "law-abiding",
-    "c": "law-breaking",
-    "d": "lazy",
-    "correct": "b"
-  },
-  {
-    "question": "Citizens can participate in government by ______.",
-    "a": "voting",
-    "b": "fighting",
-    "c": "stealing",
-    "d": "littering",
-    "correct": "a"
-  },
-  {
-    "question": "Human rights include the right to ______.",
-    "a": "steal",
-    "b": "fight",
-    "c": "litter",
-    "d": "education",
-    "correct": "d"
-  },
-  {
-    "question": "Child abuse is a violation of ______.",
-    "a": "good health",
-    "b": "education only",
-    "c": "human rights",
-    "d": "law",
-    "correct": "c"
-  },
-  {
-    "question": "Respect for the rule of law promotes ______.",
-    "a": "war",
-    "b": "order",
-    "c": "chaos",
-    "d": "conflict",
-    "correct": "b"
-  },
-  {
-    "question": "Paying taxes is a ______ of citizens.",
-    "a": "duty",
-    "b": "crime",
-    "c": "sin",
-    "d": "mistake",
-    "correct": "a"
-  },
-  {
-    "question": "Voting is a ______ right.",
-    "a": "criminal",
-    "b": "private",
-    "c": "family",
-    "d": "civic",
-    "correct": "d"
-  },
-  {
-    "question": "The police are responsible for ______.",
-    "a": "farming",
-    "b": "teaching",
-    "c": "maintaining law and order",
-    "d": "cooking",
-    "correct": "c"
-  },
-  {
-    "question": "The courts interpret ______.",
-    "a": "fashion",
-    "b": "laws",
-    "c": "weather",
-    "d": "food",
-    "correct": "b"
-  },
-  {
-    "question": "National values include ______.",
-    "a": "honesty and discipline",
-    "b": "corruption",
-    "c": "laziness",
-    "d": "stealing",
-    "correct": "a"
-  },
-  {
-    "question": "Patriotism is ______.",
-    "a": "hate for one's country",
-    "b": "leaving one's country",
-    "c": "fighting one's country",
-    "d": "love for one's country",
-    "correct": "d"
-  },
-  {
-    "question": "National consciousness means ______.",
-    "a": "hatred",
-    "b": "division",
-    "c": "awareness of one's nation",
-    "d": "ignorance",
-    "correct": "c"
-  },
-  {
-    "question": "A citizen should protect ______ property.",
-    "a": "stolen",
-    "b": "public",
-    "c": "private only",
-    "d": "no",
-    "correct": "b"
-  },
-  {
-    "question": "Democracy promotes ______.",
-    "a": "participation",
-    "b": "dictatorship",
-    "c": "one-man rule",
-    "d": "military rule",
-    "correct": "a"
-  },
-  {
-    "question": "Social justice means ______.",
-    "a": "corruption",
-    "b": "dishonesty",
-    "c": "laziness",
-    "d": "fairness in society",
-    "correct": "d"
-  },
-  {
-    "question": "A leader should be ______.",
-    "a": "dishonest",
-    "b": "selfish",
-    "c": "accountable",
-    "d": "corrupt",
-    "correct": "c"
-  },
-  {
-    "question": "Gender equality means ______.",
-    "a": "no rights",
-    "b": "equal rights for males and females",
-    "c": "only males have rights",
-    "d": "only females have rights",
-    "correct": "b"
-  },
-  {
-    "question": "Respect for elders is a ______.",
-    "a": "value",
-    "b": "crime",
-    "c": "sin",
-    "d": "mistake",
-    "correct": "a"
-  },
-  {
-    "question": "Discipline means ______.",
-    "a": "laziness",
-    "b": "fighting",
-    "c": "stealing",
-    "d": "self-control",
-    "correct": "d"
-  },
-  {
-    "question": "Integrity means ______.",
-    "a": "dishonesty",
-    "b": "laziness",
-    "c": "moral uprightness",
-    "d": "corruption",
-    "correct": "c"
-  },
-  {
-    "question": "Peaceful coexistence means ______.",
-    "a": "war",
-    "b": "living together in harmony",
-    "c": "fighting",
-    "d": "conflict",
-    "correct": "b"
-  },
-  {
-    "question": "Tolerance promotes ______.",
-    "a": "peace",
-    "b": "conflict",
-    "c": "war",
-    "d": "fighting",
-    "correct": "a"
-  },
-  {
-    "question": "The family is the ______ unit of society.",
-    "a": "largest",
-    "b": "smallest",
-    "c": "highest",
-    "d": "basic",
-    "correct": "d"
-  },
-  {
-    "type": "theory",
-    "question": "Define fundamental human rights and list five examples."
-  },
-  {
-    "type": "theory",
-    "question": "Explain three causes of corruption in Nigeria."
-  },
-  {
-    "type": "theory",
-    "question": "State five duties of a citizen."
-  },
-  {
-    "type": "caseStudy",
-    "question": "A local government official diverted funds meant for building a science laboratory. (a) What offence has been committed? (b) State two agencies that can investigate this offence.",
-    "answer": "(a) Corruption/embezzlement of public funds. (b) EFCC and ICPC."
-  },
-  {
-    "question": "The right to a fair hearing means that a person must be allowed to ______.",
-    "a": "choose the judge in every case",
-    "b": "present their case before an impartial court",
-    "c": "be punished without a trial",
-    "d": "ignore a court summons",
-    "correct": "b"
-  }
-];
+sssQuestionBank["SS 3"]["CHS"] =     [
+        {
+            "question": "The Nigerian constitution is the ______ law of the country.",
+            "a": "lowest",
+            "b": "minor",
+            "c": "ordinary",
+            "d": "supreme",
+            "correct": "d"
+        },
+        {
+            "question": "The constitution defines the ______ of government.",
+            "a": "size",
+            "b": "shape",
+            "c": "powers",
+            "d": "colour",
+            "correct": "c"
+        },
+        {
+            "question": "Fundamental human rights are ______.",
+            "a": "favours",
+            "b": "basic entitlements",
+            "c": "privileges for some",
+            "d": "gifts",
+            "correct": "b"
+        },
+        {
+            "question": "The right to life is a ______.",
+            "a": "human right",
+            "b": "privilege",
+            "c": "gift",
+            "d": "favour",
+            "correct": "a"
+        },
+        {
+            "question": "The rule of law means ______.",
+            "a": "some are above the law",
+            "b": "no law",
+            "c": "only leaders are above the law",
+            "d": "everyone is equal before the law",
+            "correct": "d"
+        },
+        {
+            "question": "Democracy is ______.",
+            "a": "military rule",
+            "b": "dictatorship",
+            "c": "government by the people",
+            "d": "one-man rule",
+            "correct": "c"
+        },
+        {
+            "question": "Duties of citizens include ______.",
+            "a": "stealing",
+            "b": "paying taxes",
+            "c": "breaking laws",
+            "d": "littering",
+            "correct": "b"
+        },
+        {
+            "question": "Responsibilities of citizens include ______.",
+            "a": "obeying laws",
+            "b": "fighting",
+            "c": "stealing",
+            "d": "littering",
+            "correct": "a"
+        },
+        {
+            "question": "National integration means ______.",
+            "a": "dividing people",
+            "b": "none",
+            "c": "both",
+            "d": "bringing people together",
+            "correct": "d"
+        },
+        {
+            "question": "National unity is important for ______.",
+            "a": "war",
+            "b": "poverty",
+            "c": "development",
+            "d": "conflict",
+            "correct": "c"
+        },
+        {
+            "question": "Corruption is ______.",
+            "a": "truth",
+            "b": "dishonest behaviour",
+            "c": "honesty",
+            "d": "fairness",
+            "correct": "b"
+        },
+        {
+            "question": "Corruption causes ______.",
+            "a": "poverty",
+            "b": "wealth",
+            "c": "peace",
+            "d": "unity",
+            "correct": "a"
+        },
+        {
+            "question": "Anti-corruption agencies in Nigeria include ______.",
+            "a": "only EFCC",
+            "b": "only ICPC",
+            "c": "none",
+            "d": "EFCC and ICPC",
+            "correct": "d"
+        },
+        {
+            "question": "EFCC stands for ______.",
+            "a": "none",
+            "b": "both",
+            "c": "Economic and Financial Crimes Commission",
+            "d": "Economic Fraud Control Commission",
+            "correct": "c"
+        },
+        {
+            "question": "ICPC stands for ______.",
+            "a": "both",
+            "b": "Independent Corrupt Practices and Other Related Offences Commission",
+            "c": "International Crime Prevention Commission",
+            "d": "none",
+            "correct": "b"
+        },
+        {
+            "question": "National identity is promoted by ______.",
+            "a": "national symbols",
+            "b": "corruption",
+            "c": "division",
+            "d": "war",
+            "correct": "a"
+        },
+        {
+            "question": "The Nigerian flag has ______ colours.",
+            "a": "three",
+            "b": "four",
+            "c": "five",
+            "d": "two",
+            "correct": "d"
+        },
+        {
+            "question": "The national anthem is a ______.",
+            "a": "game",
+            "b": "dance",
+            "c": "national symbol",
+            "d": "song only",
+            "correct": "c"
+        },
+        {
+            "question": "Agencies promoting good governance include ______.",
+            "a": "none",
+            "b": "the judiciary and the media",
+            "c": "only the judiciary",
+            "d": "only the media",
+            "correct": "b"
+        },
+        {
+            "question": "The judiciary interprets ______.",
+            "a": "laws",
+            "b": "weather",
+            "c": "food",
+            "d": "fashion",
+            "correct": "a"
+        },
+        {
+            "question": "The media helps to ______.",
+            "a": "cause division",
+            "b": "fight",
+            "c": "steal",
+            "d": "hold government accountable",
+            "correct": "d"
+        },
+        {
+            "question": "Good governance means ______.",
+            "a": "bad leadership",
+            "b": "dictatorship",
+            "c": "transparent and accountable leadership",
+            "d": "corruption",
+            "correct": "c"
+        },
+        {
+            "question": "A good citizen is ______.",
+            "a": "dishonest",
+            "b": "law-abiding",
+            "c": "law-breaking",
+            "d": "lazy",
+            "correct": "b"
+        },
+        {
+            "question": "Citizens can participate in government by ______.",
+            "a": "voting",
+            "b": "fighting",
+            "c": "stealing",
+            "d": "littering",
+            "correct": "a"
+        },
+        {
+            "question": "Human rights include the right to ______.",
+            "a": "steal",
+            "b": "fight",
+            "c": "litter",
+            "d": "education",
+            "correct": "d"
+        },
+        {
+            "question": "Child abuse is a violation of ______.",
+            "a": "good health",
+            "b": "education only",
+            "c": "human rights",
+            "d": "law",
+            "correct": "c"
+        },
+        {
+            "question": "Respect for the rule of law promotes ______.",
+            "a": "war",
+            "b": "order",
+            "c": "chaos",
+            "d": "conflict",
+            "correct": "b"
+        },
+        {
+            "question": "Paying taxes is a ______ of citizens.",
+            "a": "duty",
+            "b": "crime",
+            "c": "sin",
+            "d": "mistake",
+            "correct": "a"
+        },
+        {
+            "question": "Voting is a ______ right.",
+            "a": "criminal",
+            "b": "private",
+            "c": "family",
+            "d": "civic",
+            "correct": "d"
+        },
+        {
+            "question": "The police are responsible for ______.",
+            "a": "farming",
+            "b": "teaching",
+            "c": "maintaining law and order",
+            "d": "cooking",
+            "correct": "c"
+        },
+        {
+            "question": "The courts interpret ______.",
+            "a": "fashion",
+            "b": "laws",
+            "c": "weather",
+            "d": "food",
+            "correct": "b"
+        },
+        {
+            "question": "National values include ______.",
+            "a": "honesty and discipline",
+            "b": "corruption",
+            "c": "laziness",
+            "d": "stealing",
+            "correct": "a"
+        },
+        {
+            "question": "Patriotism is ______.",
+            "a": "hate for one's country",
+            "b": "leaving one's country",
+            "c": "fighting one's country",
+            "d": "love for one's country",
+            "correct": "d"
+        },
+        {
+            "question": "National consciousness means ______.",
+            "a": "hatred",
+            "b": "division",
+            "c": "awareness of one's nation",
+            "d": "ignorance",
+            "correct": "c"
+        },
+        {
+            "question": "A citizen should protect ______ property.",
+            "a": "stolen",
+            "b": "public",
+            "c": "private only",
+            "d": "no",
+            "correct": "b"
+        },
+        {
+            "question": "Democracy promotes ______.",
+            "a": "participation",
+            "b": "dictatorship",
+            "c": "one-man rule",
+            "d": "military rule",
+            "correct": "a"
+        },
+        {
+            "question": "Social justice means ______.",
+            "a": "corruption",
+            "b": "dishonesty",
+            "c": "laziness",
+            "d": "fairness in society",
+            "correct": "d"
+        },
+        {
+            "question": "A leader should be ______.",
+            "a": "dishonest",
+            "b": "selfish",
+            "c": "accountable",
+            "d": "corrupt",
+            "correct": "c"
+        },
+        {
+            "question": "Gender equality means ______.",
+            "a": "no rights",
+            "b": "equal rights for males and females",
+            "c": "only males have rights",
+            "d": "only females have rights",
+            "correct": "b"
+        },
+        {
+            "question": "Respect for elders is a ______.",
+            "a": "value",
+            "b": "crime",
+            "c": "sin",
+            "d": "mistake",
+            "correct": "a"
+        },
+        {
+            "question": "Discipline means ______.",
+            "a": "laziness",
+            "b": "fighting",
+            "c": "stealing",
+            "d": "self-control",
+            "correct": "d"
+        },
+        {
+            "question": "Integrity means ______.",
+            "a": "dishonesty",
+            "b": "laziness",
+            "c": "moral uprightness",
+            "d": "corruption",
+            "correct": "c"
+        },
+        {
+            "question": "Peaceful coexistence means ______.",
+            "a": "war",
+            "b": "living together in harmony",
+            "c": "fighting",
+            "d": "conflict",
+            "correct": "b"
+        },
+        {
+            "question": "Tolerance promotes ______.",
+            "a": "peace",
+            "b": "conflict",
+            "c": "war",
+            "d": "fighting",
+            "correct": "a"
+        },
+        {
+            "question": "The family is the ______ unit of society.",
+            "a": "largest",
+            "b": "smallest",
+            "c": "highest",
+            "d": "basic",
+            "correct": "d"
+        },
+        {
+            "question": "The right to a fair hearing means that a person must be allowed to ______.",
+            "a": "choose the judge in every case",
+            "b": "present their case before an impartial court",
+            "c": "be punished without a trial",
+            "d": "ignore a court summons",
+            "correct": "b"
+        },
+        {
+            "question": "The rule of law requires that ______.",
+            "a": "everyone is subject to the law",
+            "b": "only ordinary citizens obey the law",
+            "c": "leaders may ignore court decisions",
+            "d": "laws apply only during elections",
+            "correct": "a"
+        },
+        {
+            "question": "Which principle allows citizens to hold elected leaders accountable?",
+            "a": "Democratic participation",
+            "b": "Military dictatorship",
+            "c": "Censorship of all opinions",
+            "d": "Political exclusion",
+            "correct": "a"
+        },
+        {
+            "question": "National integration is strengthened when citizens ______.",
+            "a": "cooperate across ethnic and religious differences",
+            "b": "promote discrimination",
+            "c": "reject other communities",
+            "d": "encourage violence",
+            "correct": "a"
+        },
+        {
+            "question": "Which is a peaceful way citizens can influence public policy?",
+            "a": "Submitting petitions to elected representatives",
+            "b": "Destroying public facilities",
+            "c": "Threatening public officers",
+            "d": "Preventing others from voting",
+            "correct": "a"
+        }
+    ];
 
 
 // SSS 3 Government — 46 unique objectives, 3 theory and 1 case study.
