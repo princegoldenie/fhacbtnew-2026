@@ -56,6 +56,9 @@ Use a strong password rather than a short, guessable one. The password is not ex
 
 The exam asks for staff approval before resuming an active objective or theory page after it has been closed or navigated away from. Add this Vercel Production environment variable:
 
-- `EXAM_OVERRIDE_PASSWORD` = `malp`
+- `EXAM_OVERRIDE_PASSWORD` = `malpr`
 
 The password is checked by the server-side `/api/exam-override` function and is not written into public browser JavaScript. Redeploy after adding it. The original objective/theory deadline and saved objective answers are preserved. Browser Back navigation to a submitted or ended section is redirected to the current exam phase.
+
+
+For the staff resume password, the current value is `malpr`. If you change it, update the Vercel environment variable and redeploy. The resume form requests that browsers do not autofill or save the password, but Chrome may ignore these hints; browser-level password saving cannot be disabled reliably by a website.
