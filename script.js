@@ -445,9 +445,7 @@ function loadExam() {
         return true;
     });
 
-    const isFiftyMarkPaper = studentClass.startsWith("SS") &&
-        (subject === "Digital Technologies" || subject === "CHS");
-    const objectiveLimit = isFiftyMarkPaper ? 50 : 46;
+    const objectiveLimit = 46;
 
     if (uniqueObjectiveQuestions.length < objectiveLimit) {
         console.warn("This paper has only " + uniqueObjectiveQuestions.length +
@@ -887,10 +885,8 @@ function finishExam() {
     });
 
     const questionCount = examQuestions.length;
-    const isFiftyMarkPaper = (localStorage.getItem("class") || "").startsWith("SS") &&
-        ["Digital Technologies", "CHS"].includes(localStorage.getItem("subject"));
-    const total = isFiftyMarkPaper ? 50 : 30;
-    const score = questionCount ? (isFiftyMarkPaper ? correctAnswers : Math.round((correctAnswers / questionCount) * total * 100) / 100) : 0;
+    const score = questionCount ? Math.round((correctAnswers / questionCount) * 3000) / 100 : 0;
+    const total = 30;
     const percentage = Math.round((score / total) * 100);
     const status = "OBJECTIVE SCORE ONLY";
 
@@ -943,16 +939,13 @@ function loadResult() {
             phase === "objective" ? "exam.html" : "index.html");
         return;
     }
-    const isFiftyMarkPaper = (localStorage.getItem("class") || "").startsWith("SS") &&
-        ["Digital Technologies", "CHS"].includes(localStorage.getItem("subject"));
-    const totalMarks = isFiftyMarkPaper ? 50 : 30;
     const fields = {
         resultName: localStorage.getItem("name") || "",
         resultClass: localStorage.getItem("class") || "",
         resultSubject: localStorage.getItem("subject") || "",
-        resultScore: (localStorage.getItem("score") || "0") + " / " + totalMarks,
+        resultScore: (localStorage.getItem("score") || "0") + " / 30",
         resultPercentage: (localStorage.getItem("percentage") || "0") + "%",
-        resultStatus: isFiftyMarkPaper ? "OBJECTIVE EXAM COMPLETED" : "OBJECTIVE SCORE ONLY"
+        resultStatus: "OBJECTIVE SCORE ONLY"
     };
 
     Object.keys(fields).forEach(function (id) {
@@ -965,9 +958,7 @@ function loadResult() {
 
     const message = document.getElementById("resultMessage");
     if (message) {
-        message.textContent = isFiftyMarkPaper
-            ? "Your 50 objective questions have been marked automatically. This paper has no theory or case-study section."
-            : "This is your computer-marked objective score out of 30. The theory and case-study section carries 20 marks and will be marked by your teacher on paper.";
+        message.textContent = "This is your computer-marked objective score out of 30. The theory and case-study section carries 20 marks and will be marked by your teacher on paper.";
     }
 
     const correct = document.getElementById("resultCorrect");
@@ -976,7 +967,7 @@ function loadResult() {
             " correct out of " + (localStorage.getItem("questionCount") || "0") + " questions";
     }
     const continueButton = document.getElementById("continueTheoryBtn");
-    if (continueButton) continueButton.style.display = isFiftyMarkPaper ? "none" : "inline-block";
+    if (continueButton) continueButton.style.display = "inline-block";
 }
 
 function continueToTheory() {
