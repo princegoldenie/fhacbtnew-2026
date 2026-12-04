@@ -16,6 +16,7 @@
     let audioContext = null;
 
     function buildResumeGate() {
+        if (document.getElementById("staffResumeGate")) return;
         const phase = isObjective ? "objective" : "theory";
         if (localStorage.getItem("examPhase") !== phase ||
             localStorage.getItem("fhacbtNeedsStaffResume") !== phase) return;
@@ -55,6 +56,10 @@
         }
     });
     buildResumeGate();
+
+    window.addEventListener("pageshow", function () {
+        buildResumeGate();
+    });
 
     function unlockAudio() {
         if (audioReady) return;
