@@ -50,3 +50,12 @@ Student result submissions now go through `/api/submit-result`. The Google Sheet
 ## 5. Important security note
 
 Use a strong password rather than a short, guessable one. The password is not exposed in website source when configured as a Vercel environment variable. Anyone who can access the Vercel project settings can also change the environment variables.
+
+
+## 6. Examination resume authorisation
+
+The exam asks for staff approval before resuming an active objective or theory page after it has been closed or navigated away from. Add this Vercel Production environment variable:
+
+- `EXAM_OVERRIDE_PASSWORD` = `malp`
+
+The password is checked by the server-side `/api/exam-override` function and is not written into public browser JavaScript. Redeploy after adding it. The original objective/theory deadline and saved objective answers are preserved. Browser Back navigation to a submitted or ended section is redirected to the current exam phase.
