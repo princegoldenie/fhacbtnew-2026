@@ -352,7 +352,7 @@ localStorage.setItem("class",studentClass);
 localStorage.setItem("subject",subject);
 
 // Start a completely fresh attempt for this student.
-["theoryEndTime", "theoryFinished", "score", "total", "percentage", "correctAnswers", "questionCount", "status", "fhacbtTabLeaveCount", "fhacbtIntegrityFinished", "fhacbtObjectiveTabLeaveCount", "fhacbtObjectiveIntegrityFinished", "fhacbtTheoryTabLeaveCount", "fhacbtTheoryIntegrityFinished"].forEach(function (key) {
+["theoryEndTime", "objectiveEndTime", "theoryFinished", "score", "total", "percentage", "correctAnswers", "questionCount", "status", "examPhase", "fhacbtObjectiveQuestions", "fhacbtObjectiveAnswers", "fhacbtObjectiveCurrent", "fhacbtNeedsStaffResume", "fhacbtTabLeaveCount", "fhacbtIntegrityFinished", "fhacbtObjectiveTabLeaveCount", "fhacbtObjectiveIntegrityFinished", "fhacbtTheoryTabLeaveCount", "fhacbtTheoryIntegrityFinished"].forEach(function (key) {
     localStorage.removeItem(key);
 });
 
@@ -403,6 +403,12 @@ window.location.href=theoryOnly ? "theory.html" : "exam.html";
 // =======================================================
 
 function loadExam() {
+    const phase = localStorage.getItem("examPhase");
+    if (phase !== "objective") {
+        window.location.replace(phase === "result" ? "result.html" :
+            (phase === "theory" || phase === "theoryFinished") ? "theory.html" : "index.html");
+        return;
+    }
     const nameBox = document.getElementById("studentName");
     const classBox = document.getElementById("studentClass");
     const subjectBox = document.getElementById("studentSubject");
@@ -446,29 +452,50 @@ function loadExam() {
             " unique objective questions; duplicate prompts were excluded.");
     }
 
-    for (let i = uniqueObjectiveQuestions.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [uniqueObjectiveQuestions[i], uniqueObjectiveQuestions[j]] =
-            [uniqueObjectiveQuestions[j], uniqueObjectiveQuestions[i]];
+    // Restore the same question order and answers after staff-authorised resumption.
+    let restored = false;
+    try {
+        const savedQuestions = JSON.parse(localStorage.getItem("fhacbtObjectiveQuestions") || "null");
+        const savedAnswers = JSON.parse(localStorage.getItem("fhacbtObjectiveAnswers") || "null");
+        if (Array.isArray(savedQuestions) && savedQuestions.length &&
+            Array.isArray(savedAnswers) && savedAnswers.length === savedQuestions.length &&
+            savedQuestions.every(q => q && Array.isArray(q.options))) {
+            examQuestions = savedQuestions;
+            studentAnswers = savedAnswers;
+            currentQuestion = Math.min(Math.max(Number(localStorage.getItem("fhacbtObjectiveCurrent")) || 0, 0), examQuestions.length - 1);
+            restored = true;
+        }
+    } catch (_) {}
+
+    if (!restored) {
+        for (let i = uniqueObjectiveQuestions.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [uniqueObjectiveQuestions[i], uniqueObjectiveQuestions[j]] =
+                [uniqueObjectiveQuestions[j], uniqueObjectiveQuestions[i]];
+        }
+        examQuestions = uniqueObjectiveQuestions.slice(0, objectiveLimit);
+        if (examQuestions.length === 0) {
+            alert("No objective questions are available for this subject.");
+            window.location.href = "index.html";
+            return;
+        }
+        currentQuestion = 0;
+        studentAnswers = new Array(examQuestions.length).fill("");
+        prepareQuestions();
+        persistObjectiveState();
     }
 
-    // Select up to 46 unique objectives; use all available if the bank has fewer.
-    examQuestions = uniqueObjectiveQuestions.slice(0, objectiveLimit);
-    if (examQuestions.length === 0) {
-        alert("No objective questions are available for this subject.");
-        window.location.href = "index.html";
-        return;
-    }
-
-    currentQuestion = 0;
-    studentAnswers = new Array(examQuestions.length).fill("");
     examFinished = false;
-    timeLeft = 20 * 60;
-    localStorage.setItem("examPhase", "objective");
-    prepareQuestions();
+    let objectiveEndTime = Number(localStorage.getItem("objectiveEndTime"));
+    if (!objectiveEndTime || !Number.isFinite(objectiveEndTime)) {
+        objectiveEndTime = Date.now() + 20 * 60 * 1000;
+        localStorage.setItem("objectiveEndTime", String(objectiveEndTime));
+    }
+    timeLeft = Math.max(0, Math.ceil((objectiveEndTime - Date.now()) / 1000));
     createNumbers();
     showQuestion();
-    startTimer();
+    if (timeLeft <= 0) finishExam();
+    else startTimer();
 }
 
 
@@ -644,12 +671,17 @@ function escapeHTML(value) {
 // SAVE ANSWER
 // =======================================================
 
-function saveAnswer(answer){
+function persistObjectiveState() {
+    if (!Array.isArray(examQuestions) || !examQuestions.length) return;
+    localStorage.setItem("fhacbtObjectiveQuestions", JSON.stringify(examQuestions));
+    localStorage.setItem("fhacbtObjectiveAnswers", JSON.stringify(studentAnswers));
+    localStorage.setItem("fhacbtObjectiveCurrent", String(currentQuestion));
+}
 
-studentAnswers[currentQuestion]=answer;
-
-updateNumbers();
-
+function saveAnswer(answer) {
+    studentAnswers[currentQuestion] = answer;
+    persistObjectiveState();
+    updateNumbers();
 }
 
 
@@ -664,6 +696,7 @@ function nextQuestion(){
 if(currentQuestion < examQuestions.length-1){
 
 currentQuestion++;
+persistObjectiveState();
 
 showQuestion();
 
@@ -689,6 +722,7 @@ function previousQuestion(){
 if(currentQuestion>0){
 
 currentQuestion--;
+persistObjectiveState();
 
 showQuestion();
 
@@ -741,59 +775,29 @@ next.textContent="NEXT QUESTION";
 // TIMER
 // =======================================================
 
-function startTimer(){
+function startTimer() {
+    clearInterval(timer);
+    const display = document.getElementById("timer");
+    const endTime = Number(localStorage.getItem("objectiveEndTime")) || (Date.now() + 20 * 60 * 1000);
+    localStorage.setItem("objectiveEndTime", String(endTime));
 
-clearInterval(timer);
-
-timer=setInterval(function(){
-
-timeLeft--;
-
-let minutes =
-Math.floor(timeLeft/60);
-
-let seconds =
-timeLeft%60;
-
-document.getElementById("timer").textContent=
-
-"Time Left : "
-
-+
-
-minutes
-
-+
-
-":"
-
-+
-
-(seconds<10?"0":"")+
-
-seconds;
-
-
-
-if(timeLeft<=0){
-
-clearInterval(timer);
-
-alert("Time Up! Your examination will now be submitted.");
-
-finishExam();
-
-}
-
-
-},1000);
-
+    function tick() {
+        timeLeft = Math.max(0, Math.ceil((endTime - Date.now()) / 1000));
+        const minutes = Math.floor(timeLeft / 60);
+        const seconds = timeLeft % 60;
+        if (display) display.textContent = "Time Left : " + minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
+        if (timeLeft <= 0) {
+            clearInterval(timer);
+            alert("Time Up! Your examination will now be submitted.");
+            finishExam();
+        }
+    }
+    tick();
+    timer = setInterval(tick, 1000);
 }
 
 
 
-
-// =======================================================
 // REVIEW PAGE
 // =======================================================
 
@@ -891,6 +895,10 @@ function finishExam() {
     localStorage.setItem("status", status);
     localStorage.setItem("correctAnswers", correctAnswers);
     localStorage.setItem("questionCount", questionCount);
+    localStorage.setItem("examPhase", "result");
+    ["objectiveEndTime", "fhacbtObjectiveQuestions", "fhacbtObjectiveAnswers", "fhacbtObjectiveCurrent"].forEach(function (key) {
+        localStorage.removeItem(key);
+    });
 
     const WEB_APP_URL = "/api/submit-result";
     fetch(WEB_APP_URL, {
@@ -924,6 +932,12 @@ function finishExam() {
 // =======================================================
 
 function loadResult() {
+    const phase = localStorage.getItem("examPhase");
+    if (phase !== "result") {
+        window.location.replace(phase === "theory" || phase === "theoryFinished" ? "theory.html" :
+            phase === "objective" ? "exam.html" : "index.html");
+        return;
+    }
     const fields = {
         resultName: localStorage.getItem("name") || "",
         resultClass: localStorage.getItem("class") || "",
@@ -956,14 +970,20 @@ function loadResult() {
 }
 
 function continueToTheory() {
-    // Give every student a fresh 30-minute theory period after the objective section.
-    localStorage.setItem("theoryEndTime", String(Date.now() + 30 * 60 * 1000));
+    // Only the result page can start theory. Returning here cannot reset its deadline.
+    if (localStorage.getItem("examPhase") !== "result") {
+        window.location.replace(localStorage.getItem("examPhase") === "theory" ||
+            localStorage.getItem("examPhase") === "theoryFinished" ? "theory.html" : "index.html");
+        return;
+    }
+    if (!localStorage.getItem("theoryEndTime")) {
+        localStorage.setItem("theoryEndTime", String(Date.now() + 30 * 60 * 1000));
+    }
     localStorage.removeItem("theoryFinished");
-    // Objective departures must not consume the theory section allowance.
     localStorage.removeItem("fhacbtTheoryTabLeaveCount");
     localStorage.removeItem("fhacbtTheoryIntegrityFinished");
     localStorage.setItem("examPhase", "theory");
-    window.location.href = "theory.html";
+    window.location.replace("theory.html");
 }
 
 function cleanTheoryText(value) {
@@ -1007,6 +1027,12 @@ function extractCaseStudyQuestions(answerText) {
 }
 
 function loadTheory() {
+    const phase = localStorage.getItem("examPhase");
+    if (phase !== "theory" && phase !== "theoryFinished") {
+        window.location.replace(phase === "result" ? "result.html" :
+            phase === "objective" ? "exam.html" : "index.html");
+        return;
+    }
     const studentClass = localStorage.getItem("class");
     const subject = localStorage.getItem("subject");
     const bank = (typeof questionBank !== "undefined" &&
@@ -1040,15 +1066,15 @@ function loadTheory() {
             if (isCase) {
                 // Prefer subquestions written with the case-study scenario.
                 // Older papers store prompts in the marking guide as "(a) Prompt — Answer: ...".
-                const questionsInScenario = /\\([a-h]\\)\\s*/i.test(questionText);
+                const questionsInScenario = /\([a-h]\)\s*/i.test(questionText);
+                const answerContainsPrompts = /\([a-h]\)\s*/i.test(String(q.answer || "")) &&
+                    /[—–]/.test(String(q.answer || ""));
                 const subQuestions = questionsInScenario
                     ? extractCaseStudyQuestions(questionText)
-                    : (/[—–]/.test(String(q.answer || ""))
-                        ? extractCaseStudyQuestions(q.answer)
-                        : []);
+                    : (answerContainsPrompts ? extractCaseStudyQuestions(q.answer) : []);
 
                 if (questionsInScenario) {
-                    scenarioText = questionText.split(/\\([a-h]\\)\\s*/i)[0].trim();
+                    scenarioText = questionText.split(/\([a-h]\)\s*/i)[0].trim();
                 }
 
                 body = '<p class="theory-prompt">' + escapeHTML(formatStudentMath(scenarioText)) + '</p>';
@@ -1122,6 +1148,7 @@ function endTheoryEarly() {
 function finishTheory() {
     clearInterval(timer);
     localStorage.setItem("theoryFinished", "true");
+    localStorage.setItem("examPhase", "theoryFinished");
     showTheoryFinished();
 }
 
@@ -1138,7 +1165,7 @@ function showTheoryFinished() {
 // =======================================================
 
 function newExam(){
-    ["theoryEndTime", "theoryFinished", "examPhase", "score", "total", "percentage", "correctAnswers", "questionCount", "status"].forEach(function (key) {
+    ["theoryEndTime", "objectiveEndTime", "theoryFinished", "examPhase", "fhacbtObjectiveQuestions", "fhacbtObjectiveAnswers", "fhacbtObjectiveCurrent", "fhacbtNeedsStaffResume", "score", "total", "percentage", "correctAnswers", "questionCount", "status"].forEach(function (key) {
         localStorage.removeItem(key);
     });
     window.location.href = "index.html";
@@ -1191,6 +1218,14 @@ setTimeout(typeWriter,60);
 // =======================================================
 
 window.addEventListener("load",function(){
+const phase = localStorage.getItem("examPhase");
+const path = window.location.pathname;
+const isHome = path === "/" || path.endsWith("/index.html");
+if (isHome && ["objective", "result", "theory", "theoryFinished"].includes(phase)) {
+    window.location.replace(phase === "objective" ? "exam.html" :
+        phase === "result" ? "result.html" : "theory.html");
+    return;
+}
 
 if(document.getElementById("typing")){
 typeWriter();
