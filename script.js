@@ -1214,6 +1214,25 @@ setTimeout(typeWriter,60);
 
 
 
+window.addEventListener("pageshow", function () {
+    const phase = localStorage.getItem("examPhase");
+    const path = window.location.pathname;
+    const isHome = path === "/" || path.endsWith("/index.html");
+    if (isHome && ["objective", "result", "theory", "theoryFinished"].includes(phase)) {
+        window.location.replace(phase === "objective" ? "exam.html" :
+            phase === "result" ? "result.html" : "theory.html");
+    } else if (path.endsWith("/exam.html") && phase !== "objective") {
+        window.location.replace(phase === "result" ? "result.html" :
+            (phase === "theory" || phase === "theoryFinished") ? "theory.html" : "index.html");
+    } else if (path.endsWith("/result.html") && phase !== "result") {
+        window.location.replace(phase === "theory" || phase === "theoryFinished" ? "theory.html" :
+            phase === "objective" ? "exam.html" : "index.html");
+    } else if (path.endsWith("/theory.html") && phase !== "theory" && phase !== "theoryFinished") {
+        window.location.replace(phase === "result" ? "result.html" :
+            phase === "objective" ? "exam.html" : "index.html");
+    }
+});
+
 // =======================================================
 // AUTO RUN
 // =======================================================
