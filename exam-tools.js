@@ -15,6 +15,47 @@
     let audioReady = false;
     let audioContext = null;
 
+    function buildResumeGate() {
+        const phase = isObjective ? "objective" : "theory";
+        if (localStorage.getItem("examPhase") !== phase ||
+            localStorage.getItem("fhacbtNeedsStaffResume") !== phase) return;
+
+        const overlay = document.createElement("div");
+        overlay.id = "staffResumeGate";
+        overlay.style.cssText = "position:fixed;inset:0;z-index:100000;background:rgba(10,15,25,.97);display:flex;align-items:center;justify-content:center;padding:20px;color:#fff;font-family:Arial,sans-serif";
+        overlay.innerHTML = '<form id="staffResumeForm" style="width:min(420px,100%);background:#fff;color:#222;padding:26px;border-radius:14px;text-align:center"><h2>STAFF AUTHORISATION REQUIRED</h2><p>Enter the examination administrator password to resume. Your original timer and saved answers will continue.</p><input id="staffResumePassword" type="password" autocomplete="off" required placeholder="Staff password" style="width:100%;padding:12px;margin:12px 0;border:1px solid #bbb;border-radius:6px"><p id="staffResumeError" role="alert" style="color:#b00020"></p><button type="submit" style="padding:12px 20px;background:#8b1e1e;color:#fff;border:0;border-radius:6px;font-weight:bold">AUTHORISE RESUME</button></form>';
+        document.body.appendChild(overlay);
+        document.getElementById("staffResumeForm").addEventListener("submit", async function (event) {
+            event.preventDefault();
+            const button = this.querySelector("button");
+            const error = document.getElementById("staffResumeError");
+            button.disabled = true;
+            error.textContent = "";
+            try {
+                const response = await fetch("/api/exam-override", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ password: document.getElementById("staffResumePassword").value })
+                });
+                const result = await response.json();
+                if (!response.ok || !result.ok) throw new Error(result.error || "Authorisation failed.");
+                localStorage.removeItem("fhacbtNeedsStaffResume");
+                overlay.remove();
+            } catch (err) {
+                error.textContent = err.message || "Could not verify the staff password.";
+                button.disabled = false;
+            }
+        });
+    }
+
+    window.addEventListener("pagehide", function () {
+        const phase = localStorage.getItem("examPhase");
+        if ((isObjective && phase === "objective") || (isTheory && phase === "theory")) {
+            localStorage.setItem("fhacbtNeedsStaffResume", phase);
+        }
+    });
+    buildResumeGate();
+
     function unlockAudio() {
         if (audioReady) return;
         const AudioCtor = window.AudioContext || window.webkitAudioContext;
