@@ -190,7 +190,7 @@ list = [
 "Nigerian History",
 "SCS",
 "CCA",
-"Business Studies"
+"Business Studies",
 "Coding",
 ];
 
