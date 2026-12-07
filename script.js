@@ -191,6 +191,7 @@ list = [
 "SCS",
 "CCA",
 "Business Studies"
+"Coding",
 ];
 
 }
