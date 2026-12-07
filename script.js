@@ -30,8 +30,7 @@ const seniorSubjects = [
 "Further Maths",
 "English Language",
 "Nigerian History",
-"Geography"
-
+"Geography",
 "Coding",
 ];
 
@@ -223,7 +222,7 @@ list = [
 "Further Maths",
 "English Language",
 "Nigerian History",
-"Geography"
+"Geography",
 "Coding",
 ];
 
