@@ -32,6 +32,7 @@ const seniorSubjects = [
 "Nigerian History",
 "Geography"
 
+"Coding",
 ];
 
 
@@ -62,6 +63,7 @@ const primary4to6Subjects = [
 "Pre-Vocational Studies",
 "Social & Citizenship Studies",
 "Basic Digital Literacy",
+"Coding",
 "CRS",
 "PHE",
 "Cultural & Creative Arts",
@@ -76,6 +78,7 @@ const primary4to6Subjects = [
 const primary1to3Subjects = [
 
 "Basic Science",
+"Coding",
 "Hand Writing",
 "SCS",
 "Social Studies",
@@ -131,6 +134,31 @@ mergeImportedSeniorBanks();
 // =======================================================
 // LOAD SUBJECTS
 // =======================================================
+
+
+// =======================================================
+// CODING: THEORY-ONLY PAPER FOR PRIMARY 1 TO SS 3
+// =======================================================
+const codingTheoryPaper = [
+    { type: "theory", question: "1. Define Scratch and state two uses of Scratch." },
+    { type: "theory", question: "2. Mention and explain three major elements of the Scratch interface." },
+    { type: "theory", question: "3. What are Scratch code blocks? List five categories of code blocks." },
+    { type: "theory", question: "4. Explain the steps involved in creating an animation that makes a car move in Scratch." },
+    { type: "theory", question: "5. Identify and list five examples of sprites that can be used in Scratch." },
+    { type: "theory", question: "6. Explain what a sprite is and state three functions of sprites in Scratch." }
+];
+
+function installCodingTheoryPapers() {
+    if (typeof questionBank === "undefined") return;
+    ["Primary 1", "Primary 2", "Primary 3", "Primary 4", "Primary 5", "Primary 6",
+     "JSS 1", "JSS 2", "JSS 3", "SS 1", "SS 2", "SS 3"].forEach(function (className) {
+        questionBank[className] = questionBank[className] || {};
+        questionBank[className]["Coding"] = codingTheoryPaper.map(function (q) {
+            return Object.assign({}, q);
+        });
+    });
+}
+installCodingTheoryPapers();
 
 function loadSubjects(){
 
@@ -196,6 +224,7 @@ list = [
 "English Language",
 "Nigerian History",
 "Geography"
+"Coding",
 ];
 
 }
