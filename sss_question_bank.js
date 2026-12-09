@@ -13653,6 +13653,788 @@ const sssQuestionBank = {
             }
         ]
     }
+
+    ,
+    "SS 1": { "Economics": [
+    {
+        "question": "Economics studies how people use scarce resources to satisfy",
+        "a": "unlimited wants",
+        "b": "historical dates",
+        "c": "biological needs",
+        "d": "weather patterns",
+        "correct": "a"
+    },
+    {
+        "question": "The basic economic problem is caused by",
+        "a": "scarcity",
+        "b": "unlimited resources",
+        "c": "zero human wants",
+        "d": "perfect satisfaction",
+        "correct": "a"
+    },
+    {
+        "question": "Opportunity cost means the",
+        "a": "next best alternative forgone",
+        "b": "total money owned",
+        "c": "price of every item",
+        "d": "number of goods produced",
+        "correct": "a"
+    },
+    {
+        "question": "Which is a factor of production?",
+        "a": "capital",
+        "b": "advertising",
+        "c": "fashion",
+        "d": "population census",
+        "correct": "a"
+    },
+    {
+        "question": "The reward for labour is",
+        "a": "wages",
+        "b": "rent",
+        "c": "interest",
+        "d": "profit",
+        "correct": "a"
+    },
+    {
+        "question": "The reward for land is",
+        "a": "rent",
+        "b": "wages",
+        "c": "interest",
+        "d": "profit",
+        "correct": "a"
+    },
+    {
+        "question": "The reward for capital is",
+        "a": "interest",
+        "b": "rent",
+        "c": "wages",
+        "d": "tax",
+        "correct": "a"
+    },
+    {
+        "question": "The reward for entrepreneurship is",
+        "a": "profit",
+        "b": "rent",
+        "c": "wages",
+        "d": "interest",
+        "correct": "a"
+    },
+    {
+        "question": "An entrepreneur mainly",
+        "a": "organises production and bears risk",
+        "b": "consumes all output",
+        "c": "sets weather conditions",
+        "d": "collects census data",
+        "correct": "a"
+    },
+    {
+        "question": "A scale of preference arranges wants by",
+        "a": "importance",
+        "b": "alphabetical order",
+        "c": "colour",
+        "d": "size",
+        "correct": "a"
+    },
+    {
+        "question": "Utility means the",
+        "a": "want-satisfying power of a good",
+        "b": "weight of a product",
+        "c": "cost of transport",
+        "d": "amount of tax",
+        "correct": "a"
+    },
+    {
+        "question": "Demand is the quantity consumers are willing and able to",
+        "a": "buy at given prices",
+        "b": "produce at any cost",
+        "c": "store permanently",
+        "d": "export only",
+        "correct": "a"
+    },
+    {
+        "question": "The law of demand shows an inverse relationship between price and",
+        "a": "quantity demanded",
+        "b": "quantity supplied",
+        "c": "production cost",
+        "d": "population",
+        "correct": "a"
+    },
+    {
+        "question": "A normal demand curve slopes",
+        "a": "downward from left to right",
+        "b": "upward from left to right",
+        "c": "vertically always",
+        "d": "horizontally always",
+        "correct": "a"
+    },
+    {
+        "question": "Supply is the quantity producers are willing and able to",
+        "a": "offer for sale",
+        "b": "consume at home",
+        "c": "give away only",
+        "d": "destroy",
+        "correct": "a"
+    },
+    {
+        "question": "The law of supply shows a direct relationship between price and",
+        "a": "quantity supplied",
+        "b": "quantity demanded",
+        "c": "income tax",
+        "d": "population density",
+        "correct": "a"
+    },
+    {
+        "question": "Market equilibrium occurs when",
+        "a": "quantity demanded equals quantity supplied",
+        "b": "demand is zero",
+        "c": "supply is zero",
+        "d": "prices are forbidden",
+        "correct": "a"
+    },
+    {
+        "question": "A shortage occurs when",
+        "a": "quantity demanded exceeds quantity supplied",
+        "b": "supply exceeds demand",
+        "c": "demand equals supply",
+        "d": "production is unlimited",
+        "correct": "a"
+    },
+    {
+        "question": "A surplus occurs when",
+        "a": "quantity supplied exceeds quantity demanded",
+        "b": "demand exceeds supply",
+        "c": "all goods are scarce",
+        "d": "prices are zero",
+        "correct": "a"
+    },
+    {
+        "question": "A market is an arrangement where",
+        "a": "buyers and sellers exchange goods and services",
+        "b": "only farmers meet",
+        "c": "government makes laws",
+        "d": "goods are stored",
+        "correct": "a"
+    },
+    {
+        "question": "A monopoly has",
+        "a": "one dominant seller",
+        "b": "many competing sellers",
+        "c": "one hundred buyers only",
+        "d": "no producer",
+        "correct": "a"
+    },
+    {
+        "question": "Perfect competition usually has",
+        "a": "many buyers and sellers",
+        "b": "one seller only",
+        "c": "one buyer only",
+        "d": "no market information",
+        "correct": "a"
+    },
+    {
+        "question": "Inflation is a persistent rise in the",
+        "a": "general price level",
+        "b": "employment level",
+        "c": "value of money",
+        "d": "quantity of rainfall",
+        "correct": "a"
+    },
+    {
+        "question": "Inflation generally reduces the",
+        "a": "purchasing power of money",
+        "b": "number of human wants",
+        "c": "need for goods",
+        "d": "cost of every resource to zero",
+        "correct": "a"
+    },
+    {
+        "question": "Deflation is a sustained fall in the",
+        "a": "general price level",
+        "b": "population",
+        "c": "labour force",
+        "d": "number of markets",
+        "correct": "a"
+    },
+    {
+        "question": "One function of money is to serve as a medium of",
+        "a": "exchange",
+        "b": "rainfall",
+        "c": "production",
+        "d": "transport",
+        "correct": "a"
+    },
+    {
+        "question": "Money used to compare the value of goods serves as a",
+        "a": "unit of account",
+        "b": "factor of climate",
+        "c": "form of labour",
+        "d": "natural resource",
+        "correct": "a"
+    },
+    {
+        "question": "A central bank is responsible for",
+        "a": "monetary policy and currency issue",
+        "b": "retail food sales",
+        "c": "private farming",
+        "d": "school admission",
+        "correct": "a"
+    },
+    {
+        "question": "Commercial banks commonly accept deposits and",
+        "a": "grant loans",
+        "b": "print legal tender",
+        "c": "make national laws",
+        "d": "conduct elections",
+        "correct": "a"
+    },
+    {
+        "question": "A budget is a plan of expected",
+        "a": "income and expenditure",
+        "b": "rainfall and temperature",
+        "c": "exports only",
+        "d": "population only",
+        "correct": "a"
+    },
+    {
+        "question": "Tax is a compulsory payment to",
+        "a": "government",
+        "b": "a private friend",
+        "c": "a shopkeeper",
+        "d": "a sports club",
+        "correct": "a"
+    },
+    {
+        "question": "A direct tax is paid by the person on whom it is",
+        "a": "imposed",
+        "b": "advertised",
+        "c": "discounted",
+        "d": "insured",
+        "correct": "a"
+    },
+    {
+        "question": "An indirect tax is commonly charged on",
+        "a": "goods and services",
+        "b": "personal opinions",
+        "c": "weather conditions",
+        "d": "school attendance",
+        "correct": "a"
+    },
+    {
+        "question": "Government revenue includes",
+        "a": "taxes and fees",
+        "b": "only household gifts",
+        "c": "only private savings",
+        "d": "rainfall",
+        "correct": "a"
+    },
+    {
+        "question": "GDP measures final goods and services produced",
+        "a": "within a country's borders",
+        "b": "by citizens abroad only",
+        "c": "in one household",
+        "d": "over all history",
+        "correct": "a"
+    },
+    {
+        "question": "National income helps measure a country's",
+        "a": "economic performance",
+        "b": "soil colour",
+        "c": "daily weather",
+        "d": "language",
+        "correct": "a"
+    },
+    {
+        "question": "Agriculture is mainly in the",
+        "a": "primary sector",
+        "b": "secondary sector",
+        "c": "tertiary sector",
+        "d": "service sector",
+        "correct": "a"
+    },
+    {
+        "question": "Manufacturing belongs to the",
+        "a": "secondary sector",
+        "b": "primary sector",
+        "c": "household sector",
+        "d": "extractive sector only",
+        "correct": "a"
+    },
+    {
+        "question": "Banking and transport belong to the",
+        "a": "tertiary sector",
+        "b": "primary sector",
+        "c": "secondary sector",
+        "d": "subsistence sector",
+        "correct": "a"
+    },
+    {
+        "question": "Division of labour means",
+        "a": "breaking production into specialised tasks",
+        "b": "stopping production",
+        "c": "using one worker for all tasks",
+        "d": "avoiding specialisation",
+        "correct": "a"
+    },
+    {
+        "question": "Specialisation can raise productivity because workers",
+        "a": "develop skill through repeated tasks",
+        "b": "avoid learning",
+        "c": "perform fewer tasks badly",
+        "d": "stop using tools",
+        "correct": "a"
+    },
+    {
+        "question": "International trade is exchange between",
+        "a": "countries",
+        "b": "members of one family",
+        "c": "departments in one firm",
+        "d": "neighbours only",
+        "correct": "a"
+    },
+    {
+        "question": "An export is a product",
+        "a": "sold to another country",
+        "b": "bought from another country",
+        "c": "stored forever",
+        "d": "destroyed",
+        "correct": "a"
+    },
+    {
+        "question": "An import is a product",
+        "a": "bought from another country",
+        "b": "sold to another country",
+        "c": "made only for home use",
+        "d": "given as a local gift",
+        "correct": "a"
+    },
+    {
+        "question": "A favourable balance of trade exists when exports are",
+        "a": "greater than imports",
+        "b": "less than imports",
+        "c": "always zero",
+        "d": "unrelated to imports",
+        "correct": "a"
+    },
+    {
+        "question": "A population census is an official count of people at a",
+        "a": "specified time",
+        "b": "random market day",
+        "c": "time chosen by each family",
+        "d": "school closing day",
+        "correct": "a"
+    },
+    {
+        "type": "caseStudy",
+        "question": "A town has limited funds and must choose between repairing a health centre and building a new market. Most residents support the health centre, while traders prefer the market because it may create jobs.",
+        "answer": "(a) Identify the economic problem facing the town. (b) Explain the opportunity cost of choosing the health centre. (c) State two benefits of the proposed market."
+    },
+    {
+        "type": "theory",
+        "question": "Explain scarcity and opportunity cost, giving one example of each.",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "State and explain four factors of production and their rewards.",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "Explain four functions of money in an economy.",
+        "answer": ""
+    }
+] },
+    "SS 3": { "English Language": [
+    {
+        "question": "A clause that can stand alone as a sentence is",
+        "a": "independent",
+        "b": "dependent",
+        "c": "adjectival",
+        "d": "relative",
+        "correct": "a"
+    },
+    {
+        "question": "A group of words with a subject and a verb is a",
+        "a": "clause",
+        "b": "phrase",
+        "c": "syllable",
+        "d": "morpheme",
+        "correct": "a"
+    },
+    {
+        "question": "In 'Although it rained, we continued', the subordinate clause is",
+        "a": "Although it rained",
+        "b": "we continued",
+        "c": "continued",
+        "d": "it",
+        "correct": "a"
+    },
+    {
+        "question": "A sentence with one independent clause is",
+        "a": "simple",
+        "b": "compound",
+        "c": "complex",
+        "d": "compound-complex",
+        "correct": "a"
+    },
+    {
+        "question": "A sentence with two independent clauses is",
+        "a": "compound",
+        "b": "simple",
+        "c": "minor",
+        "d": "incomplete",
+        "correct": "a"
+    },
+    {
+        "question": "The word 'quickly' is an",
+        "a": "adverb",
+        "b": "noun",
+        "c": "adjective",
+        "d": "pronoun",
+        "correct": "a"
+    },
+    {
+        "question": "In 'an extremely tall boy', 'extremely' modifies",
+        "a": "tall",
+        "b": "boy",
+        "c": "an",
+        "d": "the",
+        "correct": "a"
+    },
+    {
+        "question": "A word that describes a noun is an",
+        "a": "adjective",
+        "b": "adverb",
+        "c": "conjunction",
+        "d": "preposition",
+        "correct": "a"
+    },
+    {
+        "question": "The past participle of 'write' is",
+        "a": "written",
+        "b": "wrote",
+        "c": "writing",
+        "d": "writes",
+        "correct": "a"
+    },
+    {
+        "question": "The plural of 'criterion' is",
+        "a": "criteria",
+        "b": "criterions",
+        "c": "criterias",
+        "d": "criterionses",
+        "correct": "a"
+    },
+    {
+        "question": "The correct expression is",
+        "a": "between you and me",
+        "b": "between you and I",
+        "c": "between I and you",
+        "d": "between me and he",
+        "correct": "a"
+    },
+    {
+        "question": "Choose the correct sentence",
+        "a": "Each of the girls has a book.",
+        "b": "Each of the girls have a book.",
+        "c": "Each girls has a book.",
+        "d": "Each of girls have books.",
+        "correct": "a"
+    },
+    {
+        "question": "The passive of 'The teacher praised Ada' is",
+        "a": "Ada was praised by the teacher.",
+        "b": "Ada praised the teacher.",
+        "c": "The teacher was praised by Ada.",
+        "d": "Ada is praising the teacher.",
+        "correct": "a"
+    },
+    {
+        "question": "The active of 'The window was broken by Tunde' is",
+        "a": "Tunde broke the window.",
+        "b": "Tunde was broken by the window.",
+        "c": "The window broke Tunde.",
+        "d": "Tunde has been broken.",
+        "correct": "a"
+    },
+    {
+        "question": "A synonym for 'meticulous' is",
+        "a": "thorough",
+        "b": "careless",
+        "c": "hasty",
+        "d": "ordinary",
+        "correct": "a"
+    },
+    {
+        "question": "An antonym for 'reluctant' is",
+        "a": "eager",
+        "b": "unwilling",
+        "c": "hesitant",
+        "d": "doubtful",
+        "correct": "a"
+    },
+    {
+        "question": "Ambiguous means",
+        "a": "having more than one possible meaning",
+        "b": "very easy to understand",
+        "c": "completely false",
+        "d": "spoken loudly",
+        "correct": "a"
+    },
+    {
+        "question": "Giving human qualities to non-human things is",
+        "a": "personification",
+        "b": "hyperbole",
+        "c": "irony",
+        "d": "alliteration",
+        "correct": "a"
+    },
+    {
+        "question": "'The classroom was a zoo' is a",
+        "a": "metaphor",
+        "b": "simile",
+        "c": "euphemism",
+        "d": "onomatopoeia",
+        "correct": "a"
+    },
+    {
+        "question": "Repetition of initial consonant sounds is",
+        "a": "alliteration",
+        "b": "assonance",
+        "c": "rhyme",
+        "d": "pun",
+        "correct": "a"
+    },
+    {
+        "question": "'As light as a feather' is a",
+        "a": "simile",
+        "b": "metaphor",
+        "c": "paradox",
+        "d": "euphemism",
+        "correct": "a"
+    },
+    {
+        "question": "A formal letter should use",
+        "a": "polite and formal language",
+        "b": "slang",
+        "c": "careless abbreviations",
+        "d": "insults",
+        "correct": "a"
+    },
+    {
+        "question": "The writer's address in a formal letter is usually at the",
+        "a": "top right",
+        "b": "bottom centre",
+        "c": "middle",
+        "d": "back page",
+        "correct": "a"
+    },
+    {
+        "question": "'Yours faithfully' commonly follows",
+        "a": "Dear Sir/Madam",
+        "b": "Dear John",
+        "c": "Hello friend",
+        "d": "My dear mother",
+        "correct": "a"
+    },
+    {
+        "question": "A persuasive essay aims to",
+        "a": "convince the reader",
+        "b": "tell a fictional story only",
+        "c": "describe a landscape only",
+        "d": "list random words",
+        "correct": "a"
+    },
+    {
+        "question": "A narrative essay is written to",
+        "a": "tell a sequence of events",
+        "b": "argue a policy only",
+        "c": "give instructions only",
+        "d": "compare statistics only",
+        "correct": "a"
+    },
+    {
+        "question": "A descriptive essay appeals to the reader's",
+        "a": "senses",
+        "b": "tax records",
+        "c": "mathematical ability",
+        "d": "legal status",
+        "correct": "a"
+    },
+    {
+        "question": "A thesis statement presents the essay's",
+        "a": "central idea or argument",
+        "b": "writer's address",
+        "c": "bibliography",
+        "d": "page number",
+        "correct": "a"
+    },
+    {
+        "question": "A topic sentence usually states the paragraph's",
+        "a": "main idea",
+        "b": "final punctuation",
+        "c": "writer's age",
+        "d": "book title",
+        "correct": "a"
+    },
+    {
+        "question": "Coherence means ideas are",
+        "a": "logically connected",
+        "b": "randomly arranged",
+        "c": "unrelated",
+        "d": "always repeated",
+        "correct": "a"
+    },
+    {
+        "question": "A transition word showing contrast is",
+        "a": "however",
+        "b": "furthermore",
+        "c": "therefore",
+        "d": "similarly",
+        "correct": "a"
+    },
+    {
+        "question": "A summary presents",
+        "a": "the main points briefly",
+        "b": "every detail",
+        "c": "new ideas absent from the text",
+        "d": "the writer's biography",
+        "correct": "a"
+    },
+    {
+        "question": "Skimming helps a reader identify",
+        "a": "the main idea",
+        "b": "every punctuation mark",
+        "c": "each word's origin",
+        "d": "handwriting",
+        "correct": "a"
+    },
+    {
+        "question": "Scanning is used to locate",
+        "a": "specific information",
+        "b": "general mood only",
+        "c": "the writer's biography",
+        "d": "every paragraph's theme",
+        "correct": "a"
+    },
+    {
+        "question": "An inference is a conclusion drawn from",
+        "a": "evidence and clues",
+        "b": "a random guess only",
+        "c": "the title alone",
+        "d": "the index",
+        "correct": "a"
+    },
+    {
+        "question": "A word formed from initial letters is an",
+        "a": "acronym",
+        "b": "idiom",
+        "c": "antonym",
+        "d": "homophone",
+        "correct": "a"
+    },
+    {
+        "question": "Words that sound alike but differ in meaning are",
+        "a": "homophones",
+        "b": "synonyms",
+        "c": "prefixes",
+        "d": "suffixes",
+        "correct": "a"
+    },
+    {
+        "question": "A prefix is added to the",
+        "a": "beginning of a word",
+        "b": "middle of a word",
+        "c": "end of a word",
+        "d": "stress pattern",
+        "correct": "a"
+    },
+    {
+        "question": "The suffix '-less' means",
+        "a": "without",
+        "b": "full of",
+        "c": "before",
+        "d": "again",
+        "correct": "a"
+    },
+    {
+        "question": "A direct question ends with a",
+        "a": "question mark",
+        "b": "comma",
+        "c": "colon",
+        "d": "semicolon",
+        "correct": "a"
+    },
+    {
+        "question": "A semicolon can join",
+        "a": "closely related independent clauses",
+        "b": "a noun and adjective",
+        "c": "two letters",
+        "d": "a title and subtitle only",
+        "correct": "a"
+    },
+    {
+        "question": "Reported speech may require changes in",
+        "a": "pronouns and tense",
+        "b": "page margins",
+        "c": "handwriting",
+        "d": "paragraph length",
+        "correct": "a"
+    },
+    {
+        "question": "'She said, I am tired' becomes",
+        "a": "She said that she was tired.",
+        "b": "She said that I am tired.",
+        "c": "She says she were tired.",
+        "d": "She said she is tiring.",
+        "correct": "a"
+    },
+    {
+        "question": "A speech should have a clear",
+        "a": "opening, body and conclusion",
+        "b": "list of unrelated words",
+        "c": "footnotes only",
+        "d": "plot twist",
+        "correct": "a"
+    },
+    {
+        "question": "The person who tells a story is the",
+        "a": "narrator",
+        "b": "audience",
+        "c": "publisher",
+        "d": "critic",
+        "correct": "a"
+    },
+    {
+        "question": "The central message of a literary work is its",
+        "a": "theme",
+        "b": "setting",
+        "c": "rhyme",
+        "d": "chapter",
+        "correct": "a"
+    },
+    {
+        "type": "caseStudy",
+        "question": "A student wrote: 'The committee have submitted their report, but the chairman were absent.'",
+        "answer": "(a) Identify the two grammatical errors. (b) Rewrite the sentence correctly. (c) Explain the subject-verb agreement rule involved."
+    },
+    {
+        "type": "theory",
+        "question": "Write a formal letter to the Principal suggesting three ways the school can improve students' reading culture.",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "Explain the differences between a phrase and a clause, giving two examples of each.",
+        "answer": ""
+    },
+    {
+        "type": "theory",
+        "question": "Define personification, metaphor and alliteration, and give one example of each.",
+        "answer": ""
+    }
+] }
 };
 
 // SS2 and SS3 Mathematics: shared examination paper and marking-key answers.
