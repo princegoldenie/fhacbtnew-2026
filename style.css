@@ -62,3 +62,7 @@ button:hover{background:var(--brown-light)}button:disabled{opacity:.45;cursor:no
 .integrity-warning-card p{font-size:16px;line-height:1.6}
 .integrity-warning-card button{margin-top:12px;background:#4b2608}
 @media(max-width:480px){.exam-calculator{right:10px;bottom:10px}.calculator-panel{bottom:55px}.calculator-key{padding:10px 2px;font-size:13px}}
+
+/* Keep the next-subject action prominent on the result screen. */
+.result-card #startNextExamBtn{display:block;width:100%;margin-top:14px;background:#6f431b;color:#fff;font-weight:800;letter-spacing:.03em}
+.result-card #startNextExamBtn:hover{background:#8b5a2b}
