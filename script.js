@@ -193,6 +193,8 @@ list = [
 "SCS",
 "CCA",
 "Business Studies",
+"Agric Science",
+"Home Economics",
 "Coding",
 ];
 
