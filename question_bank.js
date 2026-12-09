@@ -29703,6 +29703,746 @@ const questionBank = {
         "question": "50. Case Study: A young entrepreneur wants to start a small business selling snacks.",
         "answer": "· (a) List four items she needs to prepare a simple business plan. (½ mark) — Answer: Business name, capital needed, target customers, expected income/expenses. · (b) State two sources of capital for the business. (½ mark) — Answer: Personal savings; loan from family/bank."
       }
+    ],
+    "Agric Science": [
+      {
+        "question": "Agriculture is the practice of ______.",
+        "a": "growing crops and rearing animals",
+        "b": "building houses",
+        "c": "making clothes",
+        "d": "mining",
+        "correct": "a"
+      },
+      {
+        "question": "The branch concerned with crop production is ______.",
+        "a": "agronomy",
+        "b": "veterinary medicine",
+        "c": "fish processing",
+        "d": "carpentry",
+        "correct": "a"
+      },
+      {
+        "question": "Rearing farm animals is called ______.",
+        "a": "livestock farming",
+        "b": "crop rotation",
+        "c": "irrigation",
+        "d": "weeding",
+        "correct": "a"
+      },
+      {
+        "question": "Which is a cereal crop?",
+        "a": "maize",
+        "b": "cassava",
+        "c": "yam",
+        "d": "cocoyam",
+        "correct": "a"
+      },
+      {
+        "question": "Cassava is commonly propagated using ______.",
+        "a": "stem cuttings",
+        "b": "seeds only",
+        "c": "leaves",
+        "d": "flowers",
+        "correct": "a"
+      },
+      {
+        "question": "A young plant that grows from a seed is a ______.",
+        "a": "seedling",
+        "b": "tuber",
+        "c": "bulb",
+        "d": "rhizome",
+        "correct": "a"
+      },
+      {
+        "question": "Loosening soil before planting is called ______.",
+        "a": "tillage",
+        "b": "harvesting",
+        "c": "threshing",
+        "d": "storage",
+        "correct": "a"
+      },
+      {
+        "question": "A tool used for digging soil is a ______.",
+        "a": "hoe",
+        "b": "watering can",
+        "c": "sickle",
+        "d": "basket",
+        "correct": "a"
+      },
+      {
+        "question": "A cutlass is mainly used for ______.",
+        "a": "clearing weeds and bushes",
+        "b": "measuring rainfall",
+        "c": "milking cows",
+        "d": "feeding fish",
+        "correct": "a"
+      },
+      {
+        "question": "Removing unwanted plants is called ______.",
+        "a": "weeding",
+        "b": "pruning",
+        "c": "thinning",
+        "d": "transplanting",
+        "correct": "a"
+      },
+      {
+        "question": "Compost improves soil ______.",
+        "a": "fertility",
+        "b": "salinity",
+        "c": "pollution",
+        "d": "hardness",
+        "correct": "a"
+      },
+      {
+        "question": "Which is organic manure?",
+        "a": "poultry droppings",
+        "b": "urea",
+        "c": "NPK fertiliser",
+        "d": "ammonium sulphate",
+        "correct": "a"
+      },
+      {
+        "question": "NPK supplies nitrogen, phosphorus and ______.",
+        "a": "potassium",
+        "b": "protein",
+        "c": "calcium",
+        "d": "carbon",
+        "correct": "a"
+      },
+      {
+        "question": "A good soil for many crops is ______.",
+        "a": "loamy soil",
+        "b": "solid rock",
+        "c": "pure gravel",
+        "d": "salty soil",
+        "correct": "a"
+      },
+      {
+        "question": "Water entering the soil surface is ______.",
+        "a": "infiltration",
+        "b": "evaporation",
+        "c": "condensation",
+        "d": "transpiration",
+        "correct": "a"
+      },
+      {
+        "question": "Supplying water to crops in dry periods is ______.",
+        "a": "irrigation",
+        "b": "drainage",
+        "c": "harvesting",
+        "d": "threshing",
+        "correct": "a"
+      },
+      {
+        "question": "Crop rotation means growing different crops on a plot ______.",
+        "a": "in sequence",
+        "b": "at the same time only",
+        "c": "without harvesting",
+        "d": "without soil",
+        "correct": "a"
+      },
+      {
+        "question": "One benefit of crop rotation is that it ______.",
+        "a": "helps maintain soil fertility",
+        "b": "always increases pests",
+        "c": "destroys soil",
+        "d": "stops rainfall",
+        "correct": "a"
+      },
+      {
+        "question": "Growing different crops together on a farm is ______.",
+        "a": "mixed cropping",
+        "b": "monocropping",
+        "c": "fallowing",
+        "d": "ranching",
+        "correct": "a"
+      },
+      {
+        "question": "Farm records help farmers to track ______.",
+        "a": "activities and costs",
+        "b": "only rainfall",
+        "c": "school attendance",
+        "d": "road traffic",
+        "correct": "a"
+      },
+      {
+        "question": "Removing ripe crops from a farm is ______.",
+        "a": "harvesting",
+        "b": "planting",
+        "c": "irrigation",
+        "d": "fertilising",
+        "correct": "a"
+      },
+      {
+        "question": "Separating grains from harvested stalks is ______.",
+        "a": "threshing",
+        "b": "ploughing",
+        "c": "pruning",
+        "d": "transplanting",
+        "correct": "a"
+      },
+      {
+        "question": "Grains are dried before storage to prevent ______.",
+        "a": "mould and spoilage",
+        "b": "germination only",
+        "c": "pollination",
+        "d": "flowering",
+        "correct": "a"
+      },
+      {
+        "question": "A common storage pest of grains is the ______.",
+        "a": "weevil",
+        "b": "earthworm",
+        "c": "honeybee",
+        "d": "butterfly",
+        "correct": "a"
+      },
+      {
+        "question": "Cassava mosaic is a disease of ______.",
+        "a": "cassava",
+        "b": "goats",
+        "c": "poultry",
+        "d": "fish",
+        "correct": "a"
+      },
+      {
+        "question": "The care and management of farm animals is ______.",
+        "a": "animal husbandry",
+        "b": "horticulture",
+        "c": "surveying",
+        "d": "forestry",
+        "correct": "a"
+      },
+      {
+        "question": "Which animal is a ruminant?",
+        "a": "goat",
+        "b": "pig",
+        "c": "chicken",
+        "d": "rabbit",
+        "correct": "a"
+      },
+      {
+        "question": "A balanced animal ration contains ______.",
+        "a": "all required nutrients in suitable amounts",
+        "b": "only water",
+        "c": "only salt",
+        "d": "only carbohydrate",
+        "correct": "a"
+      },
+      {
+        "question": "A poultry house provides birds with ______.",
+        "a": "shelter and protection",
+        "b": "schooling",
+        "c": "irrigation",
+        "d": "pasture only",
+        "correct": "a"
+      },
+      {
+        "question": "Vaccination helps farm animals to ______.",
+        "a": "prevent certain diseases",
+        "b": "stop eating",
+        "c": "avoid water",
+        "d": "produce seeds",
+        "correct": "a"
+      },
+      {
+        "question": "A healthy farm animal usually has ______.",
+        "a": "good appetite and alertness",
+        "b": "constant weakness",
+        "c": "loss of appetite",
+        "d": "continuous coughing",
+        "correct": "a"
+      },
+      {
+        "question": "Fish farming is also called ______.",
+        "a": "aquaculture",
+        "b": "apiculture",
+        "c": "sericulture",
+        "d": "floriculture",
+        "correct": "a"
+      },
+      {
+        "question": "Rearing bees for honey is ______.",
+        "a": "apiculture",
+        "b": "aquaculture",
+        "c": "ranching",
+        "d": "horticulture",
+        "correct": "a"
+      },
+      {
+        "question": "Planting trees to replace removed trees is ______.",
+        "a": "afforestation",
+        "b": "deforestation",
+        "c": "erosion",
+        "d": "desertification",
+        "correct": "a"
+      },
+      {
+        "question": "Soil erosion is the removal of topsoil by ______.",
+        "a": "water or wind",
+        "b": "seeds",
+        "c": "manure",
+        "d": "sunlight",
+        "correct": "a"
+      },
+      {
+        "question": "A way to control erosion is ______.",
+        "a": "planting cover crops",
+        "b": "overgrazing",
+        "c": "removing vegetation",
+        "d": "burning every field",
+        "correct": "a"
+      },
+      {
+        "question": "Mulching means ______.",
+        "a": "covering soil to conserve moisture",
+        "b": "removing all nutrients",
+        "c": "flooding a farm",
+        "d": "cutting all trees",
+        "correct": "a"
+      },
+      {
+        "question": "A greenhouse provides a controlled environment for ______.",
+        "a": "plants",
+        "b": "tractors",
+        "c": "livestock feed",
+        "d": "farm roads",
+        "correct": "a"
+      },
+      {
+        "question": "Growing flowers and ornamental plants is ______.",
+        "a": "floriculture",
+        "b": "fishery",
+        "c": "dairy farming",
+        "d": "poultry keeping",
+        "correct": "a"
+      },
+      {
+        "question": "A farm budget estimates ______.",
+        "a": "income and expenditure",
+        "b": "seed colour",
+        "c": "animal height",
+        "d": "rainfall only",
+        "correct": "a"
+      },
+      {
+        "question": "Money used to start or run a farm is ______.",
+        "a": "capital",
+        "b": "profit",
+        "c": "loss",
+        "d": "wage",
+        "correct": "a"
+      },
+      {
+        "question": "Farm mechanisation involves using ______.",
+        "a": "machines and equipment",
+        "b": "only bare hands",
+        "c": "household furniture",
+        "d": "wild animals",
+        "correct": "a"
+      },
+      {
+        "question": "A tractor provides power for ______.",
+        "a": "farm operations",
+        "b": "hatching eggs",
+        "c": "storing grains",
+        "d": "measuring rainfall",
+        "correct": "a"
+      },
+      {
+        "question": "When handling agrochemicals, farmers should ______.",
+        "a": "wear protective clothing and follow instructions",
+        "b": "taste them",
+        "c": "store them with food",
+        "d": "spray against the wind",
+        "correct": "a"
+      },
+      {
+        "question": "Which is a cash crop?",
+        "a": "cocoa",
+        "b": "lettuce",
+        "c": "spinach",
+        "d": "amaranthus",
+        "correct": "a"
+      },
+      {
+        "question": "Agricultural extension teaches farmers ______.",
+        "a": "improved farming methods",
+        "b": "how to avoid records",
+        "c": "how to stop farming",
+        "d": "only road construction",
+        "correct": "a"
+      }
+    ],
+    "Home Economics": [
+      {
+        "question": "Home Economics is the study of ______.",
+        "a": "managing the home and family resources",
+        "b": "building bridges",
+        "c": "making engines",
+        "d": "studying planets",
+        "correct": "a"
+      },
+      {
+        "question": "A major aim of Home Economics is to improve ______.",
+        "a": "family living and well-being",
+        "b": "road construction",
+        "c": "weather forecasting",
+        "d": "mining",
+        "correct": "a"
+      },
+      {
+        "question": "Three basic human needs are ______.",
+        "a": "food, clothing and shelter",
+        "b": "cars, phones and toys",
+        "c": "books, games and music",
+        "d": "gold, silver and bronze",
+        "correct": "a"
+      },
+      {
+        "question": "A balanced diet contains ______.",
+        "a": "all essential nutrients in correct proportions",
+        "b": "only carbohydrates",
+        "c": "only fats",
+        "d": "only proteins",
+        "correct": "a"
+      },
+      {
+        "question": "The nutrient needed for growth and repair is ______.",
+        "a": "protein",
+        "b": "carbohydrate",
+        "c": "fat",
+        "d": "water",
+        "correct": "a"
+      },
+      {
+        "question": "The body's main source of energy is ______.",
+        "a": "carbohydrate",
+        "b": "vitamin",
+        "c": "mineral",
+        "d": "water",
+        "correct": "a"
+      },
+      {
+        "question": "Vitamin C helps maintain healthy ______.",
+        "a": "gums",
+        "b": "bones only",
+        "c": "hair colour",
+        "d": "teeth enamel only",
+        "correct": "a"
+      },
+      {
+        "question": "Calcium is important for strong ______.",
+        "a": "bones and teeth",
+        "b": "hair only",
+        "c": "skin colour",
+        "d": "eyesight only",
+        "correct": "a"
+      },
+      {
+        "question": "Vitamin A deficiency may cause ______.",
+        "a": "night blindness",
+        "b": "scurvy",
+        "c": "rickets",
+        "d": "goitre",
+        "correct": "a"
+      },
+      {
+        "question": "Planning meals for a family is called ______.",
+        "a": "meal planning",
+        "b": "food poisoning",
+        "c": "food drying",
+        "d": "table cleaning",
+        "correct": "a"
+      },
+      {
+        "question": "A good breakfast should provide ______.",
+        "a": "energy and nutrients",
+        "b": "only sweets",
+        "c": "only soft drinks",
+        "d": "no nutrients",
+        "correct": "a"
+      },
+      {
+        "question": "Food hygiene means ______.",
+        "a": "keeping food and food areas clean and safe",
+        "b": "leaving food uncovered",
+        "c": "using dirty utensils",
+        "d": "mixing raw and cooked food",
+        "correct": "a"
+      },
+      {
+        "question": "Food poisoning may result from eating ______.",
+        "a": "contaminated food",
+        "b": "properly cooked food",
+        "c": "washed fruits",
+        "d": "freshly prepared safe food",
+        "correct": "a"
+      },
+      {
+        "question": "A suitable way to store perishable food is ______.",
+        "a": "refrigeration",
+        "b": "direct sunlight",
+        "c": "leaving it uncovered",
+        "d": "placing it near refuse",
+        "correct": "a"
+      },
+      {
+        "question": "Drying preserves food by ______.",
+        "a": "removing moisture",
+        "b": "adding dirt",
+        "c": "increasing water",
+        "d": "attracting insects",
+        "correct": "a"
+      },
+      {
+        "question": "Cooking food in boiling water is ______.",
+        "a": "boiling",
+        "b": "roasting",
+        "c": "grilling",
+        "d": "baking",
+        "correct": "a"
+      },
+      {
+        "question": "Cooking food with steam is ______.",
+        "a": "steaming",
+        "b": "frying",
+        "c": "roasting",
+        "d": "toasting",
+        "correct": "a"
+      },
+      {
+        "question": "Frying uses ______.",
+        "a": "hot oil or fat",
+        "b": "cold water",
+        "c": "ice",
+        "d": "dry sand",
+        "correct": "a"
+      },
+      {
+        "question": "A kitchen knife should be used by ______.",
+        "a": "holding its handle and cutting away from the body",
+        "b": "pointing it at others",
+        "c": "leaving it in a sink",
+        "d": "playing with it",
+        "correct": "a"
+      },
+      {
+        "question": "A first-aid box contains supplies for ______.",
+        "a": "treating minor injuries",
+        "b": "cooking meals",
+        "c": "washing clothes",
+        "d": "planting crops",
+        "correct": "a"
+      },
+      {
+        "question": "For a minor burn, first ______.",
+        "a": "cool it under clean running water",
+        "b": "rub it with soil",
+        "c": "apply engine oil",
+        "d": "break blisters",
+        "correct": "a"
+      },
+      {
+        "question": "Personal hygiene includes ______.",
+        "a": "bathing and washing hands regularly",
+        "b": "wearing dirty clothes",
+        "c": "sharing toothbrushes",
+        "d": "avoiding handwashing",
+        "correct": "a"
+      },
+      {
+        "question": "Good posture means ______.",
+        "a": "holding the body correctly",
+        "b": "bending awkwardly all day",
+        "c": "carrying loads on one finger",
+        "d": "slouching constantly",
+        "correct": "a"
+      },
+      {
+        "question": "Clothing protects the body from ______.",
+        "a": "weather and exposure",
+        "b": "learning",
+        "c": "reading",
+        "d": "exercise",
+        "correct": "a"
+      },
+      {
+        "question": "Joining fabric pieces with stitches is ______.",
+        "a": "sewing",
+        "b": "carving",
+        "c": "pottery",
+        "d": "basketball",
+        "correct": "a"
+      },
+      {
+        "question": "A tape measure is used to ______.",
+        "a": "take body and fabric measurements",
+        "b": "cut fabric",
+        "c": "remove stains",
+        "d": "press seams",
+        "correct": "a"
+      },
+      {
+        "question": "A needle is used for ______.",
+        "a": "stitching fabric",
+        "b": "measuring length",
+        "c": "ironing clothes",
+        "d": "washing dishes",
+        "correct": "a"
+      },
+      {
+        "question": "A thimble protects the ______.",
+        "a": "finger during sewing",
+        "b": "eyes while reading",
+        "c": "feet while walking",
+        "d": "hair while cooking",
+        "correct": "a"
+      },
+      {
+        "question": "The sewing machine part that holds fabric is the ______.",
+        "a": "presser foot",
+        "b": "hand wheel",
+        "c": "spool pin",
+        "d": "belt",
+        "correct": "a"
+      },
+      {
+        "question": "A dressmaking pattern is a ______.",
+        "a": "template for cutting fabric",
+        "b": "type of detergent",
+        "c": "cooking pot",
+        "d": "washing method",
+        "correct": "a"
+      },
+      {
+        "question": "A fresh stain should be ______.",
+        "a": "treated promptly using a suitable method",
+        "b": "ironed immediately",
+        "c": "rubbed with sand",
+        "d": "ignored forever",
+        "correct": "a"
+      },
+      {
+        "question": "Laundry is the process of ______.",
+        "a": "washing and caring for clothes",
+        "b": "cooking meals",
+        "c": "repairing shoes",
+        "d": "planting flowers",
+        "correct": "a"
+      },
+      {
+        "question": "Detergent is used to ______.",
+        "a": "remove dirt",
+        "b": "colour food",
+        "c": "measure fabric",
+        "d": "polish wood only",
+        "correct": "a"
+      },
+      {
+        "question": "Before washing, clothes should be sorted by ______.",
+        "a": "colour and fabric type",
+        "b": "price only",
+        "c": "owner's height",
+        "d": "button size",
+        "correct": "a"
+      },
+      {
+        "question": "The family provides care, support and ______.",
+        "a": "socialisation",
+        "b": "road construction",
+        "c": "weather reports",
+        "d": "mining",
+        "correct": "a"
+      },
+      {
+        "question": "A family budget plans ______.",
+        "a": "income and expenditure",
+        "b": "weather and seasons",
+        "c": "clothing sizes",
+        "d": "school subjects",
+        "correct": "a"
+      },
+      {
+        "question": "Saving means ______.",
+        "a": "keeping part of income for future use",
+        "b": "spending all income",
+        "c": "borrowing without repayment",
+        "d": "wasting food",
+        "correct": "a"
+      },
+      {
+        "question": "A consumer is a person who ______.",
+        "a": "buys or uses goods and services",
+        "b": "collects taxes only",
+        "c": "repairs roads",
+        "d": "manufactures every product",
+        "correct": "a"
+      },
+      {
+        "question": "A wise consumer should ______.",
+        "a": "compare quality and price before buying",
+        "b": "buy every advert",
+        "c": "ignore expiry dates",
+        "d": "avoid labels",
+        "correct": "a"
+      },
+      {
+        "question": "A food label gives information about ______.",
+        "a": "ingredients and expiry date",
+        "b": "the weather",
+        "c": "the cook's favourite colour",
+        "d": "the shop's music",
+        "correct": "a"
+      },
+      {
+        "question": "Adolescence is the stage between ______.",
+        "a": "childhood and adulthood",
+        "b": "birth and infancy",
+        "c": "adulthood and old age",
+        "d": "retirement and old age",
+        "correct": "a"
+      },
+      {
+        "question": "Puberty involves ______.",
+        "a": "physical and emotional development",
+        "b": "stopping growth permanently",
+        "c": "losing all teeth",
+        "d": "being unable to learn",
+        "correct": "a"
+      },
+      {
+        "question": "A healthy way to manage emotions is to ______.",
+        "a": "talk to a trusted adult",
+        "b": "fight with others",
+        "c": "hide every problem",
+        "d": "use harmful substances",
+        "correct": "a"
+      },
+      {
+        "question": "Good table manners include ______.",
+        "a": "chewing with the mouth closed",
+        "b": "talking with food in the mouth",
+        "c": "wasting food",
+        "d": "using dirty plates",
+        "correct": "a"
+      },
+      {
+        "question": "A cleaning schedule helps a family to ______.",
+        "a": "organise and share household duties",
+        "b": "avoid all cleaning",
+        "c": "waste materials",
+        "d": "make rooms untidy",
+        "correct": "a"
+      },
+      {
+        "question": "Household refuse should be disposed of by ______.",
+        "a": "using approved bins and collection services",
+        "b": "dumping it in a stream",
+        "c": "leaving it on the road",
+        "d": "burning plastic indoors",
+        "correct": "a"
+      }
     ]
   }
 };
