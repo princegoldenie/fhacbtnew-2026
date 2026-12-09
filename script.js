@@ -45,6 +45,8 @@ const juniorSubjects = [
 "CRS",
 "PHE",
 "Business Studies",
+"Agric Science",
+"Home Economics",
 "Coding",
 "Agric Science",
 "Nigerian History",
@@ -914,10 +916,12 @@ function finishExam() {
     });
 
     const questionCount = examQuestions.length;
-    const score = questionCount ? Math.round((correctAnswers / questionCount) * 3000) / 100 : 0;
-    const total = 30;
+    const isJSS3AgricOrHomeEcons = localStorage.getItem("class") === "JSS 3" &&
+        ["Agric Science", "Home Economics"].includes(localStorage.getItem("subject"));
+    const total = isJSS3AgricOrHomeEcons ? 50 : 30;
+    const score = questionCount ? Math.round((correctAnswers / questionCount) * total * 100) / 100 : 0;
     const percentage = Math.round((score / total) * 100);
-    const status = "OBJECTIVE SCORE ONLY";
+    const status = isJSS3AgricOrHomeEcons ? "OBJECTIVE EXAM COMPLETED" : "OBJECTIVE SCORE ONLY";
 
     localStorage.setItem("score", score.toFixed(2).replace(/\.00$/, ""));
     localStorage.setItem("total", total);
@@ -972,9 +976,9 @@ function loadResult() {
         resultName: localStorage.getItem("name") || "",
         resultClass: localStorage.getItem("class") || "",
         resultSubject: localStorage.getItem("subject") || "",
-        resultScore: (localStorage.getItem("score") || "0") + " / 30",
+        resultScore: (localStorage.getItem("score") || "0") + " / " + (localStorage.getItem("total") || "30"),
         resultPercentage: (localStorage.getItem("percentage") || "0") + "%",
-        resultStatus: "OBJECTIVE SCORE ONLY"
+        resultStatus: localStorage.getItem("status") || "OBJECTIVE SCORE ONLY"
     };
 
     Object.keys(fields).forEach(function (id) {
@@ -986,8 +990,12 @@ function loadResult() {
     if (status) status.style.color = "#8b6414";
 
     const message = document.getElementById("resultMessage");
+    const isJSS3AgricOrHomeEcons = localStorage.getItem("class") === "JSS 3" &&
+        ["Agric Science", "Home Economics"].includes(localStorage.getItem("subject"));
     if (message) {
-        message.textContent = "This is your computer-marked objective score out of 30. The theory and case-study section carries 20 marks and will be marked by your teacher on paper.";
+        message.textContent = isJSS3AgricOrHomeEcons
+            ? "This is your final computer-marked objective score out of 50. This JSS 3 subject has no theory or case-study section."
+            : "This is your computer-marked objective score out of 30. The theory and case-study section carries 20 marks and will be marked by your teacher on paper.";
     }
 
     const correct = document.getElementById("resultCorrect");
@@ -996,7 +1004,7 @@ function loadResult() {
             " correct out of " + (localStorage.getItem("questionCount") || "0") + " questions";
     }
     const continueButton = document.getElementById("continueTheoryBtn");
-    if (continueButton) continueButton.style.display = "inline-block";
+    if (continueButton) continueButton.style.display = isJSS3AgricOrHomeEcons ? "none" : "inline-block";
 }
 
 function continueToTheory() {
